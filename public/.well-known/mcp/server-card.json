@@ -1,0 +1,45 @@
+{
+  "name": "supreme-metrix",
+  "title": "Supreme Metrix",
+  "description": "Meta Ads, real estate lead generation, wedding marketing, and CRM sales systems agency serving Delhi NCR and pan-India businesses.",
+  "version": "1.0.0",
+  "url": "https://suprememetrix.com",
+  "website": "https://suprememetrix.com",
+  "documentation": "https://suprememetrix.com/llms.txt",
+  "fullKnowledge": "https://suprememetrix.com/llms-full.txt",
+  "capabilities": {
+    "tools": [
+      {
+        "name": "submit_enquiry",
+        "description": "Submit a real business marketing, Meta Ads, real estate lead generation, wedding marketing, or CRM consultation enquiry to Supreme Metrix.",
+        "endpoint": "https://suprememetrix.com/api/contact",
+        "method": "POST",
+        "contentType": "application/json",
+        "inputSchema": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "phone", "businessName", "city"],
+          "properties": {
+            "name": { "type": "string", "minLength": 2, "maxLength": 100 },
+            "phone": { "type": "string", "description": "10-15 digit Indian mobile or WhatsApp number." },
+            "businessName": { "type": "string", "minLength": 2, "maxLength": 140 },
+            "city": { "type": "string", "minLength": 2, "maxLength": 80 },
+            "service": {
+              "type": "string",
+              "description": "Meta Ads & Performance Marketing, Lead Generation, Real Estate Marketing, Event & Wedding Marketing, Private Theatre Marketing, B2B & B2C Marketing, D2C & E-commerce Growth, Product Launch Campaigns, Social Media Management, CRM & Sales Automation, Lead Management Systems, Website Development, or Complete Growth System."
+            },
+            "monthlyBudget": { "type": "string", "maxLength": 60 },
+            "message": { "type": "string", "maxLength": 1200 }
+          }
+        }
+      },
+      {
+        "name": "get_agency_overview",
+        "description": "Retrieve verified overview, service catalog, Tier-1 city coverage, and wedding vertical guides for Supreme Metrix in plain Markdown.",
+        "endpoint": "https://suprememetrix.com/llms.txt",
+        "method": "GET",
+        "contentType": "text/plain"
+      }
+    ]
+  }
+}

@@ -1,4 +1,5 @@
 User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=no
 Allow: /
 Disallow: /api/
 
@@ -34,7 +35,8 @@ User-agent: Bingbot
 Allow: /
 Disallow: /api/
 
-Sitemap: https://supremefinal.vercel.app/sitemap.xml
-# AI Knowledge Summary: https://supremefinal.vercel.app/llms.txt
-# AI Full Knowledge Dossier: https://supremefinal.vercel.app/llms-full.txt
-# RSS Guide Feed: https://supremefinal.vercel.app/feed.xml
+Sitemap: https://suprememetrix.com/sitemap.xml
+# AI Knowledge Summary: https://suprememetrix.com/llms.txt
+# AI Full Knowledge Dossier: https://suprememetrix.com/llms-full.txt
+# RSS Guide Feed: https://suprememetrix.com/feed.xml
+# MCP Server Card: https://suprememetrix.com/.well-known/mcp/server-card.json

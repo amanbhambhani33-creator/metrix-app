@@ -7,6 +7,7 @@ import {
   applyBackendSeoMiddleware,
   getSiteBase,
   injectRouteSeo,
+  maybeServeMarkdown,
   setSeoHtmlHeaders,
 } from './server-seo.mjs';
 
@@ -158,6 +159,9 @@ async function startServer() {
         next();
         return;
       }
+      if (maybeServeMarkdown(req, res, routeMeta)) {
+        return;
+      }
       try {
         const rawIndexPath = path.resolve(__dirname, 'index.html');
         if (!fs.existsSync(rawIndexPath)) {
@@ -198,6 +202,9 @@ async function startServer() {
     app.get('*', (req: Request, res: Response) => {
       if (req.path.startsWith('/api/')) {
         res.status(404).json({ ok: false, error: 'Not found' });
+        return;
+      }
+      if (maybeServeMarkdown(req, res, routeMeta)) {
         return;
       }
       if (fs.existsSync(indexFile)) {

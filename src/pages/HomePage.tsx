@@ -732,11 +732,11 @@ export default function HomePage() {
           <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center lg:gap-8">
             {/* Left Bold Typographic Stack (Unchanged Copy & Visual Direction) */}
             <div className="relative z-10 lg:col-span-6">
-              <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8] sm:text-sm">
-                Supreme Metrix · Meta Ads &amp; Performance Marketing Studio
-              </p>
+              <h1 className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8] sm:text-sm">
+                Meta Ads &amp; Performance Marketing Agency in India
+              </h1>
 
-              <h1 className="type-hero mt-4 text-[#202431]">
+              <p className="type-hero mt-4 text-[#202431]">
                 <span className="block">
                   <TypewriterText
                     text="WE TURN"
@@ -767,7 +767,7 @@ export default function HomePage() {
                     />
                   </span>
                 </span>
-              </h1>
+              </p>
 
               <p className="mt-5 font-heading text-[clamp(1.2rem,1.2vw+0.88rem,1.875rem)] font-extrabold tracking-tight text-[#1838E8]">
                 WE KNOW YOUR CUSTOMER.
@@ -909,7 +909,12 @@ export default function HomePage() {
                 02 · Industries
               </p>
               <h2 className="type-h2 mt-3 text-white">
-                EVERY BUSINESS HAS A DIFFERENT CUSTOMER.
+                <TypewriterText
+                  text="EVERY BUSINESS HAS A DIFFERENT CUSTOMER."
+                  triggerOnView
+                  speedMs={18}
+                  cursorColorClass="bg-[#A5E65A]"
+                />
               </h2>
             </div>
             <Link
@@ -979,9 +984,20 @@ export default function HomePage() {
                 03 · Services
               </p>
               <h2 className="type-h2 mt-3 text-[#202431]">
-                IDEAS THAT GET ATTENTION.
+                <TypewriterText
+                  text="IDEAS THAT GET ATTENTION."
+                  triggerOnView
+                  speedMs={18}
+                  cursorColorClass="bg-[#1838E8]"
+                />
                 <br />
-                CAMPAIGNS THAT MOVE BUSINESS.
+                <TypewriterText
+                  text="CAMPAIGNS THAT MOVE BUSINESS."
+                  triggerOnView
+                  startDelayMs={440}
+                  speedMs={18}
+                  cursorColorClass="bg-[#1838E8]"
+                />
               </h2>
             </div>
             <Link
@@ -1208,11 +1224,30 @@ export default function HomePage() {
                 04 · Selected Work
               </p>
               <h2 className="type-h2 mt-3 text-[#202431]">
-                GOOD IDEAS.
+                <TypewriterText
+                  text="GOOD IDEAS."
+                  triggerOnView
+                  speedMs={20}
+                  cursorColorClass="bg-[#FF6548]"
+                />
                 <br />
-                REAL CAMPAIGNS.
+                <TypewriterText
+                  text="REAL CAMPAIGNS."
+                  triggerOnView
+                  startDelayMs={240}
+                  speedMs={20}
+                  cursorColorClass="bg-[#1838E8]"
+                />
                 <br />
-                <span className="highlight-lime inline-block text-[#101D35]">MEANINGFUL WORK.</span>
+                <span className="highlight-lime inline-block text-[#101D35]">
+                  <TypewriterText
+                    text="MEANINGFUL WORK."
+                    triggerOnView
+                    startDelayMs={540}
+                    speedMs={20}
+                    cursorColorClass="bg-[#101D35]"
+                  />
+                </span>
               </h2>
             </div>
 
@@ -1397,14 +1432,28 @@ export default function HomePage() {
               05 · Brand Manifesto
             </p>
             <h2 className="type-h2 mt-3 text-[#202431]">
-              <span className="block">WE DON&apos;T JUST RUN ADS.</span>
+              <span className="block">
+                <TypewriterText
+                  text="WE DON'T JUST RUN ADS."
+                  triggerOnView
+                  speedMs={20}
+                  cursorColorClass="bg-[#FF6548]"
+                />
+              </span>
               <span className="mt-1 block">
-                WE UNDERSTAND{' '}
+                <TypewriterText
+                  text="WE UNDERSTAND "
+                  triggerOnView
+                  startDelayMs={460}
+                  speedMs={20}
+                  cursorColorClass="bg-[#1838E8]"
+                />
                 <span className="highlight-lime inline-block text-[#101D35]">
                   <TypewriterText
                     text="WHO THEY ARE FOR."
                     triggerOnView
-                    speedMs={26}
+                    startDelayMs={740}
+                    speedMs={22}
                     cursorColorClass="bg-[#1838E8]"
                   />
                 </span>
@@ -1480,11 +1529,28 @@ export default function HomePage() {
               06 · We Know Your Customer
             </p>
             <h2 className="type-h2 mt-3 text-white">
-              THE RIGHT MESSAGE.
+              <TypewriterText
+                text="THE RIGHT MESSAGE."
+                triggerOnView
+                speedMs={20}
+                cursorColorClass="bg-[#A5E65A]"
+              />
               <br />
-              THE RIGHT PEOPLE.
+              <TypewriterText
+                text="THE RIGHT PEOPLE."
+                triggerOnView
+                startDelayMs={360}
+                speedMs={20}
+                cursorColorClass="bg-[#A5E65A]"
+              />
               <br />
-              THE RIGHT MOMENT.
+              <TypewriterText
+                text="THE RIGHT MOMENT."
+                triggerOnView
+                startDelayMs={720}
+                speedMs={20}
+                cursorColorClass="bg-[#A5E65A]"
+              />
             </h2>
             <p className="mt-4 max-w-2xl text-base leading-relaxed text-white/85 sm:text-lg">
               Every creative hook and targeting decision comes directly from understanding how your
@@ -1638,7 +1704,12 @@ export default function HomePage() {
                 08 · CRM &amp; Sales Management
               </p>
               <h2 className="type-h2 mt-3 text-[#202431]">
-                GOOD ENQUIRIES DESERVE GOOD FOLLOW-UPS.
+                <TypewriterText
+                  text="GOOD ENQUIRIES DESERVE GOOD FOLLOW-UPS."
+                  triggerOnView
+                  speedMs={18}
+                  cursorColorClass="bg-[#1838E8]"
+                />
               </h2>
               <p className="type-body mt-4 text-[#596579]">
                 Generating an enquiry is half the job. We help businesses connect ads directly into
@@ -1765,7 +1836,14 @@ export default function HomePage() {
               <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#FF6548] sm:text-sm">
                 09 · Why Supreme Metrix
               </p>
-              <h2 className="type-h2 mt-3 text-white">WE LOOK BEYOND THE CLICK.</h2>
+              <h2 className="type-h2 mt-3 text-white">
+                <TypewriterText
+                  text="WE LOOK BEYOND THE CLICK."
+                  triggerOnView
+                  speedMs={20}
+                  cursorColorClass="bg-[#A5E65A]"
+                />
+              </h2>
               <p className="mt-5 text-base leading-relaxed text-white/75 sm:text-lg">
                 More than clicks. A better way to grow. We work as a creative and performance
                 partner focused on the entire chain from attention to enquiry to closed customer.
@@ -1939,6 +2017,30 @@ export default function HomePage() {
                 </a>
               </div>
             </div>
+
+            <nav
+              aria-label="Company and Trust Links"
+              className="relative z-10 mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/15 pt-5 text-xs font-medium text-white/75"
+            >
+              <Link to="/about" className="hover:text-[#A5E65A] hover:underline">
+                About Supreme Metrix
+              </Link>
+              <Link to="/contact" className="hover:text-[#A5E65A] hover:underline">
+                Contact Us
+              </Link>
+              <Link to="/clients" className="hover:text-[#A5E65A] hover:underline">
+                Clients Showcase
+              </Link>
+              <Link to="/faqs" className="hover:text-[#A5E65A] hover:underline">
+                FAQs
+              </Link>
+              <Link to="/privacy-policy" className="hover:text-[#A5E65A] hover:underline">
+                Privacy Policy
+              </Link>
+              <Link to="/terms-and-conditions" className="hover:text-[#A5E65A] hover:underline">
+                Terms &amp; Conditions
+              </Link>
+            </nav>
           </div>
         </div>
       </RevealSection>

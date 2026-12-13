@@ -7,6 +7,7 @@ import {
   applyBackendSeoMiddleware,
   getSiteBase,
   injectRouteSeo,
+  maybeServeMarkdown,
   setSeoHtmlHeaders,
 } from './server-seo.mjs';
 
@@ -140,6 +141,9 @@ async function startServer() {
   app.get('*', (req, res) => {
     if (req.path.startsWith('/api/')) {
       res.status(404).json({ ok: false, error: 'Not found' });
+      return;
+    }
+    if (maybeServeMarkdown(req, res, routeMeta)) {
       return;
     }
     if (fs.existsSync(indexFile)) {

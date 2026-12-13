@@ -33,10 +33,17 @@ export default function ContactPage() {
               <h1 className="type-h1-page mt-3 text-[#202431]">
                 <TypewriterText
                   text="YOUR NEXT CUSTOMER"
-                  speedMs={24}
+                  speedMs={22}
                   cursorColorClass="bg-[#1838E8]"
                 />{' '}
-                <span className="highlight-lime inline-block text-[#101D35]">COULD START HERE.</span>
+                <span className="highlight-lime inline-block text-[#101D35]">
+                  <TypewriterText
+                    text="COULD START HERE."
+                    startDelayMs={420}
+                    speedMs={22}
+                    cursorColorClass="bg-[#1838E8]"
+                  />
+                </span>
               </h1>
               <p className="type-body mt-4 text-[#596579]">
                 Let&apos;s understand your business, find your audience, and create something that

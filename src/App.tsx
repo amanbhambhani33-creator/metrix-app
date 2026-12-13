@@ -20,6 +20,7 @@ import CookiePolicyPage from './pages/CookiePolicyPage';
 import NotFoundPage from './pages/NotFoundPage';
 import { SEO_LANDING_LIST } from './data/seoLandingPages';
 import { initTrackingScripts } from './lib/analytics';
+import { registerWebMcpTools } from './lib/webmcp';
 
 function ScrollToTop() {
   const { pathname, hash } = useLocation();
@@ -41,6 +42,7 @@ function ScrollToTop() {
 export default function App() {
   useEffect(() => {
     initTrackingScripts();
+    return registerWebMcpTools();
   }, []);
 
   return (

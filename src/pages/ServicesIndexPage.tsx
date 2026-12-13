@@ -55,11 +55,16 @@ export default function ServicesIndexPage() {
             <h1 className="type-h1-page mt-3 text-[#202431]">
               <TypewriterText
                 text="IDEAS THAT GET ATTENTION."
-                speedMs={24}
+                speedMs={20}
                 cursorColorClass="bg-[#1838E8]"
               />{' '}
               <span className="highlight-lime inline-block text-[#101D35]">
-                CAMPAIGNS THAT MOVE BUSINESS.
+                <TypewriterText
+                  text="CAMPAIGNS THAT MOVE BUSINESS."
+                  startDelayMs={520}
+                  speedMs={20}
+                  cursorColorClass="bg-[#1838E8]"
+                />
               </span>
             </h1>
             <p className="type-body mt-4 max-w-2xl text-[#596579]">

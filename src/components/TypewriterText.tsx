@@ -16,7 +16,7 @@ interface TypewriterTextProps {
 export default function TypewriterText({
   text,
   className = '',
-  speedMs = 28,
+  speedMs = 24,
   startDelayMs = 0,
   active = true,
   triggerOnView = false,
@@ -26,10 +26,15 @@ export default function TypewriterText({
   onComplete,
 }: TypewriterTextProps) {
   const containerRef = useRef<HTMLSpanElement>(null);
-  const [inView, setInView] = useState(!triggerOnView);
-  const [count, setCount] = useState(0);
-  const [done, setDone] = useState(false);
-  const completedRef = useRef(false);
+  const prefersReducedMotion =
+    typeof window !== 'undefined' &&
+    typeof window.matchMedia === 'function' &&
+    window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  const [inView, setInView] = useState(!triggerOnView || prefersReducedMotion);
+  const [count, setCount] = useState(prefersReducedMotion ? text.length : 0);
+  const [done, setDone] = useState(prefersReducedMotion);
+  const completedRef = useRef(prefersReducedMotion);
   const onCompleteRef = useRef(onComplete);
 
   useEffect(() => {
@@ -89,29 +94,62 @@ export default function TypewriterText({
     }
   }, [done]);
 
-  const visibleText = text.slice(0, count);
   const cursorVisible = showCursor && active && inView && (!done || !hideCursorOnComplete);
+  const tokens = text.split(/(\s+)/);
+  let globalIndex = 0;
 
   return (
-    <span
-      ref={containerRef}
-      aria-label={text}
-      className={`relative inline-grid align-top ${className}`}
-    >
-      {/* Invisible layout lock prevents CLS while letters type in */}
-      <span aria-hidden="true" className="invisible col-start-1 row-start-1 select-none">
-        {text}
-      </span>
+    <span ref={containerRef} className={`relative inline ${className}`}>
+      {tokens.map((token, tokenIdx) => {
+        if (!token) return null;
+        const tokenChars = Array.from(token);
+        const startIdx = globalIndex;
+        globalIndex += tokenChars.length;
+        const isWhitespace = /^\s+$/.test(token);
 
-      {/* Live letter-by-letter typing layer */}
-      <span aria-hidden="true" className="col-start-1 row-start-1">
-        {visibleText}
-        {cursorVisible && (
+        return (
+          <span key={tokenIdx} className={isWhitespace ? undefined : 'whitespace-nowrap'}>
+            {tokenChars.map((char, charIdx) => {
+              const idx = startIdx + charIdx;
+              const isRevealed = idx < count;
+              const showCursorBefore = cursorVisible && idx === count;
+              return (
+                <span key={idx}>
+                  {showCursorBefore && (
+                    <span
+                      aria-hidden="true"
+                      className="relative inline-block w-0 overflow-visible align-baseline"
+                    >
+                      <span
+                        className={`pointer-events-none absolute bottom-[0.06em] left-0 h-[0.82em] w-[3px] ${cursorColorClass} animate-pulse`}
+                      />
+                    </span>
+                  )}
+                  <span
+                    className={
+                      isRevealed
+                        ? 'opacity-100 transition-opacity duration-75'
+                        : 'opacity-0'
+                    }
+                  >
+                    {char}
+                  </span>
+                </span>
+              );
+            })}
+          </span>
+        );
+      })}
+      {cursorVisible && count >= globalIndex && (
+        <span
+          aria-hidden="true"
+          className="relative inline-block w-0 overflow-visible align-baseline"
+        >
           <span
-            className={`ml-1 inline-block h-[0.82em] w-[3px] translate-y-[0.06em] align-baseline ${cursorColorClass} animate-pulse`}
+            className={`pointer-events-none absolute bottom-[0.06em] left-[2px] h-[0.82em] w-[3px] ${cursorColorClass} animate-pulse`}
           />
-        )}
-      </span>
+        </span>
+      )}
     </span>
   );
 }

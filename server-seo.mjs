@@ -57,9 +57,6 @@ export function loadRouteMeta(rootDir) {
  */
 export function getSiteBase(req) {
   const configured = process.env.APP_URL?.trim();
-  if (configured) {
-    return configured.replace(/\/+$/, '');
-  }
   if (req) {
     const rawHost = (req.get('x-forwarded-host') || req.get('host') || '').split(',')[0].trim();
     if (
@@ -72,10 +69,15 @@ export function getSiteBase(req) {
         .split(',')[0]
         .trim();
       const proto = rawProto === 'http' || rawProto === 'https' ? rawProto : 'https';
-      return `${proto}://${rawHost}`.replace(/\/+$/, '');
+      if (!configured || configured.includes('supremefinal.vercel.app')) {
+        return `${proto}://${rawHost}`.replace(/\/+$/, '');
+      }
     }
   }
-  return 'https://supremefinal.vercel.app';
+  if (configured && !configured.includes('supremefinal.vercel.app')) {
+    return configured.replace(/\/+$/, '');
+  }
+  return 'https://suprememetrix.com';
 }
 
 /** @param {string} str */
@@ -136,6 +138,156 @@ function getRoutePriority(routePath) {
 }
 
 /**
+ * Parse Accept header media quality for Markdown negotiation.
+ * @param {string} acceptHeader
+ * @param {string} mimeType
+ * @returns {number | null}
+ */
+function getAcceptQuality(acceptHeader, mimeType) {
+  const parts = acceptHeader.split(',').map((p) => p.trim().toLowerCase());
+  for (const part of parts) {
+    const [type, ...params] = part.split(';').map((s) => s.trim());
+    if (type === mimeType) {
+      const qParam = params.find((p) => p.startsWith('q='));
+      if (!qParam) return 1;
+      const parsed = Number.parseFloat(qParam.slice(2));
+      return Number.isFinite(parsed) ? parsed : 1;
+    }
+  }
+  return null;
+}
+
+/**
+ * @param {import('express').Request} req
+ * @returns {boolean}
+ */
+export function prefersMarkdown(req) {
+  if (req.query?.format === 'md') return true;
+  const accept = (req.get('accept') || '').toLowerCase();
+  if (!accept.includes('text/markdown')) return false;
+  const mdQ = getAcceptQuality(accept, 'text/markdown') ?? 0;
+  const htmlQ = getAcceptQuality(accept, 'text/html');
+  if (htmlQ === null) return mdQ > 0;
+  return mdQ >= htmlQ;
+}
+
+/**
+ * @param {string} reqPath
+ * @param {Record<string, RouteMetaEntry>} routeMeta
+ * @param {string} siteBase
+ * @returns {{ markdown: string; isKnownRoute: boolean }}
+ */
+export function renderMarkdownForRoute(reqPath, routeMeta, siteBase) {
+  const cleanPath = reqPath === '/' ? '/' : reqPath.replace(/\/+$/, '');
+  const meta = routeMeta[cleanPath];
+  if (!meta) {
+    return {
+      isKnownRoute: false,
+      markdown: [
+        '# Page Not Found (404) — Supreme Metrix',
+        '',
+        `The requested route \`${cleanPath}\` does not exist.`,
+        '',
+        `- [Home](${siteBase}/)`,
+        `- [Services](${siteBase}/services)`,
+        `- [Contact](${siteBase}/contact)`,
+        `- [Full AI Knowledge Index](${siteBase}/llms.txt)`,
+      ].join('\n'),
+    };
+  }
+
+  const canonicalUrl = `${siteBase}${cleanPath}`;
+  if (cleanPath === '/') {
+    return {
+      isKnownRoute: true,
+      markdown: [
+        '# Meta Ads & Performance Marketing Agency in India — Supreme Metrix',
+        '',
+        `> ${meta.description}`,
+        '',
+        `- Canonical URL: ${canonicalUrl}`,
+        `- Phone & WhatsApp: +91 9667173693`,
+        `- Methodology: M-E-T-R-I-X (Market, Engage, Target, Retain, Influence, eXpand)`,
+        `- MCP Server Card: ${siteBase}/.well-known/mcp/server-card.json`,
+        '',
+        '## Core Services',
+        `- [Meta Ads Agency India](${siteBase}/meta-ads-agency)`,
+        `- [Meta Ads Services & Creative Testing](${siteBase}/meta-ads-services)`,
+        `- [Meta Ads Pricing & Budget Guide](${siteBase}/meta-ads-pricing)`,
+        `- [How Meta Ads Work](${siteBase}/how-meta-ads-work)`,
+        `- [Meta Ads vs Google Ads](${siteBase}/meta-ads-vs-google-ads)`,
+        `- [All 14 Services](${siteBase}/services)`,
+        '',
+        '## Real Estate & Tier-1 City Leads',
+        `- [Real Estate Leads Pan-India](${siteBase}/real-estate-leads)`,
+        `- [Delhi NCR Real Estate Leads](${siteBase}/delhi-ncr-real-estate-leads)`,
+        `- [Mumbai Real Estate Leads](${siteBase}/mumbai-real-estate-leads)`,
+        `- [Bangalore Real Estate Leads](${siteBase}/bangalore-real-estate-leads)`,
+        `- [Hyderabad Real Estate Leads](${siteBase}/hyderabad-real-estate-leads)`,
+        `- [Pune Real Estate Leads](${siteBase}/pune-real-estate-leads)`,
+        '',
+        '## Weddings, Artists & Matchmaking',
+        `- [Wedding Planner Marketing](${siteBase}/wedding-planner-marketing)`,
+        `- [Destination Wedding Marketing](${siteBase}/destination-wedding-marketing)`,
+        `- [Event Artist & Singer Booking Marketing](${siteBase}/artist-booking-event-marketing)`,
+        `- [Wedding Decorator Marketing](${siteBase}/wedding-decorator-marketing)`,
+        `- [Marriage Bureau Marketing](${siteBase}/marriage-bureau-marketing)`,
+        '',
+        '## Company, Portfolio & Legal Trust',
+        `- [About Supreme Metrix](${siteBase}/about)`,
+        `- [Clients Showcase](${siteBase}/clients)`,
+        `- [Contact & Consultation](${siteBase}/contact)`,
+        `- [FAQs](${siteBase}/faqs)`,
+        `- [Privacy Policy](${siteBase}/privacy-policy)`,
+        `- [Terms & Conditions](${siteBase}/terms-and-conditions)`,
+        `- [AI Summary (llms.txt)](${siteBase}/llms.txt)`,
+      ].join('\n'),
+    };
+  }
+
+  return {
+    isKnownRoute: true,
+    markdown: [
+      `# ${meta.title}`,
+      '',
+      `> ${meta.description}`,
+      '',
+      `- Canonical URL: ${canonicalUrl}`,
+      `- Organization: Supreme Metrix (+91 9667173693)`,
+      `- Home: ${siteBase}/`,
+      `- All Services: ${siteBase}/services`,
+      `- About: ${siteBase}/about`,
+      `- Contact: ${siteBase}/contact`,
+      `- Privacy Policy: ${siteBase}/privacy-policy`,
+      `- Terms & Conditions: ${siteBase}/terms-and-conditions`,
+      `- AI Dossier: ${siteBase}/llms-full.txt`,
+    ].join('\n'),
+  };
+}
+
+/**
+ * Serves Markdown representation when client prefers `text/markdown`.
+ * Returns true if the request was handled as Markdown.
+ * @param {import('express').Request} req
+ * @param {import('express').Response} res
+ * @param {Record<string, RouteMetaEntry>} routeMeta
+ * @returns {boolean}
+ */
+export function maybeServeMarkdown(req, res, routeMeta) {
+  if (!prefersMarkdown(req)) return false;
+  const siteBase = getSiteBase(req);
+  const cleanPath = req.path === '/' ? '/' : req.path.replace(/\/+$/, '');
+  const { markdown, isKnownRoute } = renderMarkdownForRoute(cleanPath, routeMeta, siteBase);
+  res.setHeader('Vary', 'Accept');
+  res.setHeader('Link', `<${siteBase}${cleanPath}>; rel="canonical"`);
+  res
+    .status(isKnownRoute ? 200 : 404)
+    .type('text/markdown; charset=utf-8')
+    .send(markdown);
+  return true;
+}
+
+/**
  * @param {string} html
  * @param {string} reqPath
  * @param {Record<string, RouteMetaEntry>} routeMeta
@@ -170,6 +322,17 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
           ?.replace(/-/g, ' ')
           .replace(/\b\w/g, (c) => c.toUpperCase()) || 'Page';
 
+  const envSameAs = (process.env.ORG_SAME_AS || '')
+    .split(',')
+    .map((s) => s.trim())
+    .filter(Boolean);
+  const sameAsList = Array.from(
+    new Set(['https://github.com/amanbhambhani33-creator/metrix-app', ...envSameAs])
+  );
+
+  const streetAddress = process.env.ORG_STREET_ADDRESS?.trim();
+  const postalCode = process.env.ORG_POSTAL_CODE?.trim();
+
   /** @type {Array<Record<string, unknown>>} */
   const graphNodes = [
     {
@@ -203,8 +366,27 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
         name: 'Supreme Metrix',
         url: siteBase,
         telephone: '+91-9667173693',
+        sameAs: sameAsList,
+        address: {
+          '@type': 'PostalAddress',
+          ...(streetAddress ? { streetAddress } : {}),
+          addressLocality: 'Delhi NCR',
+          addressRegion: 'Delhi',
+          ...(postalCode ? { postalCode } : {}),
+          addressCountry: 'IN',
+        },
       },
-      areaServed: ['Delhi NCR', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Pune', 'Chennai', 'Kolkata', 'Ahmedabad', 'India'],
+      areaServed: [
+        'Delhi NCR',
+        'Mumbai',
+        'Bengaluru',
+        'Hyderabad',
+        'Pune',
+        'Chennai',
+        'Kolkata',
+        'Ahmedabad',
+        'India',
+      ],
     });
   }
 
@@ -265,9 +447,10 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       `<meta name="twitter:image" content="${safeOgImage}" />`
     );
 
-  if (siteBase !== 'https://supremefinal.vercel.app') {
-    enriched = enriched.replace(/https:\/\/supremefinal\.vercel\.app/g, siteBase);
+  if (siteBase !== 'https://suprememetrix.com') {
+    enriched = enriched.replace(/https:\/\/suprememetrix\.com/g, siteBase);
   }
+  enriched = enriched.replace(/https:\/\/supremefinal\.vercel\.app/g, siteBase);
   enriched = enriched.replace('</head>', `    ${extraHeadTags}\n  </head>`);
   return { html: enriched, isKnownRoute: true };
 }
@@ -285,6 +468,7 @@ export function setSeoHtmlHeaders(res, isKnownRoute, siteBase) {
       : 'noindex, nofollow'
   );
   res.setHeader('Link', `<${siteBase}/llms.txt>; rel="alternate"; type="text/plain"`);
+  res.setHeader('Vary', 'Accept');
 }
 
 /**
@@ -326,11 +510,12 @@ export function applyBackendSeoMiddleware(app, rootDir) {
     });
   }
 
-  // Dynamic robots.txt with AI & LinkedIn crawler access
+  // Dynamic robots.txt with Content-Signal, AI, and LinkedIn crawler access
   app.get('/robots.txt', (req, res) => {
     const siteBase = getSiteBase(req);
     const lines = [
       'User-agent: *',
+      'Content-Signal: search=yes, ai-input=yes, ai-train=no',
       'Allow: /',
       'Disallow: /api/',
       '',
@@ -370,7 +555,9 @@ export function applyBackendSeoMiddleware(app, rootDir) {
       `# AI Knowledge Summary: ${siteBase}/llms.txt`,
       `# AI Full Knowledge Dossier: ${siteBase}/llms-full.txt`,
       `# RSS Guide Feed: ${siteBase}/feed.xml`,
+      `# MCP Server Card: ${siteBase}/.well-known/mcp/server-card.json`,
     ];
+    res.setHeader('Cache-Control', 'no-cache, max-age=0, must-revalidate');
     res.type('text/plain').send(lines.join('\n'));
   });
 
@@ -384,8 +571,66 @@ export function applyBackendSeoMiddleware(app, rootDir) {
       )
       .join('\n');
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
+    res.setHeader('Cache-Control', 'no-cache, max-age=0, must-revalidate');
     res.type('application/xml').send(xml);
   });
+
+  // Dynamic MCP Server Card exposing real enquiry & knowledge tools
+  const sendMcpCard = (req, res) => {
+    const siteBase = getSiteBase(req);
+    res.setHeader('Cache-Control', 'no-cache, max-age=0, must-revalidate');
+    res.json({
+      name: 'supreme-metrix',
+      title: 'Supreme Metrix',
+      description:
+        'Meta Ads, real estate lead generation, wedding marketing, and CRM sales systems agency serving Delhi NCR and pan-India businesses.',
+      version: '1.0.0',
+      url: siteBase,
+      website: siteBase,
+      documentation: `${siteBase}/llms.txt`,
+      fullKnowledge: `${siteBase}/llms-full.txt`,
+      capabilities: {
+        tools: [
+          {
+            name: 'submit_enquiry',
+            description:
+              'Submit a real business marketing, Meta Ads, real estate lead generation, wedding marketing, or CRM consultation enquiry to Supreme Metrix.',
+            endpoint: `${siteBase}/api/contact`,
+            method: 'POST',
+            contentType: 'application/json',
+            inputSchema: {
+              type: 'object',
+              additionalProperties: false,
+              required: ['name', 'phone', 'businessName', 'city'],
+              properties: {
+                name: { type: 'string', minLength: 2, maxLength: 100 },
+                phone: { type: 'string', description: '10-15 digit Indian mobile or WhatsApp number.' },
+                businessName: { type: 'string', minLength: 2, maxLength: 140 },
+                city: { type: 'string', minLength: 2, maxLength: 80 },
+                service: {
+                  type: 'string',
+                  description:
+                    'Meta Ads & Performance Marketing, Lead Generation, Real Estate Marketing, Event & Wedding Marketing, Private Theatre Marketing, B2B & B2C Marketing, D2C & E-commerce Growth, Product Launch Campaigns, Social Media Management, CRM & Sales Automation, Lead Management Systems, Website Development, or Complete Growth System.',
+                },
+                monthlyBudget: { type: 'string', maxLength: 60 },
+                message: { type: 'string', maxLength: 1200 },
+              },
+            },
+          },
+          {
+            name: 'get_agency_overview',
+            description:
+              'Retrieve verified overview, service catalog, Tier-1 city coverage, and wedding vertical guides for Supreme Metrix in plain Markdown.',
+            endpoint: `${siteBase}/llms.txt`,
+            method: 'GET',
+            contentType: 'text/plain',
+          },
+        ],
+      },
+    });
+  };
+  app.get('/.well-known/mcp/server-card.json', sendMcpCard);
+  app.get('/.well-known/mcp.json', sendMcpCard);
 
   // RSS 2.0 Feed of Supreme Metrix Core Guides & Vertical Playbooks (Google / LinkedIn / AI indexers)
   app.get('/feed.xml', (req, res) => {
@@ -433,7 +678,9 @@ export function applyBackendSeoMiddleware(app, rootDir) {
     const siteBase = getSiteBase(req);
     const entries = Object.entries(routeMeta);
     const titleWarnings = entries
-      .filter(([k, v]) => (k === '/' ? v.title.length > 100 : v.title.length > 70) || v.title.length < 25)
+      .filter(
+        ([k, v]) => (k === '/' ? v.title.length > 100 : v.title.length > 70) || v.title.length < 25
+      )
       .map(([k, v]) => ({ path: k, length: v.title.length, title: v.title }));
     const descWarnings = entries
       .filter(([, v]) => v.description.length > 165 || v.description.length < 100)
@@ -451,6 +698,7 @@ export function applyBackendSeoMiddleware(app, rootDir) {
         llmsTxt: `${siteBase}/llms.txt`,
         llmsFullTxt: `${siteBase}/llms-full.txt`,
         rssFeed: `${siteBase}/feed.xml`,
+        mcpServerCard: `${siteBase}/.well-known/mcp/server-card.json`,
       },
       metadataHealth: {
         titleWarnings,
@@ -460,7 +708,7 @@ export function applyBackendSeoMiddleware(app, rootDir) {
       dailyBackendAndMarketChecklist: {
         seo: 'Verify Search Console high-impression/low-CTR queries and keep all route titles <= 65 chars without keyword stuffing.',
         geo: 'Maintain Tier-1 city real estate micro-corridor accuracy (Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad) and regional wedding markets.',
-        aio_aeo: 'Keep direct 40-65 word answers + FAQPage/HowTo/Service JSON-LD synced across /llms.txt, /llms-full.txt, and /feed.xml.',
+        aio_aeo: 'Keep direct 40-65 word answers + FAQPage/HowTo/Service JSON-LD synced across /llms.txt, /llms-full.txt, /feed.xml, and Accept: text/markdown negotiation.',
         sxo: 'Monitor mobile Core Web Vitals (LCP < 2.5s), zero soft-404s, and sub-5-minute WhatsApp/CRM conversion routing.',
         linkedinBehaviour: 'Publish daily/3x-weekly Indian B2B teardowns (Meta Ads creative math, RERA site-visit qualification, luxury wedding budget screening, marriage bureau CRM workflows) linking back to matching SSR-tagged guide URLs for LinkedInBot rich cards.',
       },

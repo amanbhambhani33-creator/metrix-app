@@ -144,11 +144,25 @@ export default function ClientsPage() {
               <h1 className="type-h1-page mt-3 text-[#202431]">
                 <TypewriterText
                   text="BRANDS."
-                  speedMs={28}
+                  speedMs={26}
                   cursorColorClass="bg-[#1838E8]"
                 />{' '}
-                <span className="text-[#1838E8]">INDUSTRIES.</span>{' '}
-                <span className="highlight-lime inline-block text-[#101D35]">GROWTH.</span>
+                <span className="text-[#1838E8]">
+                  <TypewriterText
+                    text="INDUSTRIES."
+                    startDelayMs={220}
+                    speedMs={24}
+                    cursorColorClass="bg-[#1838E8]"
+                  />
+                </span>{' '}
+                <span className="highlight-lime inline-block text-[#101D35]">
+                  <TypewriterText
+                    text="GROWTH."
+                    startDelayMs={520}
+                    speedMs={26}
+                    cursorColorClass="bg-[#101D35]"
+                  />
+                </span>
               </h1>
               <p className="type-body mt-5 max-w-2xl text-[#596579]">
                 From ambitious startups to established businesses, we partner with brands across
