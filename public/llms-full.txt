@@ -33,6 +33,24 @@ Supreme Metrix builds exclusive, first-party property enquiry pipelines outside 
 - **Kolkata** (`/kolkata-real-estate-leads`): New Town Rajarhat, EM Bypass, Salt Lake, South Kolkata, WBRERA & seasonal homebuying cycles.
 - **Ahmedabad** (`/ahmedabad-real-estate-leads`): SG Highway, Sindhu Bhavan Road, Ambli-Bopal, Science City, GIFT City commercial & residential.
 
+### Multi-City Indian Digital Marketing & Meta Ads Agency Hubs
+- **Delhi NCR**: `/digital-marketing-agency-delhi-ncr`
+- **Delhi**: `/digital-marketing-agency-delhi`
+- **Noida & Greater Noida**: `/digital-marketing-agency-noida`
+- **Gurugram**: `/digital-marketing-agency-gurugram`
+- **Punjab Multi-City Hub**: `/digital-marketing-agency-punjab`
+- **Chandigarh, Mohali & Tricity**: `/digital-marketing-agency-chandigarh`
+- **Ludhiana**: `/digital-marketing-agency-ludhiana`
+- **Jalandhar**: `/digital-marketing-agency-jalandhar`
+- **Amritsar**: `/digital-marketing-agency-amritsar`
+- **Mumbai & MMR**: `/digital-marketing-agency-mumbai`
+- **Bengaluru**: `/digital-marketing-agency-bangalore`
+- **Hyderabad**: `/digital-marketing-agency-hyderabad`
+- **Pune**: `/digital-marketing-agency-pune`
+- **Chennai**: `/digital-marketing-agency-chennai`
+- **Kolkata**: `/digital-marketing-agency-kolkata`
+- **Ahmedabad**: `/digital-marketing-agency-ahmedabad`
+
 *Transparency Note*: Real estate developers and landmarks shown in the "Industries We Understand" showcase on `/clients` are market reference benchmarks only and are never falsely claimed as clients.
 
 ## 4. Big Fat Wedding Planners, Event Artists, Decorators & Marriage Bureaus

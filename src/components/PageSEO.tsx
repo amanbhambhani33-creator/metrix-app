@@ -48,6 +48,19 @@ export default function PageSEO({ title, description, path, schema }: PageSEOPro
     }
     canonical.setAttribute('href', canonicalUrl);
 
+    for (const hreflang of ['en-IN', 'x-default'] as const) {
+      let alt = document.head.querySelector<HTMLLinkElement>(
+        `link[rel="alternate"][hreflang="${hreflang}"]`
+      );
+      if (!alt) {
+        alt = document.createElement('link');
+        alt.setAttribute('rel', 'alternate');
+        alt.setAttribute('hreflang', hreflang);
+        document.head.appendChild(alt);
+      }
+      alt.setAttribute('href', canonicalUrl);
+    }
+
     const dynamicSchemaId = 'page-structured-data';
     const existingScript = document.getElementById(dynamicSchemaId);
     if (existingScript) {

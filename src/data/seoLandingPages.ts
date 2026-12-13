@@ -2343,6 +2343,1041 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
       { label: 'Meta Ads Agency India', path: '/meta-ads-agency' },
     ],
   },
+
+  'digital-marketing-agency-mumbai': {
+    slug: 'digital-marketing-agency-mumbai',
+    path: '/digital-marketing-agency-mumbai',
+    title: 'Marketing Agency Mumbai',
+    categoryLabel: 'BKC · Lower Parel · Bandra · Thane · Navi Mumbai',
+    accentColor: '#1838E8',
+    seoTitle: 'Digital Marketing Agency Mumbai — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Performance digital marketing & Meta Ads agency in Mumbai, Thane & Navi Mumbai. Generate qualified D2C, real estate, wedding, and B2B leads.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'MUMBAI & MMR PERFORMANCE GROWTH.',
+    heroIntro:
+      'From BKC financial and corporate teams to Bandra D2C labels, Thane residential launches, and luxury wedding planners, we help Mumbai brands convert high-attention mobile impressions into direct revenue.',
+    aeoSummaryHeading: 'What makes a digital marketing agency succeed in Mumbai & MMR?',
+    aeoSummaryAnswer:
+      'A Mumbai digital marketing agency must navigate dense competition and high CPMs across South Mumbai, Western and Central Suburbs, Thane, and Navi Mumbai by pairing sharp Reels creative hooks with pin-code segmentation and instant WhatsApp/CRM conversion routing.',
+    customerRealityHeading: 'South Mumbai, Suburbs, and Thane buy on completely different triggers',
+    customerRealityCopy:
+      'Running one broad Mumbai campaign wastes ad spend fast. Separating luxury redevelopment buyers in Worli or Bandra from value-seeking Thane families—or corporate B2B decision-makers in Lower Parel from retail shoppers—keeps acquisition costs disciplined.',
+    indianMarketNuance:
+      'Mumbai mobile audiences respond strongly to crisp, visually credible Reels creatives paired with transparent pricing cues and zero-friction WhatsApp booking.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'MMR Micro-Market Pin-Code Targeting',
+        detail:
+          'Segmenting South & Central Mumbai, Bandra–Andheri–Goregaon, Powai, Thane West, and Navi Mumbai corridors cleanly.',
+      },
+      {
+        step: '02',
+        heading: 'High-Retention Meta Ads & Reels Funnels',
+        detail:
+          'Testing hook-driven vertical video and carousel creatives engineered to cut through high Mumbai feed noise.',
+      },
+      {
+        step: '03',
+        heading: 'Conversion Landing Pages & Storefronts',
+        detail:
+          'Fast, mobile-first React pages tailored for Mumbai commuter browsing speeds and instant call/WhatsApp actions.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp & CRM Speed-to-Lead',
+        detail:
+          'Routing every form, DM, and website enquiry directly into structured CRM stages for rapid sales follow-ups.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which Mumbai sectors does Supreme Metrix work with?',
+        answer:
+          'We partner with Mumbai and MMR businesses across D2C Fashion & Personal Care, Real Estate Redevelopment & New Towers, Luxury Wedding Planners & Artists, Private Celebration Venues, Clinics, and B2B Services.',
+      },
+      {
+        question: 'Can you run separate campaigns for Mumbai, Thane, and Navi Mumbai?',
+        answer:
+          'Yes. We isolate ad sets and landing-page messaging by MMR zone so budgets go only toward the micro-markets your sales team actively services.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix digital marketing and Meta Ads strategy team serving Mumbai businesses',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
+      { label: 'Meta Ads Agency India', path: '/meta-ads-agency' },
+      { label: 'D2C & E-commerce Marketing', path: '/ecommerce-marketing' },
+    ],
+  },
+
+  'digital-marketing-agency-bangalore': {
+    slug: 'digital-marketing-agency-bangalore',
+    path: '/digital-marketing-agency-bangalore',
+    title: 'Marketing Agency Bangalore',
+    categoryLabel: 'Indiranagar · Koramangala · Whitefield · HSR · ORR',
+    accentColor: '#8657E8',
+    seoTitle: 'Digital Marketing Agency Bangalore — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Meta Ads & performance marketing agency for Bengaluru SaaS, D2C, real estate, and lifestyle brands across Indiranagar, Koramangala, Whitefield & HSR.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'BENGALURU D2C, TECH & LOCAL GROWTH.',
+    heroIntro:
+      'Bengaluru buyers research thoroughly before booking or buying. Whether you run a Whitefield property project, an Indiranagar D2C brand, a private theatre lounge, or a B2B tech firm, we build performance funnels built for analytical audiences.',
+    aeoSummaryHeading: 'How should Meta Ads and performance funnels work in Bengaluru?',
+    aeoSummaryAnswer:
+      'Bengaluru campaigns perform best when creatives skip hype and lead with clear product specs, commute/location convenience, and transparent pricing—paired with clean landing pages, Conversion API tracking, and automated WhatsApp follow-ups.',
+    customerRealityHeading: 'Tech-savvy Bengaluru consumers ignore inflated ad claims',
+    customerRealityCopy:
+      'Across Koramangala, HSR Layout, Whitefield, and North Bengaluru, prospects compare options rapidly. Honest visual proof, fast page loads, and transparent qualification questions consistently beat flashy clickbait.',
+    indianMarketNuance:
+      'Bengaluru has high daytime mobile commerce engagement alongside strong weekend experience bookings—making day-parted creative testing and crisp UX critical.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Corridor & Catchment Segmentation',
+        detail:
+          'Separating Whitefield–ORR tech corridors, Indiranagar–Koramangala D2C hubs, and Hebbal–Yelahanka residential catchments.',
+      },
+      {
+        step: '02',
+        heading: 'Evidence-First Meta Ads & CAPI Setup',
+        detail:
+          'Combining creator-style Reels, product clarity statics, and server-side Conversion API deduplication for clean optimization.',
+      },
+      {
+        step: '03',
+        heading: 'Core Web Vitals Landing Experiences',
+        detail:
+          'Fast React pages that answer pricing, location, and spec questions cleanly without heavy bloat.',
+      },
+      {
+        step: '04',
+        heading: 'CRM Qualification & Automated Follow-Up',
+        detail:
+          'Filtering casual browsers before your sales or front-desk team calls, while logging every stage cleanly.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'What businesses in Bengaluru benefit most from Supreme Metrix?',
+        answer:
+          'Residential builders and channel partners, D2C personal care & fashion brands, private celebration theatres, clinics, B2B SaaS/industrial teams, and premium event planners.',
+      },
+      {
+        question: 'Do you set up Meta Pixel and Conversion API for Bengaluru startups?',
+        answer:
+          'Yes. Every campaign includes clean event tracking, custom conversion verification, and direct CRM or WhatsApp synchronization.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Performance marketing and Meta Ads agency supporting Bengaluru growth brands',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
+      { label: 'Private Theatre Marketing', path: '/services/private-theatre-marketing' },
+      { label: 'How Meta Ads Work', path: '/how-meta-ads-work' },
+    ],
+  },
+
+  'digital-marketing-agency-hyderabad': {
+    slug: 'digital-marketing-agency-hyderabad',
+    path: '/digital-marketing-agency-hyderabad',
+    title: 'Marketing Agency Hyderabad',
+    categoryLabel: 'Jubilee Hills · Gachibowli · HITEC City · Kokapet',
+    accentColor: '#FF6548',
+    seoTitle: 'Digital Marketing Agency Hyderabad — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Digital marketing & Meta Ads agency in Hyderabad serving Jubilee Hills, Gachibowli, HITEC City & Kokapet for real estate, healthcare, weddings & D2C.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'HYDERABAD HIGH-GROWTH CORRIDORS.',
+    heroIntro:
+      'Hyderabad combines rapid West-corridor residential expansion, booming private celebration venues, specialty clinics, and ambitious D2C brands. We structure Meta Ads and CRM systems tailored to how Hyderabad families and professionals enquire.',
+    aeoSummaryHeading: 'Why do Hyderabad businesses need corridor-specific Meta Ads?',
+    aeoSummaryAnswer:
+      'Hyderabad buyer intent varies sharply between Jubilee Hills/Banjara Hills luxury lifestyle buyers, Gachibowli–Kokapet–Tellapur tech homebuyers, and Secunderabad/East Hyderabad retail catchments—requiring tailored creative angles and bilingual-friendly clarity.',
+    customerRealityHeading: 'Trust, family consultation, and clear location cues drive conversions',
+    customerRealityCopy:
+      'Whether booking a banquet hall, visiting a Kokapet villa, or choosing a specialty clinic, Hyderabad buyers frequently shortlist with family and respond rapidly to respectful WhatsApp brochures and scheduled callbacks.',
+    indianMarketNuance:
+      'Pairing NRI diaspora campaigns (US/UK/Middle East) alongside local West Hyderabad radius targeting unlocks high-ticket real estate and wedding bookings.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'West & Central Hyderabad Micro-Targeting',
+        detail:
+          'Reaching high-intent cohorts across Gachibowli, HITEC City, Kokapet, Financial District, Jubilee Hills, and Kompally.',
+      },
+      {
+        step: '02',
+        heading: 'Visual Reels & Carousel Storytelling',
+        detail:
+          'Highlighting venue scale, property amenities, clinical expertise, or product proof in the first 3 seconds.',
+      },
+      {
+        step: '03',
+        heading: 'High-Speed Mobile Booking Pages',
+        detail:
+          'Clean enquiry pages featuring clear package tiers, floor plans, or consultation booking slots.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp Brochure & CRM Pipeline Sync',
+        detail:
+          'Instant automated brochure delivery paired with counselor and sales-team callback reminders.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you target both local Hyderabad buyers and NRIs?',
+        answer:
+          'Yes. For high-ticket real estate, weddings, and healthcare, we run dedicated ad sets for Hyderabad metro residents alongside targeted NRI diaspora corridors.',
+      },
+      {
+        question: 'Do you help private theatres and wedding venues in Hyderabad?',
+        answer:
+          'Yes. Private celebration lounges, luxury banquet venues, wedding planners, and event entertainers are core verticals we build repeatable lead systems for.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Hyderabad digital marketing and Meta Ads growth team',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Hyderabad Real Estate Leads', path: '/hyderabad-real-estate-leads' },
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+      { label: 'Meta Ads Services India', path: '/meta-ads-services' },
+    ],
+  },
+
+  'digital-marketing-agency-pune': {
+    slug: 'digital-marketing-agency-pune',
+    path: '/digital-marketing-agency-pune',
+    title: 'Marketing Agency Pune',
+    categoryLabel: 'Baner · Koregaon Park · Kharadi · Hinjewadi · Wakad',
+    accentColor: '#1838E8',
+    seoTitle: 'Digital Marketing Agency Pune — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Meta Ads & performance marketing agency in Pune across Baner, Koregaon Park, Kharadi & Hinjewadi for real estate, B2B manufacturing, D2C & education.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'PUNE IT, B2B & CONSUMER GROWTH.',
+    heroIntro:
+      'Pune blends industrial manufacturing hubs in Pimpri-Chinchwad and Chakan with fast-growing IT residential corridors in Hinjewadi, Baner, and Kharadi. We align Meta Ads, landing pages, and CRM systems around Pune buyer behavior.',
+    aeoSummaryHeading: 'How does Supreme Metrix help Pune businesses generate qualified leads?',
+    aeoSummaryAnswer:
+      'We separate Pune campaigns by buyer archetype—industrial OEMs and procurement teams in PCMC/Chakan, IT professionals across Hinjewadi and Kharadi, and weekend cross-city upgraders from Mumbai—connecting every click to CRM-tracked follow-ups.',
+    customerRealityHeading: 'Value-conscious clarity wins over exaggerated claims in Pune',
+    customerRealityCopy:
+      'Pune audiences evaluate practical return—commute time, engineering reliability, transparent fee or project details—before committing to a showroom visit, factory quote, or property tour.',
+    indianMarketNuance:
+      'Cross-corridor Meta campaigns reaching both Pune locals and Mumbai weekend buyers significantly expand qualified pipeline volume for luxury housing and hospitality.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'East–West Pune & PCMC Segmentation',
+        detail:
+          'Targeted campaigns spanning Baner-Balewadi, Wakad-Hinjewadi, Kharadi-Viman Nagar, Koregaon Park, and Chakan industrial belts.',
+      },
+      {
+        step: '02',
+        heading: 'Meta Ads for B2B, Real Estate & D2C',
+        detail:
+          'Tailoring lead forms for technical RFQs, RERA-clear property site visits, and D2C product trials.',
+      },
+      {
+        step: '03',
+        heading: 'Fast Specification & Portfolio Websites',
+        detail:
+          'Clean web pages built to turn hesitant researchers into scheduled phone or WhatsApp conversations.',
+      },
+      {
+        step: '04',
+        heading: 'End-to-End CRM Lead Management',
+        detail:
+          'Preventing missed callbacks during busy weekday or weekend enquiry spikes with structured pipeline alerts.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do you work with Pune B2B manufacturers and engineering firms?',
+        answer:
+          'Yes. We build capability websites, targeted Meta RFQ campaigns, and multi-week CRM quotation pipelines tailored to B2B manufacturing and industrial suppliers.',
+      },
+      {
+        question: 'Can you run dual Pune + Mumbai campaigns for Pune properties or venues?',
+        answer:
+          'Yes. Cross-city feeder targeting from Mumbai and Navi Mumbai into Pune is one of the highest-intent ways to scale high-ticket enquiries.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Digital marketing and Meta Ads execution for Pune growth brands',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Pune Real Estate Leads', path: '/pune-real-estate-leads' },
+      { label: 'B2B Marketing India', path: '/services/b2b-marketing' },
+      { label: 'CRM & Sales Automation', path: '/services/crm-sales-automation' },
+    ],
+  },
+
+  'digital-marketing-agency-chennai': {
+    slug: 'digital-marketing-agency-chennai',
+    path: '/digital-marketing-agency-chennai',
+    title: 'Marketing Agency Chennai',
+    categoryLabel: 'Anna Nagar · Adyar · T. Nagar · OMR · Guindy',
+    accentColor: '#699B24',
+    seoTitle: 'Digital Marketing Agency Chennai — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Performance digital marketing & Meta Ads agency in Chennai serving Anna Nagar, T. Nagar, OMR & Guindy for B2B, retail showrooms, real estate & healthcare.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'CHENNAI TRUST-LED PERFORMANCE.',
+    heroIntro:
+      'From OMR IT corridors and Guindy industrial leaders to Anna Nagar clinics and T. Nagar flagship showrooms, Chennai buyers value substance, transparency, and reliable service over noisy ad gimmicks.',
+    aeoSummaryHeading: 'What works best in Chennai digital marketing and Meta Ads?',
+    aeoSummaryAnswer:
+      'Chennai campaigns succeed when ad creatives lead with credibility—verified approvals, showroom heritage, transparent pricing, and clear neighbourhood accessibility—paired with fast WhatsApp or front-desk callback workflows.',
+    customerRealityHeading: 'Credibility and verification drive higher conversion than loud discounts',
+    customerRealityCopy:
+      'Chennai homeowners, clinic patients, and B2B procurement heads inspect details carefully before sharing their phone number. Clean educational landing pages and respectful follow-up produce far stronger close rates than pushy forms.',
+    indianMarketNuance:
+      'Segmenting OMR–ECR tech households separately from established Anna Nagar, Adyar, and Tambaram family neighbourhoods ensures every rupee reaches relevant buyers.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Chennai Neighbourhood & Corridor Mapping',
+        detail:
+          'Dedicated targeting across OMR, ECR, Guindy, Anna Nagar, Adyar, T. Nagar, Porur, and Sriperumbudur industrial belts.',
+      },
+      {
+        step: '02',
+        heading: 'Trust-First Meta Ads & Video Proof',
+        detail:
+          'Producing clean walkthroughs, explainer Reels, and specification carousels designed for high-consideration buyers.',
+      },
+      {
+        step: '03',
+        heading: 'Mobile-First Enquiry & Storefront UX',
+        detail:
+          'Building fast, bilingual-ready landing pages with instant map directions, WhatsApp chat, and direct booking.',
+      },
+      {
+        step: '04',
+        heading: 'Showroom & Sales Team Lead Routing',
+        detail:
+          'Capturing and tagging every enquiry inside your CRM so front-desk and field teams follow up smoothly.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you help Chennai retail showrooms and clinics drive local walk-ins?',
+        answer:
+          'Yes. Hyper-local pin-code Meta Ads paired with Click-to-WhatsApp appointment booking and storefront direction links consistently boost local showroom and clinic footfall.',
+      },
+      {
+        question: 'Do you support Chennai real estate and B2B industrial companies?',
+        answer:
+          'Yes. Both CMDA/TNRERA real estate launches and industrial B2B manufacturers around Guindy and Sriperumbudur are key sectors we serve.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix Chennai digital marketing and lead generation team',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Chennai Real Estate Leads', path: '/chennai-real-estate-leads' },
+      { label: 'Retail & B2C Marketing', path: '/services/b2c-marketing' },
+      { label: 'Meta Ads Agency India', path: '/meta-ads-agency' },
+    ],
+  },
+
+  'digital-marketing-agency-kolkata': {
+    slug: 'digital-marketing-agency-kolkata',
+    path: '/digital-marketing-agency-kolkata',
+    title: 'Marketing Agency Kolkata',
+    categoryLabel: 'Park Street · Salt Lake · New Town · Ballygunge',
+    accentColor: '#FF6548',
+    seoTitle: 'Digital Marketing Agency Kolkata — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Digital marketing & Meta Ads agency in Kolkata across Park Street, Salt Lake Sector V, New Town & Alipore for weddings, retail, fashion & real estate.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'KOLKATA & EAST INDIA GROWTH.',
+    heroIntro:
+      'Kolkata businesses thrive on cultural resonance, seasonal celebration windows, and trusted word of mouth. From Alipore and Ballygunge wedding and fashion labels to Salt Lake Sector V tech and New Town housing, we help Kolkata brands scale online.',
+    aeoSummaryHeading: 'How do Meta Ads drive measurable enquiries in Kolkata?',
+    aeoSummaryAnswer:
+      'In Kolkata, pairing culturally resonant Reels storytelling and festive/wedding seasonal pacing with clear WhatsApp booking funnels bridges the gap between high Instagram engagement and actual showroom visits or retainers.',
+    customerRealityHeading: 'Bridging South Kolkata heritage buyers and New Town urban families',
+    customerRealityCopy:
+      'Buyer preferences differ markedly across South Kolkata, Salt Lake–New Town, and North Kolkata catchments. Micro-targeting by neighbourhood and life stage keeps ad cost predictable and lead intent genuine.',
+    indianMarketNuance:
+      'Aligning creative bursts with Poila Boishakh, Durga Puja, and peak winter wedding windows maximizes seasonal demand capture across East India.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Kolkata Catchment & Festive Pacing',
+        detail:
+          'Focusing budgets cleanly across South Kolkata, Alipore, Park Street, Salt Lake, New Town Rajarhat, and EM Bypass.',
+      },
+      {
+        step: '02',
+        heading: 'Fashion, Wedding & Retail Reels Engines',
+        detail:
+          'Crafting aesthetic Instagram & Facebook video creatives that turn festive and bridal discovery into direct enquiries.',
+      },
+      {
+        step: '03',
+        heading: 'Fast Storefronts & Lead Landing Pages',
+        detail:
+          'High-speed D2C product pages and service consultation sites built for smooth mobile checkout or WhatsApp chat.',
+      },
+      {
+        step: '04',
+        heading: 'Organized CRM & WhatsApp Retainers',
+        detail:
+          'Converting inquiries across fashion, real estate, and hospitality into organized follow-ups and repeat bookings.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which Kolkata industries see strong returns from Meta Ads?',
+        answer:
+          'Fashion & ethnic wear labels, wedding planners & heritage venues, residential developers in New Town/EM Bypass, specialty clinics, and B2B service providers in Sector V.',
+      },
+      {
+        question: 'Can you scale Kolkata D2C brands to pan-India customers?',
+        answer:
+          'Yes. Many Kolkata apparel, jewellery, and artisan D2C brands start regionally and scale nationwide through structured Advantage+ catalog and Reels funnels.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Digital marketing and Meta Ads growth team serving Kolkata brands',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Kolkata Real Estate Leads', path: '/kolkata-real-estate-leads' },
+      { label: 'Fashion & Apparel Marketing', path: '/fashion-marketing' },
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+    ],
+  },
+
+  'digital-marketing-agency-ahmedabad': {
+    slug: 'digital-marketing-agency-ahmedabad',
+    path: '/digital-marketing-agency-ahmedabad',
+    title: 'Marketing Agency Ahmedabad',
+    categoryLabel: 'SG Highway · Sindhu Bhavan · GIFT City · Bopal',
+    accentColor: '#8657E8',
+    seoTitle: 'Digital Marketing Agency Ahmedabad — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Meta Ads & performance marketing agency in Ahmedabad across SG Highway, Sindhu Bhavan Road & GIFT City for B2B exporters, D2C, real estate & weddings.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'AHMEDABAD COMMERCE & GIFT CITY.',
+    heroIntro:
+      'Ahmedabad is one of India’s most entrepreneurial growth engines—spanning B2B textile and industrial exporters, fast-scaling D2C consumer brands, SG Highway commercial real estate, GIFT City investments, and grand destination weddings.',
+    aeoSummaryHeading: 'How can Ahmedabad businesses scale leads and sales with Meta Ads?',
+    aeoSummaryAnswer:
+      'Ahmedabad businesses scale efficiently when Meta Ads combine crisp ROI/value clarity, direct WhatsApp Business ordering or consultation flows, and strict CRM lead tracking—serving local Gujarat buyers, GIFT City investors, and pan-India D2C customers.',
+    customerRealityHeading: 'Entrepreneurial buyers expect direct numbers, speed, and reliability',
+    customerRealityCopy:
+      'Whether dealing with B2B factory buyers, Sindhu Bhavan Road retail shoppers, or NRI investors looking at Ahmedabad plotting and GIFT City, clear commercial positioning and fast WhatsApp responses outperform vague branding ads.',
+    indianMarketNuance:
+      'Targeting Gujarat industrial hubs alongside affluent Gujarati NRI corridors (US, UK, UAE, East Africa) unlocks high-value real estate, marriage bureau, and wedding inquiries.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Ahmedabad & Gujarat Corridor Targeting',
+        detail:
+          'Reaching high-intent buyers across SG Highway, Sindhu Bhavan Road, Prahlad Nagar, Ambli-Bopal, Science City, and GIFT City.',
+      },
+      {
+        step: '02',
+        heading: 'Direct-Response Meta Ads & Catalog Scaling',
+        detail:
+          'Structured Meta lead forms, Click-to-WhatsApp funnels, and pan-India D2C ecommerce scaling.',
+      },
+      {
+        step: '03',
+        heading: 'B2B, Real Estate & Storefront Web Builds',
+        detail:
+          'Fast React websites engineered for clean catalogue browsing, RFQ capture, and mobile conversion speed.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp & CRM Sales Accountability',
+        detail:
+          'Tracking every enquiry from first ad click to final closed deal or confirmed booking.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do you help Ahmedabad D2C and B2B exporters sell across India and globally?',
+        answer:
+          'Yes. We run both hyper-local Ahmedabad/Gujarat campaigns and pan-India D2C or B2B trade acquisition funnels with clean Pixel and CRM attribution.',
+      },
+      {
+        question: 'Can you run campaigns for GIFT City commercial and luxury wedding brands?',
+        answer:
+          'Yes. We build dedicated funnels for GIFT City residential/commercial launches as well as luxury wedding planners, decorators, and marriage bureaus serving Gujarat and NRI families.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Performance marketing and Meta Ads agency supporting Ahmedabad and Gujarat businesses',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Ahmedabad Real Estate Leads', path: '/ahmedabad-real-estate-leads' },
+      { label: 'Marriage Bureau Marketing', path: '/marriage-bureau-marketing' },
+      { label: 'Meta Ads Pricing India', path: '/meta-ads-pricing' },
+    ],
+  },
+
+  'digital-marketing-agency-delhi': {
+    slug: 'digital-marketing-agency-delhi',
+    path: '/digital-marketing-agency-delhi',
+    title: 'Marketing Agency Delhi',
+    categoryLabel: 'South Delhi · West Delhi · Central & North Delhi · Dwarka',
+    accentColor: '#1838E8',
+    seoTitle: 'Digital Marketing Agency Delhi — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Performance digital marketing & Meta Ads agency in Delhi serving South, West, North & Central Delhi for retail, weddings, real estate, clinics & D2C.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'DELHI MULTI-DISTRICT GROWTH.',
+    heroIntro:
+      'Delhi buyers move across tightly distinct micro-markets—from South Delhi luxury builder floors, bridal couture, and boutique clinics to Pitampura, Rajouri Garden, and Dwarka family businesses, banquet halls, and D2C labels.',
+    aeoSummaryHeading: 'How does Supreme Metrix structure Meta Ads across Delhi?',
+    aeoSummaryAnswer:
+      'We separate Delhi campaigns by district buyer intent—South & Central Delhi luxury retail, weddings, and builder floors versus West, North, and East Delhi family services, clinics, and banquets—connecting every ad directly to fast mobile pages and WhatsApp/CRM follow-ups.',
+    customerRealityHeading: 'South Delhi, West Delhi, and Central Delhi respond to different hooks',
+    customerRealityCopy:
+      'One generic Delhi ad wastes impressions quickly. Tailoring ad tone, showroom proximity, and pricing context to each pocket lets local retailers, wedding planners, and clinics reach decision-makers without noisy clicks.',
+    indianMarketNuance:
+      'Pairing hyper-local 5–10 km radius pin-code campaigns around flagship showrooms or venues with WhatsApp qualification filters dramatically lifts booking and walk-in conversion rates.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Delhi Pin-Code & Neighbourhood Clustering',
+        detail:
+          'Separating South Delhi (GK, Defence Colony, Vasant Vihar), West Delhi (Rajouri Garden, Punjabi Bagh), North Delhi (Pitampura, Model Town), and Dwarka.',
+      },
+      {
+        step: '02',
+        heading: 'Reels & Carousel Creative Testing',
+        detail:
+          'Producing crisp vertical video and offer statics built for bridal couture, weddings, clinics, luxury floors, and retail walk-ins.',
+      },
+      {
+        step: '03',
+        heading: 'Mobile-First Booking & Enquiry Pages',
+        detail:
+          'Fast React landing pages featuring clear neighbourhood directions, transparent service packages, and one-tap WhatsApp chat.',
+      },
+      {
+        step: '04',
+        heading: 'Instant WhatsApp & CRM Lead Routing',
+        detail:
+          'Ensuring every phone, Instagram, and web enquiry enters organized follow-up stages within minutes.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which Delhi businesses work best with Meta Ads?',
+        answer:
+          'Luxury wedding planners, bridal & jewellery boutiques, South Delhi builder-floor developers, aesthetic/dental clinics, private celebration lounges, kids experiences, and D2C fashion brands.',
+      },
+      {
+        question: 'Can you target both Delhi and wider NCR or Punjab feeder markets?',
+        answer:
+          'Yes. We routinely pair local Delhi targeting with Gurugram, Noida, and Punjab feeder campaigns for weddings, marriage bureaus, healthcare, and luxury retail.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix digital marketing and Meta Ads growth team serving Delhi businesses',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Gurugram', path: '/digital-marketing-agency-gurugram' },
+      { label: 'Digital Marketing Agency Noida', path: '/digital-marketing-agency-noida' },
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+    ],
+  },
+
+  'digital-marketing-agency-noida': {
+    slug: 'digital-marketing-agency-noida',
+    path: '/digital-marketing-agency-noida',
+    title: 'Marketing Agency Noida',
+    categoryLabel: 'Sector 18 · Sector 62/63 · Noida Expressway · Greater Noida',
+    accentColor: '#8657E8',
+    seoTitle: 'Digital Marketing Agency Noida — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Digital marketing & Meta Ads agency in Noida & Greater Noida across Sector 18, 62, 132 & Expressway for residential towers, SaaS, clinics & D2C.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'NOIDA & GREATER NOIDA SCALE.',
+    heroIntro:
+      'From Sector 62 and Sector 132 IT/B2B offices to Noida Expressway Sector 150 residential towers, Greater Noida West family townships, and Sector 18 clinics and showrooms, we turn Noida ad impressions into qualified sales conversations.',
+    aeoSummaryHeading: 'What works for Meta Ads and lead generation in Noida & Greater Noida?',
+    aeoSummaryAnswer:
+      'Noida campaigns perform best when they separate residential Expressway/Noida Extension homebuyers, commercial/IT park B2B decision-makers, and local Sector 18–50 retail/clinic audiences—with transparent pricing cues and rapid WhatsApp follow-ups.',
+    customerRealityHeading: 'Expressway, Central Noida, and Greater Noida West need distinct messaging',
+    customerRealityCopy:
+      'Homebuyers looking at Sector 150 luxury residences, families comparing Greater Noida West value flats, and corporate buyers along Sector 62–135 search with totally different budgets and urgency.',
+    indianMarketNuance:
+      'Combining East Delhi + Noida + Greater Noida corridor targeting captures relocating families and business owners across the Yamuna commuter belt efficiently.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Noida Sector & Expressway Segmentation',
+        detail:
+          'Dedicated targeting across Central Noida, Sector 62/63 IT hubs, Noida Expressway (Sector 128–150), and Greater Noida West.',
+      },
+      {
+        step: '02',
+        heading: 'High-Intent Meta Lead & WhatsApp Funnels',
+        detail:
+          'Qualifying budget range, possession timeline, or service scope upfront before your team dials.',
+      },
+      {
+        step: '03',
+        heading: 'Fast Project & Corporate Websites',
+        detail:
+          'High-speed React websites featuring floor plans, B2B capability specs, and clean enquiry UX.',
+      },
+      {
+        step: '04',
+        heading: 'Structured CRM Site-Visit & Quote Tracking',
+        detail:
+          'Syncing every Noida lead directly into CRM pipelines with automated callback reminders.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do you generate real estate and commercial leads in Noida & Greater Noida?',
+        answer:
+          'Yes. We run exclusive Meta Ads campaigns for Noida Expressway luxury apartments, Greater Noida West housing, and commercial retail/IT spaces without shared portal clutter.',
+      },
+      {
+        question: 'Can you help Noida B2B IT firms, clinics, and coaching brands?',
+        answer:
+          'Yes. Beyond real estate, we support Noida B2B companies, specialty clinics, kids play zones, and consumer brands with full-funnel Meta Ads and CRM integration.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Digital marketing and Meta Ads growth team serving Noida and Greater Noida',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Delhi', path: '/digital-marketing-agency-delhi' },
+      { label: 'Digital Marketing Agency Gurugram', path: '/digital-marketing-agency-gurugram' },
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+    ],
+  },
+
+  'digital-marketing-agency-gurugram': {
+    slug: 'digital-marketing-agency-gurugram',
+    path: '/digital-marketing-agency-gurugram',
+    title: 'Marketing Agency Gurugram',
+    categoryLabel: 'Golf Course Rd · Cyber City · Dwarka Expy · SPR · Sohna Rd',
+    accentColor: '#FF6548',
+    seoTitle: 'Digital Marketing Agency Gurugram — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Performance marketing & Meta Ads agency in Gurugram across Golf Course Road, Cyber City, SPR & Dwarka Expressway for real estate, B2B & luxury brands.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'GURUGRAM HIGH-TICKET PERFORMANCE.',
+    heroIntro:
+      'Gurugram is North India’s powerhouse for luxury residential towers, Cyber City corporate decision-makers, D2C consumer founders, and premium hospitality. We architect high-intent Meta Ads, landing pages, and CRM pipelines built for discerning Gurugram audiences.',
+    aeoSummaryHeading: 'Why do Gurugram brands need precision Meta Ads and CRM systems?',
+    aeoSummaryAnswer:
+      'Gurugram features high media competition across Golf Course Road, Dwarka Expressway, SPR, and Cyber City—making sharp audience qualification, credible visual storytelling, Pixel + Conversion API accuracy, and rapid concierge-level WhatsApp follow-up essential to protect ROI.',
+    customerRealityHeading: 'Affluent Gurugram buyers filter out generic discount ads immediately',
+    customerRealityCopy:
+      'Whether evaluating a Dwarka Expressway luxury residence, booking a Golf Course Road banquet or private theatre, or reviewing a Cyber City B2B vendor, prospects expect clarity, polish, and fast responsive communication.',
+    indianMarketNuance:
+      'Extending Gurugram campaigns selectively to South Delhi and NRI feeder cohorts (UAE, UK, Singapore, US) consistently unlocks high-value real estate and luxury wedding conversions.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Gurugram Corridor Micro-Targeting',
+        detail:
+          'Separating Golf Course Road & DLF Phases, Dwarka Expressway, Southern Peripheral Road (SPR), New Gurgaon, Sohna Road, and Cyber City.',
+      },
+      {
+        step: '02',
+        heading: 'Executive Reels, Statics & CAPI Precision',
+        detail:
+          'Pairing editorial-grade ad creatives with server-side Conversion API feedback so Meta optimizes strictly for high-value enquiries.',
+      },
+      {
+        step: '03',
+        heading: 'Premium Brand & Project Web Experiences',
+        detail:
+          'Fast React websites engineered to reassure corporate, HNI, and family decision-makers on mobile.',
+      },
+      {
+        step: '04',
+        heading: 'Concierge WhatsApp & CRM Routing',
+        detail:
+          'Delivering instant project dossiers, venue lookbooks, or discovery call slots straight into your sales pipeline.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do you work with Gurugram real estate channel partners and builders?',
+        answer:
+          'Yes. We build exclusive first-party Meta Ads funnels across Dwarka Expressway, SPR, Golf Course Extension Road, and commercial SCO launches—paired with budget qualification and CRM sync.',
+      },
+      {
+        question: 'Can you help Gurugram B2B SaaS, luxury venues, and D2C brands?',
+        answer:
+          'Yes. Cyber City B2B services, wedding & corporate event venues, private theatres, and modern D2C consumer brands are core areas we serve.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Performance marketing and Meta Ads growth team serving Gurugram and DLF Cyber City',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Delhi', path: '/digital-marketing-agency-delhi' },
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+      { label: 'Digital Marketing Agency Chandigarh', path: '/digital-marketing-agency-chandigarh' },
+    ],
+  },
+
+  'digital-marketing-agency-punjab': {
+    slug: 'digital-marketing-agency-punjab',
+    path: '/digital-marketing-agency-punjab',
+    title: 'Marketing Agency Punjab',
+    categoryLabel: 'Chandigarh · Mohali · Ludhiana · Jalandhar · Amritsar · Patiala',
+    accentColor: '#699B24',
+    seoTitle: 'Digital Marketing Agency Punjab — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Meta Ads & performance marketing agency across Punjab: Chandigarh, Mohali, Ludhiana, Jalandhar & Amritsar for weddings, marriage bureaus, B2B & property.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'PUNJAB & TRICITY MULTI-CITY GROWTH.',
+    heroIntro:
+      'Punjab combines North India’s highest-spending wedding and bridal economy, thriving industrial exporters in Ludhiana and Jalandhar, rapid Tricity real estate growth across Mohali and New Chandigarh, and strong NRI family purchasing power.',
+    aeoSummaryHeading: 'How do Meta Ads drive strong growth across Punjab cities?',
+    aeoSummaryAnswer:
+      'Effective Punjab digital marketing pairs city-specific Meta Ads across Chandigarh, Mohali, Ludhiana, Jalandhar, and Amritsar with NRI diaspora targeting (Canada, UK, Australia, US, UAE) for luxury weddings, marriage bureaus, real estate, B2B exports, and retail showrooms.',
+    customerRealityHeading: 'City pride, family referrals, and NRI demand define Punjab commerce',
+    customerRealityCopy:
+      'Whether a family is shortlisting a big fat Punjabi wedding planner, evaluating an elite marriage bureau, visiting a New Chandigarh township, or sourcing industrial machinery in Ludhiana, personal trust and WhatsApp responsiveness close deals.',
+    indianMarketNuance:
+      'Blending local Punjab city targeting with targeted NRI diaspora corridors unlocks premium budgets across weddings, matchmaking, luxury jewellery, healthcare, and property.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Pan-Punjab & Tricity City Clustering',
+        detail:
+          'Dedicated campaign pockets for Chandigarh–Mohali–Zirakpur, Ludhiana, Jalandhar, Amritsar, Patiala, and Bathinda.',
+      },
+      {
+        step: '02',
+        heading: 'Local + NRI Diaspora Meta Ad Funnels',
+        detail:
+          'Reaching Punjab households alongside Canadian, UK, US, Australian, and UAE NRI decision-makers.',
+      },
+      {
+        step: '03',
+        heading: 'High-Trust Showrooms, Venues & B2B Sites',
+        detail:
+          'Clean mobile-first web experiences highlighting portfolios, verified credentials, and direct WhatsApp consultation.',
+      },
+      {
+        step: '04',
+        heading: 'Discreet & Structured CRM Pipelines',
+        detail:
+          'Managing confidential marriage bureau enquiries, high-budget wedding consultations, and dealer/B2B RFQs cleanly.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which Punjab cities and sectors does Supreme Metrix cover?',
+        answer:
+          'We serve Chandigarh, Mohali, Panchkula, Ludhiana, Jalandhar, Amritsar, Patiala, and Bathinda across Weddings & Singers, Marriage Bureaus, Real Estate, B2B Manufacturing, Jewellery/Bridal Retail, Clinics, and Education.',
+      },
+      {
+        question: 'Can you target NRI families from Punjab for weddings, matchmaking, or property?',
+        answer:
+          'Yes. Structured NRI diaspora campaigns paired with discreet qualification forms and WhatsApp routing are among our highest-converting Punjab growth systems.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix multi-city digital marketing and Meta Ads coverage across Punjab',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Chandigarh', path: '/digital-marketing-agency-chandigarh' },
+      { label: 'Digital Marketing Agency Ludhiana', path: '/digital-marketing-agency-ludhiana' },
+      { label: 'Marriage Bureau Marketing', path: '/marriage-bureau-marketing' },
+    ],
+  },
+
+  'digital-marketing-agency-chandigarh': {
+    slug: 'digital-marketing-agency-chandigarh',
+    path: '/digital-marketing-agency-chandigarh',
+    title: 'Marketing Agency Chandigarh',
+    categoryLabel: 'Chandigarh · Mohali · Panchkula · Zirakpur · New Chandigarh',
+    accentColor: '#1838E8',
+    seoTitle: 'Digital Marketing Agency Chandigarh — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Digital marketing & Meta Ads agency for Chandigarh, Mohali & Tricity serving Zirakpur real estate, NRI marriage bureaus, bridal retail, clinics & B2B.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'CHANDIGARH, MOHALI & TRICITY.',
+    heroIntro:
+      'Serving Chandigarh sectors, Mohali IT & Aerocity, New Chandigarh townships, Zirakpur luxury highways, and Panchkula, we help Tricity brands generate verified enquiries across real estate, weddings, matchmaking, healthcare, and B2B.',
+    aeoSummaryHeading: 'What makes a digital marketing agency effective in Chandigarh & Tricity?',
+    aeoSummaryAnswer:
+      'A Tricity agency needs to bridge Chandigarh’s discerning consumer aesthetics with Mohali/Zirakpur/New Chandigarh property and commercial demand—and extend smoothly across Punjab, Himachal, Haryana, and NRI families via Meta Ads and CRM pipelines.',
+    customerRealityHeading: 'Tricity buyers pull from across Punjab, Haryana, Himachal, and abroad',
+    customerRealityCopy:
+      'Businesses in Sector 17, Sector 22, Elante corridors, Mohali, and Zirakpur do not serve one city alone—they attract regional affluent families and NRIs seeking polished, trustworthy brands.',
+    indianMarketNuance:
+      'Segmenting Chandigarh–Mohali local radius campaigns alongside feeder campaigns across Ludhiana, Jalandhar, Ambala, and NRI belts multiplies qualified bookings.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Tricity & Regional Feeder Targeting',
+        detail:
+          'Reaching Chandigarh sectors, Mohali Aerocity, New Chandigarh, Zirakpur, Panchkula, plus Punjab & Haryana feeder towns.',
+      },
+      {
+        step: '02',
+        heading: 'Real Estate, Bridal & Clinic Meta Ads',
+        detail:
+          'Crafting refined Reels and static funnels for luxury flats, wedding venues, matchmaking, aesthetic clinics, and retail.',
+      },
+      {
+        step: '03',
+        heading: 'Clean Portfolio & Lead Capture Websites',
+        detail:
+          'Fast React pages engineered for smooth WhatsApp enquiries and zero clutter.',
+      },
+      {
+        step: '04',
+        heading: 'CRM Follow-Up & Appointment Sync',
+        detail:
+          'Organizing Tricity walk-ins, NRI video consultations, and property site visits inside structured CRM stages.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Do you cover Mohali, Zirakpur, New Chandigarh, and Panchkula alongside Chandigarh?',
+        answer:
+          'Yes. All our Tricity growth campaigns unify Chandigarh, Mohali, Zirakpur, New Chandigarh, and Panchkula while keeping budget control by micro-location.',
+      },
+      {
+        question: 'Do you work with Chandigarh marriage bureaus, wedding planners, and real estate builders?',
+        answer:
+          'Yes. Tricity luxury real estate, big fat wedding planners, singers/event artists, and discreet marriage bureaus are among our strongest North India verticals.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Digital marketing and Meta Ads growth team serving Chandigarh, Mohali, and Tricity',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Punjab', path: '/digital-marketing-agency-punjab' },
+      { label: 'Digital Marketing Agency Ludhiana', path: '/digital-marketing-agency-ludhiana' },
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+    ],
+  },
+
+  'digital-marketing-agency-ludhiana': {
+    slug: 'digital-marketing-agency-ludhiana',
+    path: '/digital-marketing-agency-ludhiana',
+    title: 'Marketing Agency Ludhiana',
+    categoryLabel: 'Sarabha Nagar · Ferozepur Rd · Pakhowal Rd · Industrial Focal Point',
+    accentColor: '#FF6548',
+    seoTitle: 'Digital Marketing Agency Ludhiana — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Meta Ads & performance agency in Ludhiana for Sarabha Nagar & Pakhowal Road showrooms, knitwear/textile B2B exporters, big fat weddings & real estate.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'LUDHIANA INDUSTRY, WEDDINGS & RETAIL.',
+    heroIntro:
+      'Ludhiana is one of India’s wealthiest entrepreneurial hubs—spanning global textile, knitwear, cycle, and auto-parts B2B manufacturers alongside opulent Ferozepur Road and Pakhowal Road bridal showrooms, luxury housing, and grand Punjabi weddings.',
+    aeoSummaryHeading: 'How can Ludhiana businesses generate leads and sales via Meta Ads?',
+    aeoSummaryAnswer:
+      'Ludhiana businesses win on Meta Ads by separating B2B dealer/distributor RFQ funnels for Focal Point manufacturers from affluent family-targeted Reels campaigns for Sarabha Nagar showrooms, Pakhowal Road villas, wedding decorators, and marriage bureaus.',
+    customerRealityHeading: 'Ludhiana mixes massive B2B industrial scale with luxury family spending',
+    customerRealityCopy:
+      'Generic national ad templates fail in Ludhiana. Industrial buyers seek factory capacity and distributor margins, while luxury wedding, jewellery, and property clients want prestige, privacy, and warm personal attention.',
+    indianMarketNuance:
+      'Combining Ludhiana–Mullanpur–Malwa catchment campaigns with UK/Canada/US NRI targeting unlocks outsized demand for villas, bridal couture, and marriage bureaus.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Showroom, Luxury Corridor & B2B Segmentation',
+        detail:
+          'Targeting Sarabha Nagar, Ferozepur Road, Pakhowal Road, Model Town, and national B2B trade buyers accurately.',
+      },
+      {
+        step: '02',
+        heading: 'Bridal, Wedding & B2B Trade Meta Funnels',
+        detail:
+          'Pairing aspirational Reels showcases for weddings and retail with high-intent distributor/OEM lead forms for factories.',
+      },
+      {
+        step: '03',
+        heading: 'Catalogue & Capability Web Builds',
+        detail:
+          'Fast React product catalogues, bridal lookbooks, and B2B export capability websites built to convert.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp & CRM Dealer / Client Follow-Up',
+        detail:
+          'Keeping every wholesale enquiry, bridal appointment, and family consultation tracked neatly.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you generate pan-India B2B distributor leads for Ludhiana apparel and manufacturing firms?',
+        answer:
+          'Yes. We run targeted B2B Meta campaigns reaching wholesale buyers, retail store owners, and procurement heads across India while filtering minimum order quantities.',
+      },
+      {
+        question: 'Do you work with Ludhiana wedding venues, decorators, jewellers, and marriage bureaus?',
+        answer:
+          'Yes. Big fat Punjabi wedding planners, luxury decorators, live event artists, jewellery showrooms, and confidential marriage bureaus are core Ludhiana categories we scale.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Performance marketing and Meta Ads growth team serving Ludhiana businesses',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Punjab', path: '/digital-marketing-agency-punjab' },
+      { label: 'Digital Marketing Agency Jalandhar', path: '/digital-marketing-agency-jalandhar' },
+      { label: 'B2B Marketing India', path: '/services/b2b-marketing' },
+    ],
+  },
+
+  'digital-marketing-agency-jalandhar': {
+    slug: 'digital-marketing-agency-jalandhar',
+    path: '/digital-marketing-agency-jalandhar',
+    title: 'Marketing Agency Jalandhar',
+    categoryLabel: 'Model Town · GT Road · Phagwara · Doaba & NRI Corridors',
+    accentColor: '#8657E8',
+    seoTitle: 'Digital Marketing Agency Jalandhar — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Digital marketing & Meta Ads agency in Jalandhar for Model Town retail, sports/surgical B2B manufacturing, NRI marriage bureaus, weddings & real estate.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'JALANDHAR & DOABA NRI GROWTH.',
+    heroIntro:
+      'Jalandhar stands at the center of Punjab’s Doaba belt—known for global sports goods and surgical/hand-tool B2B manufacturing, thriving Model Town luxury retail and clinics, big destination-style Punjabi weddings, and strong overseas NRI connections.',
+    aeoSummaryHeading: 'How do Meta Ads deliver qualified enquiries for Jalandhar businesses?',
+    aeoSummaryAnswer:
+      'In Jalandhar, Meta Ads work best when combining hyper-local Model Town & GT Road showroom/clinic campaigns with Doaba-wide coverage (Phagwara, Hoshiarpur, Kapurthala, Nakodar) and respectful NRI family targeting for real estate, weddings, and marriage bureaus.',
+    customerRealityHeading: 'Doaba families and overseas NRIs make high-trust buying decisions together',
+    customerRealityCopy:
+      'Whether choosing an aesthetic clinic, booking an event artist or wedding decorator, registering with a marriage bureau, or sourcing sports/surgical B2B supplies, Jalandhar audiences respond to authentic proof and instant WhatsApp clarity.',
+    indianMarketNuance:
+      'Targeting Jalandhar & Doaba alongside UK, Canada, US, and Australian Punjabi diaspora audiences creates strong year-round pipeline momentum.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Jalandhar, Doaba & NRI Diaspora Targeting',
+        detail:
+          'Covering Model Town, GT Road, Urban Estate, Phagwara, Hoshiarpur, Kapurthala, and key overseas NRI corridors.',
+      },
+      {
+        step: '02',
+        heading: 'Clinic, Retail, Wedding & B2B Meta Ads',
+        detail:
+          'Tailored Reels and Lead Forms for healthcare, bridal/jewellery retail, B2B exporters, and event talent.',
+      },
+      {
+        step: '03',
+        heading: 'Fast Mobile Landing Pages & WhatsApp UX',
+        detail:
+          'Clean pages designed for NRI family sharing on WhatsApp and quick consultation booking.',
+      },
+      {
+        step: '04',
+        heading: 'Discreet CRM Qualification & Follow-Up',
+        detail:
+          'Filtering intent cleanly before counselor or sales-team callbacks.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can Jalandhar clinics, marriage bureaus, and wedding vendors reach NRI clients safely?',
+        answer:
+          'Yes. We design dignified, policy-compliant Meta Ads campaigns reaching overseas Punjabi households alongside local Jalandhar & Doaba families.',
+      },
+      {
+        question: 'Do you also support Jalandhar sports goods, hand-tool, and D2C brands?',
+        answer:
+          'Yes. We build both pan-India D2C e-commerce Meta Ads funnels and B2B distributor/export enquiry pipelines.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Digital marketing and Meta Ads agency supporting Jalandhar and Doaba businesses',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Punjab', path: '/digital-marketing-agency-punjab' },
+      { label: 'Digital Marketing Agency Amritsar', path: '/digital-marketing-agency-amritsar' },
+      { label: 'Marriage Bureau Marketing', path: '/marriage-bureau-marketing' },
+    ],
+  },
+
+  'digital-marketing-agency-amritsar': {
+    slug: 'digital-marketing-agency-amritsar',
+    path: '/digital-marketing-agency-amritsar',
+    title: 'Marketing Agency Amritsar',
+    categoryLabel: 'Ranjit Avenue · Mall Road · Lawrence Rd · Majha Belt',
+    accentColor: '#699B24',
+    seoTitle: 'Digital Marketing Agency Amritsar — Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Performance digital marketing & Meta Ads agency in Amritsar serving Ranjit Avenue & Mall Road for heritage weddings, hospitality, jewellery, retail & NRI leads.',
+    h1Main: 'DIGITAL MARKETING AGENCY',
+    h1Highlight: 'AMRITSAR HERITAGE, RETAIL & HOSPITALITY.',
+    heroIntro:
+      'Amritsar combines vibrant Ranjit Avenue & Lawrence Road retail, luxury boutique hospitality, heritage destination weddings, specialty healthcare, and high-intent Majha and NRI real estate demand. We build Meta Ads and CRM systems tailored for Amritsar growth.',
+    aeoSummaryHeading: 'How should Amritsar brands use Meta Ads to drive bookings and walk-ins?',
+    aeoSummaryAnswer:
+      'Amritsar brands grow fastest by pairing visually rich Reels showcasing hospitality, bridal couture, wedding venues, or properties across Amritsar and Majha feeder towns with instant WhatsApp brochure delivery and organized CRM callbacks.',
+    customerRealityHeading: 'Amritsar attracts shoppers, wedding families, and travellers from across North India',
+    customerRealityCopy:
+      'Great Amritsar restaurants, luxury hotels, wedding planners, jewellers, and clinics draw clients not only from Ranjit Avenue and Mall Road, but across Gurdaspur, Batala, Pathankot, Jalandhar, Delhi NCR, and NRI visitors.',
+    indianMarketNuance:
+      'Running dual hyper-local Amritsar campaigns plus Delhi NCR & NRI feeder campaigns maximizes room buyouts, wedding retainers, and flagship showroom appointments.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Amritsar, Majha & Feeder Metro Reach',
+        detail:
+          'Reaching Ranjit Avenue, Mall Road, Majha towns, plus Delhi NCR and overseas NRI visitors planning Amritsar weddings or trips.',
+      },
+      {
+        step: '02',
+        heading: 'Hospitality, Bridal & Real Estate Meta Ads',
+        detail:
+          'Crafting evocative Instagram Reels and carousels that convert aesthetic discovery into direct booking enquiries.',
+      },
+      {
+        step: '03',
+        heading: 'High-Converting Booking & Enquiry Pages',
+        detail:
+          'Mobile-first sites built for instant WhatsApp table, venue, clinic, or site-visit scheduling.',
+      },
+      {
+        step: '04',
+        heading: 'Structured CRM & Seasonal Pipeline Sync',
+        detail:
+          'Tracking festive, wedding, and property enquiries cleanly through confirmation.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you help Amritsar wedding venues, planners, and hotels book out-of-city weddings?',
+        answer:
+          'Yes. We pair local Amritsar awareness with targeted feeder campaigns across Delhi NCR, Chandigarh, Ludhiana, and NRI corridors for multi-day heritage weddings.',
+      },
+      {
+        question: 'Do you work with Amritsar retail showrooms, clinics, and property developers?',
+        answer:
+          'Yes. Ranjit Avenue showrooms, healthcare clinics, apparel/jewellery D2C brands, and approved residential/commercial developments are key sectors we serve.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix digital marketing and Meta Ads growth team serving Amritsar businesses',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Digital Marketing Agency Punjab', path: '/digital-marketing-agency-punjab' },
+      { label: 'Digital Marketing Agency Chandigarh', path: '/digital-marketing-agency-chandigarh' },
+      { label: 'Destination Wedding Marketing', path: '/destination-wedding-marketing' },
+    ],
+  },
 };
 
 export const SEO_LANDING_LIST = Object.values(SEO_LANDING_PAGES);

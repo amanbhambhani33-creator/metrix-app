@@ -200,25 +200,76 @@ export default function IndustriesPage() {
             </p>
           </div>
 
-          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-5">
+          <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 xl:grid-cols-7">
             {INDIAN_CITIES.map((city) => (
-              <div
+              <Link
                 key={city.name}
+                to={city.path}
                 data-reveal
-                className="rounded-xl border border-white/12 bg-white/[0.04] p-5"
+                className="group rounded-xl border border-white/12 bg-white/[0.04] p-5 transition-colors hover:border-[#A5E65A] hover:bg-white/[0.08]"
               >
                 <div className="flex items-center gap-2">
                   <MapPin className="h-4 w-4 text-[#A5E65A]" aria-hidden="true" />
-                  <h3 className="font-heading text-base font-bold text-white">{city.name}</h3>
+                  <h3 className="font-heading text-base font-bold text-white group-hover:text-[#A5E65A]">
+                    {city.name}
+                  </h3>
                 </div>
                 <p className="mt-2.5 text-xs leading-relaxed text-white/75 sm:text-sm">
                   {city.focus}
                 </p>
-              </div>
+              </Link>
             ))}
           </div>
 
           <div className="mt-12 border-t border-white/12 pt-10" data-reveal>
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
+                  North India, Punjab &amp; Tier-1 Metro Coverage
+                </p>
+                <h3 className="mt-1.5 font-heading text-xl font-extrabold text-white sm:text-2xl">
+                  Digital Marketing &amp; Meta Ads Hubs Across India
+                </h3>
+              </div>
+              <Link
+                to="/meta-ads-agency"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#A5E65A] hover:underline"
+              >
+                <span>Pan-India Meta Ads Agency</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+              {[
+                { city: 'Delhi', path: '/digital-marketing-agency-delhi' },
+                { city: 'Noida', path: '/digital-marketing-agency-noida' },
+                { city: 'Gurugram', path: '/digital-marketing-agency-gurugram' },
+                { city: 'Delhi NCR', path: '/digital-marketing-agency-delhi-ncr' },
+                { city: 'Punjab', path: '/digital-marketing-agency-punjab' },
+                { city: 'Chandigarh', path: '/digital-marketing-agency-chandigarh' },
+                { city: 'Ludhiana', path: '/digital-marketing-agency-ludhiana' },
+                { city: 'Jalandhar', path: '/digital-marketing-agency-jalandhar' },
+                { city: 'Amritsar', path: '/digital-marketing-agency-amritsar' },
+                { city: 'Mumbai', path: '/digital-marketing-agency-mumbai' },
+                { city: 'Bengaluru', path: '/digital-marketing-agency-bangalore' },
+                { city: 'Hyderabad', path: '/digital-marketing-agency-hyderabad' },
+                { city: 'Pune', path: '/digital-marketing-agency-pune' },
+                { city: 'Chennai', path: '/digital-marketing-agency-chennai' },
+                { city: 'Kolkata', path: '/digital-marketing-agency-kolkata' },
+                { city: 'Ahmedabad', path: '/digital-marketing-agency-ahmedabad' },
+              ].map((hub) => (
+                <Link
+                  key={hub.path}
+                  to={hub.path}
+                  className="flex min-h-[44px] items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-xs font-bold text-white transition-colors hover:border-[#A5E65A] hover:bg-[#A5E65A] hover:text-[#101D35] sm:text-sm"
+                >
+                  {hub.city}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-10 border-t border-white/12 pt-10" data-reveal>
             <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
               <div>
                 <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">

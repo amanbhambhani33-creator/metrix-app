@@ -36,7 +36,26 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           url: SITE_URL,
           telephone: '+91-9667173693',
         },
-        areaServed: ['Delhi NCR', 'Mumbai', 'Bengaluru', 'Hyderabad', 'Pune', 'India'],
+        areaServed: [
+          { '@type': 'Country', name: 'India' },
+          { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
+          { '@type': 'AdministrativeArea', name: 'Punjab' },
+          { '@type': 'City', name: 'New Delhi' },
+          { '@type': 'City', name: 'Gurugram' },
+          { '@type': 'City', name: 'Noida' },
+          { '@type': 'City', name: 'Chandigarh' },
+          { '@type': 'City', name: 'Mohali' },
+          { '@type': 'City', name: 'Ludhiana' },
+          { '@type': 'City', name: 'Jalandhar' },
+          { '@type': 'City', name: 'Amritsar' },
+          { '@type': 'City', name: 'Mumbai' },
+          { '@type': 'City', name: 'Bengaluru' },
+          { '@type': 'City', name: 'Hyderabad' },
+          { '@type': 'City', name: 'Pune' },
+          { '@type': 'City', name: 'Chennai' },
+          { '@type': 'City', name: 'Kolkata' },
+          { '@type': 'City', name: 'Ahmedabad' },
+        ],
         description: page.seoDescription,
         url: `${SITE_URL}${page.path}`,
       },
@@ -453,6 +472,68 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
                   >
                     <span>{hub.label}</span>
                     <ArrowRight className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {(page.path.startsWith('/digital-marketing-agency-') ||
+        page.formDefaultService === 'Meta Ads & Performance Marketing') && (
+        <section className="border-t border-[#E5EAF2] bg-[#F5F8FC] py-12 sm:py-14">
+          <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8]">
+                  Tier-1 Indian Metro Coverage
+                </p>
+                <h2 className="mt-1.5 font-heading text-xl font-extrabold text-[#202431] sm:text-2xl">
+                  Digital Marketing &amp; Meta Ads Agency Hubs Across India
+                </h2>
+              </div>
+              <Link
+                to="/meta-ads-agency"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#1838E8] hover:underline"
+              >
+                <span>Pan-India Meta Ads Agency</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+              {[
+                { city: 'Delhi', path: '/digital-marketing-agency-delhi' },
+                { city: 'Noida', path: '/digital-marketing-agency-noida' },
+                { city: 'Gurugram', path: '/digital-marketing-agency-gurugram' },
+                { city: 'Delhi NCR', path: '/digital-marketing-agency-delhi-ncr' },
+                { city: 'Punjab', path: '/digital-marketing-agency-punjab' },
+                { city: 'Chandigarh', path: '/digital-marketing-agency-chandigarh' },
+                { city: 'Ludhiana', path: '/digital-marketing-agency-ludhiana' },
+                { city: 'Jalandhar', path: '/digital-marketing-agency-jalandhar' },
+                { city: 'Amritsar', path: '/digital-marketing-agency-amritsar' },
+                { city: 'Mumbai', path: '/digital-marketing-agency-mumbai' },
+                { city: 'Bengaluru', path: '/digital-marketing-agency-bangalore' },
+                { city: 'Hyderabad', path: '/digital-marketing-agency-hyderabad' },
+                { city: 'Pune', path: '/digital-marketing-agency-pune' },
+                { city: 'Chennai', path: '/digital-marketing-agency-chennai' },
+                { city: 'Kolkata', path: '/digital-marketing-agency-kolkata' },
+                { city: 'Ahmedabad', path: '/digital-marketing-agency-ahmedabad' },
+              ].map((hub) => {
+                const isCurrent = page.path === hub.path;
+                return (
+                  <Link
+                    key={hub.path}
+                    to={hub.path}
+                    className={`flex min-h-[48px] items-center justify-center gap-1.5 rounded-xl border px-3 py-2.5 text-center text-xs font-bold transition-colors sm:text-sm ${
+                      isCurrent
+                        ? 'border-[#1838E8] bg-[#1838E8] text-white'
+                        : 'border-[#E5EAF2] bg-white text-[#202431] hover:border-[#1838E8] hover:text-[#1838E8]'
+                    }`}
+                  >
+                    <MapPin className="h-3.5 w-3.5 shrink-0" aria-hidden="true" />
+                    <span>{hub.city}</span>
                   </Link>
                 );
               })}

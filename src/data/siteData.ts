@@ -24,42 +24,72 @@ export const IMAGES = {
 export const INDIAN_CITIES = [
   {
     name: 'Delhi',
+    path: '/digital-marketing-agency-delhi',
     focus: 'Retail, weddings, banquets, healthcare clinics, and high-volume consumer services across South, West, and Central Delhi.',
   },
   {
     name: 'Gurugram',
+    path: '/digital-marketing-agency-gurugram',
     focus: 'Luxury residential real estate, Golf Course Road developments, B2B SaaS, and corporate enterprise lead generation.',
   },
   {
     name: 'Noida',
+    path: '/digital-marketing-agency-noida',
     focus: 'Expressway residential towers, commercial IT parks, coaching institutes, and regional D2C brands.',
   },
   {
+    name: 'Chandigarh & Mohali',
+    path: '/digital-marketing-agency-chandigarh',
+    focus: 'Tricity luxury real estate, Zirakpur & New Chandigarh townships, NRI marriage bureaus, bridal retail, and clinics.',
+  },
+  {
+    name: 'Ludhiana',
+    path: '/digital-marketing-agency-ludhiana',
+    focus: 'Textile & knitwear B2B exporters, Sarabha Nagar showrooms, big fat Punjabi weddings, and luxury residential villas.',
+  },
+  {
+    name: 'Jalandhar',
+    path: '/digital-marketing-agency-jalandhar',
+    focus: 'Sports & surgical B2B manufacturing, Model Town clinics & retail, and NRI family pipelines across the Doaba belt.',
+  },
+  {
+    name: 'Amritsar',
+    path: '/digital-marketing-agency-amritsar',
+    focus: 'Heritage hospitality, Ranjit Avenue bridal & jewellery showrooms, destination weddings, and Majha real estate.',
+  },
+  {
     name: 'Mumbai',
+    path: '/digital-marketing-agency-mumbai',
     focus: 'Premium property launches, boutique D2C labels, financial advisory, and large-format corporate events.',
   },
   {
     name: 'Bengaluru',
+    path: '/digital-marketing-agency-bangalore',
     focus: 'B2B technology companies, D2C consumer brands, private theatres, and high-intent residential projects.',
   },
   {
     name: 'Hyderabad',
+    path: '/digital-marketing-agency-hyderabad',
     focus: 'West Hyderabad real estate corridors, private celebration venues, hospitality, and healthcare growth.',
   },
   {
     name: 'Chennai',
+    path: '/digital-marketing-agency-chennai',
     focus: 'Industrial B2B manufacturing, automotive suppliers, residential townships, and regional consumer brands.',
   },
   {
     name: 'Kolkata',
+    path: '/digital-marketing-agency-kolkata',
     focus: 'Heritage wedding venues, retail showrooms, education, and real estate developments.',
   },
   {
     name: 'Pune',
+    path: '/digital-marketing-agency-pune',
     focus: 'IT-corridor housing projects, manufacturing units, D2C startups, and hospitality experiences.',
   },
   {
     name: 'Ahmedabad',
+    path: '/digital-marketing-agency-ahmedabad',
     focus: 'Industrial B2B exporters, textile and D2C commerce, luxury plotting, and wedding destinations.',
   },
 ] as const;

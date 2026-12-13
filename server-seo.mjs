@@ -18,6 +18,25 @@ const LEGACY_REDIRECTS = {
   '/wedding-planners': '/wedding-planner-marketing',
   '/marriage-bureau': '/marriage-bureau-marketing',
   '/artist-booking': '/artist-booking-event-marketing',
+  '/delhi-ncr-marketing': '/digital-marketing-agency-delhi-ncr',
+  '/delhi-marketing': '/digital-marketing-agency-delhi',
+  '/noida-marketing': '/digital-marketing-agency-noida',
+  '/gurugram-marketing': '/digital-marketing-agency-gurugram',
+  '/gurgaon-marketing': '/digital-marketing-agency-gurugram',
+  '/digital-marketing-agency-gurgaon': '/digital-marketing-agency-gurugram',
+  '/punjab-marketing': '/digital-marketing-agency-punjab',
+  '/chandigarh-marketing': '/digital-marketing-agency-chandigarh',
+  '/ludhiana-marketing': '/digital-marketing-agency-ludhiana',
+  '/jalandhar-marketing': '/digital-marketing-agency-jalandhar',
+  '/amritsar-marketing': '/digital-marketing-agency-amritsar',
+  '/mumbai-marketing': '/digital-marketing-agency-mumbai',
+  '/bangalore-marketing': '/digital-marketing-agency-bangalore',
+  '/bengaluru-marketing': '/digital-marketing-agency-bangalore',
+  '/hyderabad-marketing': '/digital-marketing-agency-hyderabad',
+  '/pune-marketing': '/digital-marketing-agency-pune',
+  '/chennai-marketing': '/digital-marketing-agency-chennai',
+  '/kolkata-marketing': '/digital-marketing-agency-kolkata',
+  '/ahmedabad-marketing': '/digital-marketing-agency-ahmedabad',
 };
 
 const NON_SERVICE_ROUTES = new Set([
@@ -120,7 +139,7 @@ function getRoutePriority(routePath) {
     routePath === '/artist-booking-event-marketing' ||
     routePath === '/wedding-decorator-marketing' ||
     routePath === '/marriage-bureau-marketing' ||
-    routePath === '/digital-marketing-agency-delhi-ncr' ||
+    routePath.startsWith('/digital-marketing-agency-') ||
     routePath === '/services' ||
     routePath === '/work' ||
     routePath === '/contact'
@@ -217,6 +236,24 @@ export function renderMarkdownForRoute(reqPath, routeMeta, siteBase) {
         `- [How Meta Ads Work](${siteBase}/how-meta-ads-work)`,
         `- [Meta Ads vs Google Ads](${siteBase}/meta-ads-vs-google-ads)`,
         `- [All 14 Services](${siteBase}/services)`,
+        '',
+        '## Multi-City Indian Digital Marketing & Meta Ads Hubs',
+        `- [Digital Marketing Agency Delhi](${siteBase}/digital-marketing-agency-delhi)`,
+        `- [Digital Marketing Agency Noida](${siteBase}/digital-marketing-agency-noida)`,
+        `- [Digital Marketing Agency Gurugram](${siteBase}/digital-marketing-agency-gurugram)`,
+        `- [Digital Marketing Agency Delhi NCR](${siteBase}/digital-marketing-agency-delhi-ncr)`,
+        `- [Digital Marketing Agency Punjab](${siteBase}/digital-marketing-agency-punjab)`,
+        `- [Digital Marketing Agency Chandigarh](${siteBase}/digital-marketing-agency-chandigarh)`,
+        `- [Digital Marketing Agency Ludhiana](${siteBase}/digital-marketing-agency-ludhiana)`,
+        `- [Digital Marketing Agency Jalandhar](${siteBase}/digital-marketing-agency-jalandhar)`,
+        `- [Digital Marketing Agency Amritsar](${siteBase}/digital-marketing-agency-amritsar)`,
+        `- [Digital Marketing Agency Mumbai](${siteBase}/digital-marketing-agency-mumbai)`,
+        `- [Digital Marketing Agency Bangalore](${siteBase}/digital-marketing-agency-bangalore)`,
+        `- [Digital Marketing Agency Hyderabad](${siteBase}/digital-marketing-agency-hyderabad)`,
+        `- [Digital Marketing Agency Pune](${siteBase}/digital-marketing-agency-pune)`,
+        `- [Digital Marketing Agency Chennai](${siteBase}/digital-marketing-agency-chennai)`,
+        `- [Digital Marketing Agency Kolkata](${siteBase}/digital-marketing-agency-kolkata)`,
+        `- [Digital Marketing Agency Ahmedabad](${siteBase}/digital-marketing-agency-ahmedabad)`,
         '',
         '## Real Estate & Tier-1 City Leads',
         `- [Real Estate Leads Pan-India](${siteBase}/real-estate-leads)`,
@@ -377,15 +414,24 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
         },
       },
       areaServed: [
-        'Delhi NCR',
-        'Mumbai',
-        'Bengaluru',
-        'Hyderabad',
-        'Pune',
-        'Chennai',
-        'Kolkata',
-        'Ahmedabad',
-        'India',
+        { '@type': 'Country', name: 'India' },
+        { '@type': 'AdministrativeArea', name: 'Delhi NCR', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'AdministrativeArea', name: 'Punjab', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'New Delhi', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Gurugram', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Noida', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Chandigarh', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Mohali', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Ludhiana', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Jalandhar', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Amritsar', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Mumbai', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Bengaluru', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Hyderabad', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Pune', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Chennai', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Kolkata', containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'City', name: 'Ahmedabad', containedInPlace: { '@type': 'Country', name: 'India' } },
       ],
     });
   }
@@ -397,7 +443,6 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
 
   const gscCode = process.env.GOOGLE_SITE_VERIFICATION?.trim();
   const extraHeadTags = [
-    '<meta property="og:locale" content="en_IN" />',
     '<meta property="og:image:width" content="1200" />',
     '<meta property="og:image:height" content="630" />',
     '<meta name="author" content="Supreme Metrix" />',
@@ -417,6 +462,14 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     .replace(
       /<link\s+rel="canonical"\s+href="[\s\S]*?"\s*\/>/,
       `<link rel="canonical" href="${canonicalUrl}" />`
+    )
+    .replace(
+      /<link\s+rel="alternate"\s+hreflang="en-IN"\s+href="[\s\S]*?"\s*\/>/,
+      `<link rel="alternate" hreflang="en-IN" href="${canonicalUrl}" />`
+    )
+    .replace(
+      /<link\s+rel="alternate"\s+hreflang="x-default"\s+href="[\s\S]*?"\s*\/>/,
+      `<link rel="alternate" hreflang="x-default" href="${canonicalUrl}" />`
     )
     .replace(
       /<meta\s+property="og:title"\s+content="[\s\S]*?"\s*\/>/,
@@ -467,6 +520,7 @@ export function setSeoHtmlHeaders(res, isKnownRoute, siteBase) {
       ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
       : 'noindex, nofollow'
   );
+  res.setHeader('Content-Language', 'en-IN');
   res.setHeader('Link', `<${siteBase}/llms.txt>; rel="alternate"; type="text/plain"`);
   res.setHeader('Vary', 'Accept');
 }
