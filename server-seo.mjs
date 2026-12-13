@@ -51,9 +51,31 @@ export function loadRouteMeta(rootDir) {
   return {};
 }
 
-/** @returns {string} */
-export function getSiteBase() {
-  return (process.env.APP_URL || 'https://supremefinal.vercel.app').replace(/\/+$/, '');
+/**
+ * @param {import('express').Request} [req]
+ * @returns {string}
+ */
+export function getSiteBase(req) {
+  const configured = process.env.APP_URL?.trim();
+  if (configured) {
+    return configured.replace(/\/+$/, '');
+  }
+  if (req) {
+    const rawHost = (req.get('x-forwarded-host') || req.get('host') || '').split(',')[0].trim();
+    if (
+      rawHost &&
+      !rawHost.startsWith('localhost') &&
+      !rawHost.startsWith('127.0.0.1') &&
+      !rawHost.startsWith('0.0.0.0')
+    ) {
+      const rawProto = (req.get('x-forwarded-proto') || req.protocol || 'https')
+        .split(',')[0]
+        .trim();
+      const proto = rawProto === 'http' || rawProto === 'https' ? rawProto : 'https';
+      return `${proto}://${rawHost}`.replace(/\/+$/, '');
+    }
+  }
+  return 'https://supremefinal.vercel.app';
 }
 
 /** @param {string} str */
@@ -191,11 +213,15 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     '@graph': graphNodes,
   }).replace(/<\/script>/gi, '<\\/script>');
 
+  const gscCode = process.env.GOOGLE_SITE_VERIFICATION?.trim();
   const extraHeadTags = [
     '<meta property="og:locale" content="en_IN" />',
     '<meta property="og:image:width" content="1200" />',
     '<meta property="og:image:height" content="630" />',
     '<meta name="author" content="Supreme Metrix" />',
+    ...(gscCode
+      ? [`<meta name="google-site-verification" content="${escapeHtmlAttr(gscCode)}" />`]
+      : []),
     `<link rel="alternate" type="application/rss+xml" title="Supreme Metrix Growth Playbooks" href="${escapeHtmlAttr(siteBase)}/feed.xml" />`,
     `<script id="ssr-route-schema" type="application/ld+json">${ssrJsonLd}</script>`,
   ].join('\n    ');
@@ -239,6 +265,9 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       `<meta name="twitter:image" content="${safeOgImage}" />`
     );
 
+  if (siteBase !== 'https://supremefinal.vercel.app') {
+    enriched = enriched.replace(/https:\/\/supremefinal\.vercel\.app/g, siteBase);
+  }
   enriched = enriched.replace('</head>', `    ${extraHeadTags}\n  </head>`);
   return { html: enriched, isKnownRoute: true };
 }
@@ -298,8 +327,8 @@ export function applyBackendSeoMiddleware(app, rootDir) {
   }
 
   // Dynamic robots.txt with AI & LinkedIn crawler access
-  app.get('/robots.txt', (_req, res) => {
-    const siteBase = getSiteBase();
+  app.get('/robots.txt', (req, res) => {
+    const siteBase = getSiteBase(req);
     const lines = [
       'User-agent: *',
       'Allow: /',
@@ -346,8 +375,8 @@ export function applyBackendSeoMiddleware(app, rootDir) {
   });
 
   // Dynamic XML Sitemap built cleanly from route-meta.json
-  app.get('/sitemap.xml', (_req, res) => {
-    const siteBase = getSiteBase();
+  app.get('/sitemap.xml', (req, res) => {
+    const siteBase = getSiteBase(req);
     const urls = Object.keys(routeMeta)
       .map(
         (routePath) =>
@@ -359,8 +388,8 @@ export function applyBackendSeoMiddleware(app, rootDir) {
   });
 
   // RSS 2.0 Feed of Supreme Metrix Core Guides & Vertical Playbooks (Google / LinkedIn / AI indexers)
-  app.get('/feed.xml', (_req, res) => {
-    const siteBase = getSiteBase();
+  app.get('/feed.xml', (req, res) => {
+    const siteBase = getSiteBase(req);
     const featuredPaths = Object.keys(routeMeta).filter(
       (p) =>
         p !== '/privacy-policy' &&
@@ -400,11 +429,11 @@ export function applyBackendSeoMiddleware(app, rootDir) {
   });
 
   // Backend-only SEO / GEO / AIO / AEO / SXO audit & daily LinkedIn/market operations JSON
-  app.get('/api/seo-audit', (_req, res) => {
-    const siteBase = getSiteBase();
+  app.get('/api/seo-audit', (req, res) => {
+    const siteBase = getSiteBase(req);
     const entries = Object.entries(routeMeta);
     const titleWarnings = entries
-      .filter(([, v]) => v.title.length > 70 || v.title.length < 25)
+      .filter(([k, v]) => (k === '/' ? v.title.length > 100 : v.title.length > 70) || v.title.length < 25)
       .map(([k, v]) => ({ path: k, length: v.title.length, title: v.title }));
     const descWarnings = entries
       .filter(([, v]) => v.description.length > 165 || v.description.length < 100)

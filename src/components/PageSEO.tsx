@@ -21,8 +21,13 @@ function upsertMeta(selector: string, attrName: 'name' | 'property', attrValue: 
 export default function PageSEO({ title, description, path, schema }: PageSEOProps) {
   useEffect(() => {
     const cleanPath = path === '/' ? '/' : path.replace(/\/+$/, '');
-    const canonicalUrl = `${SITE_URL}${cleanPath}`;
-    const defaultOgImage = `${SITE_URL}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`;
+    const runtimeOrigin =
+      typeof window !== 'undefined' &&
+      !['localhost', '127.0.0.1'].includes(window.location.hostname)
+        ? window.location.origin
+        : SITE_URL;
+    const canonicalUrl = `${runtimeOrigin}${cleanPath}`;
+    const defaultOgImage = `${runtimeOrigin}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`;
 
     document.title = title;
     upsertMeta('meta[name="description"]', 'name', 'description', description);

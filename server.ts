@@ -164,7 +164,7 @@ async function startServer() {
           next();
           return;
         }
-        const siteBase = getSiteBase();
+        const siteBase = getSiteBase(req);
         const rawHtml = fs.readFileSync(rawIndexPath, 'utf8');
         const { html: seoHtml, isKnownRoute } = injectRouteSeo(
           rawHtml,
@@ -201,7 +201,7 @@ async function startServer() {
         return;
       }
       if (fs.existsSync(indexFile)) {
-        const siteBase = getSiteBase();
+        const siteBase = getSiteBase(req);
         const rawHtml = fs.readFileSync(indexFile, 'utf8');
         const { html: seoHtml, isKnownRoute } = injectRouteSeo(
           rawHtml,

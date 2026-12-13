@@ -143,7 +143,7 @@ async function startServer() {
       return;
     }
     if (fs.existsSync(indexFile)) {
-      const siteBase = getSiteBase();
+      const siteBase = getSiteBase(req);
       res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
       const rawHtml = fs.readFileSync(indexFile, 'utf8');
       const { html: seoHtml, isKnownRoute } = injectRouteSeo(

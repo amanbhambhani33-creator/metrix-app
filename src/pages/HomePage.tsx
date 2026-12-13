@@ -688,7 +688,7 @@ export default function HomePage() {
   return (
     <>
       <PageSEO
-        title="Supreme Metrix — Meta Ads & Performance Marketing Agency India"
+        title="Supreme Metrix | Meta Ads | Lead Generation | Real Estate Leads | Leads | Business Growth"
         description="Specialist Meta Ads agency in India & Delhi NCR. Facebook & Instagram advertising, lead generation, high-converting websites, and CRM sales systems."
         path="/"
         schema={{
@@ -696,7 +696,7 @@ export default function HomePage() {
           '@graph': [
             {
               '@type': 'WebPage',
-              name: 'Supreme Metrix — Meta Ads & Performance Marketing Agency India',
+              name: 'Supreme Metrix | Meta Ads | Lead Generation | Real Estate Leads | Leads | Business Growth',
               url: `${SITE_URL}/`,
               description:
                 'Meta Ads agency in India and Delhi NCR offering Facebook & Instagram ads management, affordable lead generation, real estate marketing, websites, and CRM sales systems.',
