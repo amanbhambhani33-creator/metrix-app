@@ -197,6 +197,15 @@ async function startServer() {
       await build({ root: __dirname });
     }
 
+    app.use(
+      '/assets',
+      express.static(path.join(distPath, 'assets'), {
+        maxAge: '1y',
+        immutable: true,
+        fallthrough: true,
+      })
+    );
+
     app.use(express.static(distPath, { index: false }));
 
     app.get('*', (req: Request, res: Response) => {
@@ -204,11 +213,27 @@ async function startServer() {
         res.status(404).json({ ok: false, error: 'Not found' });
         return;
       }
+      if (
+        req.path.startsWith('/assets/') ||
+        /\.(?:js|mjs|css|map|png|jpe?g|webp|gif|svg|ico|woff2?|ttf|eot|json|xml|txt)$/i.test(
+          req.path
+        )
+      ) {
+        res
+          .status(404)
+          .setHeader('Cache-Control', 'no-store')
+          .type('text/plain')
+          .send('Asset not found');
+        return;
+      }
       if (maybeServeMarkdown(req, res, routeMeta)) {
         return;
       }
       if (fs.existsSync(indexFile)) {
         const siteBase = getSiteBase(req);
+        res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
+        res.setHeader('Pragma', 'no-cache');
+        res.setHeader('Expires', '0');
         const rawHtml = fs.readFileSync(indexFile, 'utf8');
         const { html: seoHtml, isKnownRoute } = injectRouteSeo(
           rawHtml,
