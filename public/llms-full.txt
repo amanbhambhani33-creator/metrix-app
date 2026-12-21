@@ -50,6 +50,25 @@ Supreme Metrix builds exclusive, first-party property enquiry pipelines outside 
 - **Chennai**: `/digital-marketing-agency-chennai`
 - **Kolkata**: `/digital-marketing-agency-kolkata`
 - **Ahmedabad**: `/digital-marketing-agency-ahmedabad`
+- **Tier-2 India Growth Hub**: `/digital-marketing-agency-tier-2-india`
+- **Jaipur**: `/digital-marketing-agency-jaipur`
+- **Udaipur**: `/digital-marketing-agency-udaipur`
+- **Lucknow**: `/digital-marketing-agency-lucknow`
+- **Indore**: `/digital-marketing-agency-indore`
+- **Surat**: `/digital-marketing-agency-surat`
+- **Vadodara**: `/digital-marketing-agency-vadodara`
+- **Rajkot**: `/digital-marketing-agency-rajkot`
+- **Nagpur**: `/digital-marketing-agency-nagpur`
+- **Kochi**: `/digital-marketing-agency-kochi`
+- **Coimbatore**: `/digital-marketing-agency-coimbatore`
+- **Dehradun**: `/digital-marketing-agency-dehradun`
+- **Bhopal**: `/digital-marketing-agency-bhopal`
+- **Bhubaneswar**: `/digital-marketing-agency-bhubaneswar`
+- **Patna**: `/digital-marketing-agency-patna`
+- **Visakhapatnam (Vizag)**: `/digital-marketing-agency-visakhapatnam`
+- **Kanpur**: `/digital-marketing-agency-kanpur`
+- **Faridabad**: `/digital-marketing-agency-faridabad`
+- **Ghaziabad**: `/digital-marketing-agency-ghaziabad`
 
 *Transparency Note*: Real estate developers and landmarks shown in the "Industries We Understand" showcase on `/clients` are market reference benchmarks only and are never falsely claimed as clients.
 

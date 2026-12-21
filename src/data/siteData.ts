@@ -94,6 +94,27 @@ export const INDIAN_CITIES = [
   },
 ] as const;
 
+export const TIER_2_CITIES = [
+  { name: 'Jaipur', path: '/digital-marketing-agency-jaipur' },
+  { name: 'Udaipur', path: '/digital-marketing-agency-udaipur' },
+  { name: 'Lucknow', path: '/digital-marketing-agency-lucknow' },
+  { name: 'Indore', path: '/digital-marketing-agency-indore' },
+  { name: 'Surat', path: '/digital-marketing-agency-surat' },
+  { name: 'Vadodara', path: '/digital-marketing-agency-vadodara' },
+  { name: 'Rajkot', path: '/digital-marketing-agency-rajkot' },
+  { name: 'Nagpur', path: '/digital-marketing-agency-nagpur' },
+  { name: 'Kochi', path: '/digital-marketing-agency-kochi' },
+  { name: 'Coimbatore', path: '/digital-marketing-agency-coimbatore' },
+  { name: 'Dehradun', path: '/digital-marketing-agency-dehradun' },
+  { name: 'Bhopal', path: '/digital-marketing-agency-bhopal' },
+  { name: 'Bhubaneswar', path: '/digital-marketing-agency-bhubaneswar' },
+  { name: 'Patna', path: '/digital-marketing-agency-patna' },
+  { name: 'Visakhapatnam', path: '/digital-marketing-agency-visakhapatnam' },
+  { name: 'Kanpur', path: '/digital-marketing-agency-kanpur' },
+  { name: 'Faridabad', path: '/digital-marketing-agency-faridabad' },
+  { name: 'Ghaziabad', path: '/digital-marketing-agency-ghaziabad' },
+] as const;
+
 export type WorkCategory =
   | 'Events & Entertainment'
   | 'Weddings'

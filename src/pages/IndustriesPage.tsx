@@ -3,7 +3,7 @@ import { ArrowRight, MapPin } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
-import { IMAGES, INDIAN_CITIES, SITE_URL } from '../data/siteData';
+import { IMAGES, INDIAN_CITIES, TIER_2_CITIES, SITE_URL } from '../data/siteData';
 
 const SECTOR_PLAYBOOKS = [
   {
@@ -264,6 +264,37 @@ export default function IndustriesPage() {
                   className="flex min-h-[44px] items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-xs font-bold text-white transition-colors hover:border-[#A5E65A] hover:bg-[#A5E65A] hover:text-[#101D35] sm:text-sm"
                 >
                   {hub.city}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-10 border-t border-white/12 pt-10" data-reveal>
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
+                  Tier-2 India Growth Markets
+                </p>
+                <h3 className="mt-1.5 font-heading text-xl font-extrabold text-white sm:text-2xl">
+                  High-Growth Tier-2 Cities We Scale Across India
+                </h3>
+              </div>
+              <Link
+                to="/digital-marketing-agency-tier-2-india"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#A5E65A] hover:underline"
+              >
+                <span>Tier-2 India Growth Hub</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-6 grid grid-cols-2 gap-3 sm:grid-cols-3 md:grid-cols-6 lg:grid-cols-9">
+              {TIER_2_CITIES.map((hub) => (
+                <Link
+                  key={hub.path}
+                  to={hub.path}
+                  className="flex min-h-[44px] items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-center text-xs font-bold text-white transition-colors hover:border-[#A5E65A] hover:bg-[#A5E65A] hover:text-[#101D35] sm:text-sm"
+                >
+                  {hub.name}
                 </Link>
               ))}
             </div>

@@ -34,6 +34,7 @@ export default function PageSEO({ title, description, path, schema }: PageSEOPro
     upsertMeta('meta[property="og:title"]', 'property', 'og:title', title);
     upsertMeta('meta[property="og:description"]', 'property', 'og:description', description);
     upsertMeta('meta[property="og:url"]', 'property', 'og:url', canonicalUrl);
+    upsertMeta('meta[property="og:locale"]', 'property', 'og:locale', 'en_IN');
     upsertMeta('meta[property="og:image"]', 'property', 'og:image', defaultOgImage);
     upsertMeta('meta[property="og:image:alt"]', 'property', 'og:image:alt', title);
     upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);

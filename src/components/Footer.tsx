@@ -3,6 +3,7 @@ import { MessageCircle, ArrowUpRight, Phone } from 'lucide-react';
 import {
   FOOTER_GROUPS,
   INDIAN_CITIES,
+  TIER_2_CITIES,
   WHATSAPP_NUMBER_DISPLAY,
   buildWhatsAppUrl,
 } from '../data/siteData';
@@ -84,23 +85,61 @@ export default function Footer() {
           })}
         </div>
 
-        {/* Indian Markets Covered */}
-        <div className="border-b border-white/12 py-7">
-          <p className="text-xs font-semibold uppercase tracking-wider text-white/55">
-            Serving Businesses Across India
-          </p>
-          <p className="mt-2 text-sm leading-relaxed text-white/80">
-            {INDIAN_CITIES.map((city, idx) => (
-              <span key={city.name}>
-                {city.name}
-                {idx < INDIAN_CITIES.length - 1 && (
-                  <span className="mx-2 text-white/35" aria-hidden="true">
-                    ·
-                  </span>
-                )}
-              </span>
-            ))}
-          </p>
+        {/* Indian Markets Covered — Tier-1 & Tier-2 Internal Links */}
+        <div className="space-y-4 border-b border-white/12 py-7">
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#A5E65A]">
+              Tier-1 Metros, Delhi NCR &amp; Punjab Hubs
+            </p>
+            <p className="mt-2 flex flex-wrap items-center gap-x-1 gap-y-1.5 text-sm leading-relaxed text-white/80">
+              {INDIAN_CITIES.map((city, idx) => (
+                <span key={city.path} className="inline-flex items-center">
+                  <Link
+                    to={city.path}
+                    className="transition-colors hover:text-[#A5E65A] hover:underline"
+                  >
+                    {city.name}
+                  </Link>
+                  {idx < INDIAN_CITIES.length - 1 && (
+                    <span className="mx-2 text-white/30" aria-hidden="true">
+                      ·
+                    </span>
+                  )}
+                </span>
+              ))}
+            </p>
+          </div>
+
+          <div>
+            <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
+              <p className="text-xs font-semibold uppercase tracking-wider text-white/55">
+                Tier-2 Growth Cities Across India
+              </p>
+              <Link
+                to="/digital-marketing-agency-tier-2-india"
+                className="text-xs font-semibold text-[#A5E65A] hover:underline"
+              >
+                View All Tier-2 Hub &rarr;
+              </Link>
+            </div>
+            <p className="mt-2 flex flex-wrap items-center gap-x-1 gap-y-1.5 text-sm leading-relaxed text-white/75">
+              {TIER_2_CITIES.map((city, idx) => (
+                <span key={city.path} className="inline-flex items-center">
+                  <Link
+                    to={city.path}
+                    className="transition-colors hover:text-[#A5E65A] hover:underline"
+                  >
+                    {city.name}
+                  </Link>
+                  {idx < TIER_2_CITIES.length - 1 && (
+                    <span className="mx-2 text-white/30" aria-hidden="true">
+                      ·
+                    </span>
+                  )}
+                </span>
+              ))}
+            </p>
+          </div>
         </div>
 
         {/* Bottom Copyright + DPDP Legal Links */}

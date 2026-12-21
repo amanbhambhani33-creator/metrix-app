@@ -2022,6 +2022,24 @@ export default function HomePage() {
               aria-label="Company and Trust Links"
               className="relative z-10 mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 border-t border-white/15 pt-5 text-xs font-medium text-white/75"
             >
+              <Link to="/digital-marketing-agency-delhi-ncr" className="text-[#A5E65A] hover:underline">
+                Delhi NCR
+              </Link>
+              <Link to="/digital-marketing-agency-mumbai" className="text-[#A5E65A] hover:underline">
+                Mumbai
+              </Link>
+              <Link to="/digital-marketing-agency-bangalore" className="text-[#A5E65A] hover:underline">
+                Bengaluru
+              </Link>
+              <Link to="/digital-marketing-agency-hyderabad" className="text-[#A5E65A] hover:underline">
+                Hyderabad
+              </Link>
+              <Link to="/digital-marketing-agency-pune" className="text-[#A5E65A] hover:underline">
+                Pune
+              </Link>
+              <Link to="/digital-marketing-agency-tier-2-india" className="text-[#A5E65A] hover:underline">
+                Tier-2 India Cities
+              </Link>
               <Link to="/about" className="hover:text-[#A5E65A] hover:underline">
                 About Supreme Metrix
               </Link>

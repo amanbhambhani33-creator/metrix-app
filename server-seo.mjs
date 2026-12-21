@@ -37,6 +37,75 @@ const LEGACY_REDIRECTS = {
   '/chennai-marketing': '/digital-marketing-agency-chennai',
   '/kolkata-marketing': '/digital-marketing-agency-kolkata',
   '/ahmedabad-marketing': '/digital-marketing-agency-ahmedabad',
+  '/tier-2-cities': '/digital-marketing-agency-tier-2-india',
+  '/tier-2-marketing': '/digital-marketing-agency-tier-2-india',
+  '/tier-2-cities-india': '/digital-marketing-agency-tier-2-india',
+  '/jaipur-marketing': '/digital-marketing-agency-jaipur',
+  '/udaipur-marketing': '/digital-marketing-agency-udaipur',
+  '/lucknow-marketing': '/digital-marketing-agency-lucknow',
+  '/indore-marketing': '/digital-marketing-agency-indore',
+  '/surat-marketing': '/digital-marketing-agency-surat',
+  '/vadodara-marketing': '/digital-marketing-agency-vadodara',
+  '/rajkot-marketing': '/digital-marketing-agency-rajkot',
+  '/nagpur-marketing': '/digital-marketing-agency-nagpur',
+  '/kochi-marketing': '/digital-marketing-agency-kochi',
+  '/coimbatore-marketing': '/digital-marketing-agency-coimbatore',
+  '/dehradun-marketing': '/digital-marketing-agency-dehradun',
+  '/bhopal-marketing': '/digital-marketing-agency-bhopal',
+  '/bhubaneswar-marketing': '/digital-marketing-agency-bhubaneswar',
+  '/patna-marketing': '/digital-marketing-agency-patna',
+  '/visakhapatnam-marketing': '/digital-marketing-agency-visakhapatnam',
+  '/vizag-marketing': '/digital-marketing-agency-visakhapatnam',
+  '/digital-marketing-agency-vizag': '/digital-marketing-agency-visakhapatnam',
+  '/kanpur-marketing': '/digital-marketing-agency-kanpur',
+  '/faridabad-marketing': '/digital-marketing-agency-faridabad',
+  '/ghaziabad-marketing': '/digital-marketing-agency-ghaziabad',
+};
+
+/** @type {Record<string, { city: string; state: string; region: string; lat: string; lng: string }>} */
+const CITY_GEO_SIGNALS = {
+  '/digital-marketing-agency-delhi-ncr': { city: 'Delhi NCR', state: 'Delhi', region: 'IN-DL', lat: '28.6139', lng: '77.2090' },
+  '/delhi-ncr-real-estate-leads': { city: 'Delhi NCR', state: 'Delhi', region: 'IN-DL', lat: '28.6139', lng: '77.2090' },
+  '/digital-marketing-agency-delhi': { city: 'New Delhi', state: 'Delhi', region: 'IN-DL', lat: '28.6139', lng: '77.2090' },
+  '/digital-marketing-agency-noida': { city: 'Noida', state: 'Uttar Pradesh', region: 'IN-UP', lat: '28.5355', lng: '77.3910' },
+  '/digital-marketing-agency-gurugram': { city: 'Gurugram', state: 'Haryana', region: 'IN-HR', lat: '28.4595', lng: '77.0266' },
+  '/digital-marketing-agency-faridabad': { city: 'Faridabad', state: 'Haryana', region: 'IN-HR', lat: '28.4089', lng: '77.3178' },
+  '/digital-marketing-agency-ghaziabad': { city: 'Ghaziabad', state: 'Uttar Pradesh', region: 'IN-UP', lat: '28.6692', lng: '77.4538' },
+  '/digital-marketing-agency-punjab': { city: 'Punjab', state: 'Punjab', region: 'IN-PB', lat: '30.9010', lng: '75.8573' },
+  '/digital-marketing-agency-chandigarh': { city: 'Chandigarh', state: 'Chandigarh', region: 'IN-CH', lat: '30.7333', lng: '76.7794' },
+  '/digital-marketing-agency-ludhiana': { city: 'Ludhiana', state: 'Punjab', region: 'IN-PB', lat: '30.9010', lng: '75.8573' },
+  '/digital-marketing-agency-jalandhar': { city: 'Jalandhar', state: 'Punjab', region: 'IN-PB', lat: '31.3260', lng: '75.5762' },
+  '/digital-marketing-agency-amritsar': { city: 'Amritsar', state: 'Punjab', region: 'IN-PB', lat: '31.6340', lng: '74.8723' },
+  '/digital-marketing-agency-mumbai': { city: 'Mumbai', state: 'Maharashtra', region: 'IN-MH', lat: '19.0760', lng: '72.8777' },
+  '/mumbai-real-estate-leads': { city: 'Mumbai', state: 'Maharashtra', region: 'IN-MH', lat: '19.0760', lng: '72.8777' },
+  '/digital-marketing-agency-bangalore': { city: 'Bengaluru', state: 'Karnataka', region: 'IN-KA', lat: '12.9716', lng: '77.5946' },
+  '/bangalore-real-estate-leads': { city: 'Bengaluru', state: 'Karnataka', region: 'IN-KA', lat: '12.9716', lng: '77.5946' },
+  '/digital-marketing-agency-hyderabad': { city: 'Hyderabad', state: 'Telangana', region: 'IN-TS', lat: '17.3850', lng: '78.4867' },
+  '/hyderabad-real-estate-leads': { city: 'Hyderabad', state: 'Telangana', region: 'IN-TS', lat: '17.3850', lng: '78.4867' },
+  '/digital-marketing-agency-pune': { city: 'Pune', state: 'Maharashtra', region: 'IN-MH', lat: '18.5204', lng: '73.8567' },
+  '/pune-real-estate-leads': { city: 'Pune', state: 'Maharashtra', region: 'IN-MH', lat: '18.5204', lng: '73.8567' },
+  '/digital-marketing-agency-chennai': { city: 'Chennai', state: 'Tamil Nadu', region: 'IN-TN', lat: '13.0827', lng: '80.2707' },
+  '/chennai-real-estate-leads': { city: 'Chennai', state: 'Tamil Nadu', region: 'IN-TN', lat: '13.0827', lng: '80.2707' },
+  '/digital-marketing-agency-kolkata': { city: 'Kolkata', state: 'West Bengal', region: 'IN-WB', lat: '22.5726', lng: '88.3639' },
+  '/kolkata-real-estate-leads': { city: 'Kolkata', state: 'West Bengal', region: 'IN-WB', lat: '22.5726', lng: '88.3639' },
+  '/digital-marketing-agency-ahmedabad': { city: 'Ahmedabad', state: 'Gujarat', region: 'IN-GJ', lat: '23.0225', lng: '72.5714' },
+  '/ahmedabad-real-estate-leads': { city: 'Ahmedabad', state: 'Gujarat', region: 'IN-GJ', lat: '23.0225', lng: '72.5714' },
+  '/digital-marketing-agency-jaipur': { city: 'Jaipur', state: 'Rajasthan', region: 'IN-RJ', lat: '26.9124', lng: '75.7873' },
+  '/digital-marketing-agency-udaipur': { city: 'Udaipur', state: 'Rajasthan', region: 'IN-RJ', lat: '24.5854', lng: '73.7125' },
+  '/digital-marketing-agency-lucknow': { city: 'Lucknow', state: 'Uttar Pradesh', region: 'IN-UP', lat: '26.8467', lng: '80.9462' },
+  '/digital-marketing-agency-indore': { city: 'Indore', state: 'Madhya Pradesh', region: 'IN-MP', lat: '22.7196', lng: '75.8577' },
+  '/digital-marketing-agency-surat': { city: 'Surat', state: 'Gujarat', region: 'IN-GJ', lat: '21.1702', lng: '72.8311' },
+  '/digital-marketing-agency-vadodara': { city: 'Vadodara', state: 'Gujarat', region: 'IN-GJ', lat: '22.3072', lng: '73.1812' },
+  '/digital-marketing-agency-rajkot': { city: 'Rajkot', state: 'Gujarat', region: 'IN-GJ', lat: '22.3039', lng: '70.8022' },
+  '/digital-marketing-agency-nagpur': { city: 'Nagpur', state: 'Maharashtra', region: 'IN-MH', lat: '21.1458', lng: '79.0882' },
+  '/digital-marketing-agency-kochi': { city: 'Kochi', state: 'Kerala', region: 'IN-KL', lat: '9.9312', lng: '76.2673' },
+  '/digital-marketing-agency-coimbatore': { city: 'Coimbatore', state: 'Tamil Nadu', region: 'IN-TN', lat: '11.0168', lng: '76.9558' },
+  '/digital-marketing-agency-dehradun': { city: 'Dehradun', state: 'Uttarakhand', region: 'IN-UK', lat: '30.3165', lng: '78.0322' },
+  '/digital-marketing-agency-bhopal': { city: 'Bhopal', state: 'Madhya Pradesh', region: 'IN-MP', lat: '23.2599', lng: '77.4126' },
+  '/digital-marketing-agency-bhubaneswar': { city: 'Bhubaneswar', state: 'Odisha', region: 'IN-OR', lat: '20.2961', lng: '85.8245' },
+  '/digital-marketing-agency-patna': { city: 'Patna', state: 'Bihar', region: 'IN-BR', lat: '25.5941', lng: '85.1376' },
+  '/digital-marketing-agency-visakhapatnam': { city: 'Visakhapatnam', state: 'Andhra Pradesh', region: 'IN-AP', lat: '17.6868', lng: '83.2185' },
+  '/digital-marketing-agency-kanpur': { city: 'Kanpur', state: 'Uttar Pradesh', region: 'IN-UP', lat: '26.4499', lng: '80.3319' },
 };
 
 const NON_SERVICE_ROUTES = new Set([
@@ -255,6 +324,27 @@ export function renderMarkdownForRoute(reqPath, routeMeta, siteBase) {
         `- [Digital Marketing Agency Kolkata](${siteBase}/digital-marketing-agency-kolkata)`,
         `- [Digital Marketing Agency Ahmedabad](${siteBase}/digital-marketing-agency-ahmedabad)`,
         '',
+        '## Tier-2 India Growth City Hubs',
+        `- [Digital Marketing Agency Tier-2 Cities India](${siteBase}/digital-marketing-agency-tier-2-india)`,
+        `- [Digital Marketing Agency Jaipur](${siteBase}/digital-marketing-agency-jaipur)`,
+        `- [Digital Marketing Agency Udaipur](${siteBase}/digital-marketing-agency-udaipur)`,
+        `- [Digital Marketing Agency Lucknow](${siteBase}/digital-marketing-agency-lucknow)`,
+        `- [Digital Marketing Agency Indore](${siteBase}/digital-marketing-agency-indore)`,
+        `- [Digital Marketing Agency Surat](${siteBase}/digital-marketing-agency-surat)`,
+        `- [Digital Marketing Agency Vadodara](${siteBase}/digital-marketing-agency-vadodara)`,
+        `- [Digital Marketing Agency Rajkot](${siteBase}/digital-marketing-agency-rajkot)`,
+        `- [Digital Marketing Agency Nagpur](${siteBase}/digital-marketing-agency-nagpur)`,
+        `- [Digital Marketing Agency Kochi](${siteBase}/digital-marketing-agency-kochi)`,
+        `- [Digital Marketing Agency Coimbatore](${siteBase}/digital-marketing-agency-coimbatore)`,
+        `- [Digital Marketing Agency Dehradun](${siteBase}/digital-marketing-agency-dehradun)`,
+        `- [Digital Marketing Agency Bhopal](${siteBase}/digital-marketing-agency-bhopal)`,
+        `- [Digital Marketing Agency Bhubaneswar](${siteBase}/digital-marketing-agency-bhubaneswar)`,
+        `- [Digital Marketing Agency Patna](${siteBase}/digital-marketing-agency-patna)`,
+        `- [Digital Marketing Agency Visakhapatnam](${siteBase}/digital-marketing-agency-visakhapatnam)`,
+        `- [Digital Marketing Agency Kanpur](${siteBase}/digital-marketing-agency-kanpur)`,
+        `- [Digital Marketing Agency Faridabad](${siteBase}/digital-marketing-agency-faridabad)`,
+        `- [Digital Marketing Agency Ghaziabad](${siteBase}/digital-marketing-agency-ghaziabad)`,
+        '',
         '## Real Estate & Tier-1 City Leads',
         `- [Real Estate Leads Pan-India](${siteBase}/real-estate-leads)`,
         `- [Delhi NCR Real Estate Leads](${siteBase}/delhi-ncr-real-estate-leads)`,
@@ -392,6 +482,53 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     },
   ];
 
+  const cityGeo = CITY_GEO_SIGNALS[cleanPath];
+  const defaultAreaServed = [
+    { '@type': 'Country', name: 'India' },
+    { '@type': 'AdministrativeArea', name: 'Delhi NCR', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'AdministrativeArea', name: 'Punjab', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'New Delhi', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Gurugram', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Noida', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Faridabad', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Ghaziabad', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Chandigarh', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Ludhiana', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Jalandhar', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Amritsar', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Mumbai', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Bengaluru', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Hyderabad', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Pune', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Chennai', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Kolkata', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Ahmedabad', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Jaipur', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Udaipur', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Lucknow', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Indore', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Surat', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Vadodara', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Rajkot', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Nagpur', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Kochi', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Coimbatore', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Dehradun', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Bhopal', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Bhubaneswar', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Patna', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Visakhapatnam', containedInPlace: { '@type': 'Country', name: 'India' } },
+    { '@type': 'City', name: 'Kanpur', containedInPlace: { '@type': 'Country', name: 'India' } },
+  ];
+
+  const serviceAreaServed = cityGeo
+    ? [
+        { '@type': 'City', name: cityGeo.city, containedInPlace: { '@type': 'AdministrativeArea', name: cityGeo.state, containedInPlace: { '@type': 'Country', name: 'India' } } },
+        { '@type': 'AdministrativeArea', name: cityGeo.state, containedInPlace: { '@type': 'Country', name: 'India' } },
+        { '@type': 'Country', name: 'India' },
+      ]
+    : defaultAreaServed;
+
   if (!NON_SERVICE_ROUTES.has(cleanPath)) {
     graphNodes.push({
       '@type': 'Service',
@@ -407,32 +544,13 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
         address: {
           '@type': 'PostalAddress',
           ...(streetAddress ? { streetAddress } : {}),
-          addressLocality: 'Delhi NCR',
-          addressRegion: 'Delhi',
+          addressLocality: cityGeo ? cityGeo.city : 'Delhi NCR',
+          addressRegion: cityGeo ? cityGeo.state : 'Delhi',
           ...(postalCode ? { postalCode } : {}),
           addressCountry: 'IN',
         },
       },
-      areaServed: [
-        { '@type': 'Country', name: 'India' },
-        { '@type': 'AdministrativeArea', name: 'Delhi NCR', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'AdministrativeArea', name: 'Punjab', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'New Delhi', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Gurugram', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Noida', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Chandigarh', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Mohali', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Ludhiana', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Jalandhar', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Amritsar', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Mumbai', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Bengaluru', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Hyderabad', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Pune', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Chennai', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Kolkata', containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'City', name: 'Ahmedabad', containedInPlace: { '@type': 'Country', name: 'India' } },
-      ],
+      areaServed: serviceAreaServed,
     });
   }
 
@@ -499,6 +617,26 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       /<meta\s+name="twitter:image"\s+content="[\s\S]*?"\s*\/>/,
       `<meta name="twitter:image" content="${safeOgImage}" />`
     );
+
+  if (cityGeo) {
+    enriched = enriched
+      .replace(
+        /<meta\s+name="geo\.region"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="geo.region" content="${escapeHtmlAttr(cityGeo.region)}" />`
+      )
+      .replace(
+        /<meta\s+name="geo\.placename"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="geo.placename" content="${escapeHtmlAttr(`${cityGeo.city}, ${cityGeo.state}, India`)}" />`
+      )
+      .replace(
+        /<meta\s+name="geo\.position"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="geo.position" content="${escapeHtmlAttr(`${cityGeo.lat};${cityGeo.lng}`)}" />`
+      )
+      .replace(
+        /<meta\s+name="ICBM"\s+content="[\s\S]*?"\s*\/>/,
+        `<meta name="ICBM" content="${escapeHtmlAttr(`${cityGeo.lat}, ${cityGeo.lng}`)}" />`
+      );
+  }
 
   if (siteBase !== 'https://suprememetrix.com') {
     enriched = enriched.replace(/https:\/\/suprememetrix\.com/g, siteBase);

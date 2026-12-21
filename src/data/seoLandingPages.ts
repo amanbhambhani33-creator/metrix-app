@@ -1,4 +1,5 @@
 import { IMAGES } from './siteData';
+import { TIER_2_CITY_PAGES } from './tier2CityPages';
 
 export interface SeoLandingPageContent {
   slug: string;
@@ -1673,7 +1674,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     customerRealityCopy:
       'Unlike congested metros, Hyderabad buyers expect generous unit sizes, gated community amenities, and clear ORR/IT-park commute logic. Leading with concrete square-foot plans and transparent base pricing attracts genuine walk-in appointments.',
     indianMarketNuance:
-      'Both local HITEC City professionals and Telugu NRI families across the US and Middle East evaluate Kokapet, Tellapur, Bachupally, and Adibatla corridors closely on Instagram Reels and Facebook.',
+      'Both local HITEC City professionals and relocating families from Bengaluru, Mumbai, Pune, and Visakhapatnam evaluate Kokapet, Tellapur, Bachupally, and Adibatla corridors closely on Instagram Reels and Facebook.',
     executionPillars: [
       {
         step: '01',
@@ -2094,7 +2095,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
         step: '01',
         heading: 'Feeder Metro & NRI Origin Targeting',
         detail:
-          'Running geo-clustered campaigns across India’s top business hubs and NRI communities in UAE, UK, Singapore, and North America.',
+          'Running geo-clustered campaigns across India’s Tier-1 metros and high-spending Tier-2 feeder cities like Jaipur, Chandigarh, Surat, Indore, and Lucknow.',
       },
       {
         step: '02',
@@ -2307,7 +2308,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
         step: '02',
         heading: 'Metro, Tier-1 & NRI Diaspora Targeting',
         detail:
-          'Reaching affluent households across Delhi NCR, Mumbai, Punjab, Gujarat, South India, and UK/US/UAE NRI corridors.',
+          'Reaching affluent households across Delhi NCR, Mumbai, Punjab, Gujarat, Jaipur, Lucknow, Indore, and South Indian metros.',
       },
       {
         step: '03',
@@ -2502,7 +2503,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     customerRealityCopy:
       'Whether booking a banquet hall, visiting a Kokapet villa, or choosing a specialty clinic, Hyderabad buyers frequently shortlist with family and respond rapidly to respectful WhatsApp brochures and scheduled callbacks.',
     indianMarketNuance:
-      'Pairing NRI diaspora campaigns (US/UK/Middle East) alongside local West Hyderabad radius targeting unlocks high-ticket real estate and wedding bookings.',
+      'Pairing domestic relocation feeder campaigns (Bengaluru, Mumbai, Pune, Visakhapatnam, Vijayawada) alongside local West Hyderabad radius targeting unlocks high-ticket real estate and wedding bookings.',
     executionPillars: [
       {
         step: '01',
@@ -2778,7 +2779,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     customerRealityCopy:
       'Whether dealing with B2B factory buyers, Sindhu Bhavan Road retail shoppers, or NRI investors looking at Ahmedabad plotting and GIFT City, clear commercial positioning and fast WhatsApp responses outperform vague branding ads.',
     indianMarketNuance:
-      'Targeting Gujarat industrial hubs alongside affluent Gujarati NRI corridors (US, UK, UAE, East Africa) unlocks high-value real estate, marriage bureau, and wedding inquiries.',
+      'Targeting Gujarat industrial hubs (Surat, Vadodara, Rajkot) alongside Mumbai, Pune, and Rajasthan feeder cities unlocks high-value real estate, marriage bureau, and wedding inquiries.',
     executionPillars: [
       {
         step: '01',
@@ -2985,7 +2986,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     customerRealityCopy:
       'Whether evaluating a Dwarka Expressway luxury residence, booking a Golf Course Road banquet or private theatre, or reviewing a Cyber City B2B vendor, prospects expect clarity, polish, and fast responsive communication.',
     indianMarketNuance:
-      'Extending Gurugram campaigns selectively to South Delhi and NRI feeder cohorts (UAE, UK, Singapore, US) consistently unlocks high-value real estate and luxury wedding conversions.',
+      'Extending Gurugram campaigns selectively to South Delhi, Noida, Chandigarh, and Tier-2 North India business hubs consistently unlocks high-value real estate and luxury wedding conversions.',
     executionPillars: [
       {
         step: '01',
@@ -3049,7 +3050,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
       'Punjab combines North India’s highest-spending wedding and bridal economy, thriving industrial exporters in Ludhiana and Jalandhar, rapid Tricity real estate growth across Mohali and New Chandigarh, and strong NRI family purchasing power.',
     aeoSummaryHeading: 'How do Meta Ads drive strong growth across Punjab cities?',
     aeoSummaryAnswer:
-      'Effective Punjab digital marketing pairs city-specific Meta Ads across Chandigarh, Mohali, Ludhiana, Jalandhar, and Amritsar with NRI diaspora targeting (Canada, UK, Australia, US, UAE) for luxury weddings, marriage bureaus, real estate, B2B exports, and retail showrooms.',
+      'Effective Punjab digital marketing pairs city-specific Meta Ads across Chandigarh, Mohali, Ludhiana, Jalandhar, and Amritsar with Delhi NCR and North India feeder targeting for luxury weddings, marriage bureaus, real estate, B2B exports, and retail showrooms.',
     customerRealityHeading: 'City pride, family referrals, and NRI demand define Punjab commerce',
     customerRealityCopy:
       'Whether a family is shortlisting a big fat Punjabi wedding planner, evaluating an elite marriage bureau, visiting a New Chandigarh township, or sourcing industrial machinery in Ludhiana, personal trust and WhatsApp responsiveness close deals.',
@@ -3066,7 +3067,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
         step: '02',
         heading: 'Local + NRI Diaspora Meta Ad Funnels',
         detail:
-          'Reaching Punjab households alongside Canadian, UK, US, Australian, and UAE NRI decision-makers.',
+          'Reaching Punjab households alongside Delhi NCR, Chandigarh, Jaipur, and pan-India business decision-makers.',
       },
       {
         step: '03',
@@ -3192,7 +3193,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     customerRealityCopy:
       'Generic national ad templates fail in Ludhiana. Industrial buyers seek factory capacity and distributor margins, while luxury wedding, jewellery, and property clients want prestige, privacy, and warm personal attention.',
     indianMarketNuance:
-      'Combining Ludhiana–Mullanpur–Malwa catchment campaigns with UK/Canada/US NRI targeting unlocks outsized demand for villas, bridal couture, and marriage bureaus.',
+      'Combining Ludhiana–Mullanpur–Malwa catchment campaigns with Chandigarh, Delhi NCR, and regional feeder targeting unlocks outsized demand for villas, bridal couture, and marriage bureaus.',
     executionPillars: [
       {
         step: '01',
@@ -3261,7 +3262,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     customerRealityCopy:
       'Whether choosing an aesthetic clinic, booking an event artist or wedding decorator, registering with a marriage bureau, or sourcing sports/surgical B2B supplies, Jalandhar audiences respond to authentic proof and instant WhatsApp clarity.',
     indianMarketNuance:
-      'Targeting Jalandhar & Doaba alongside UK, Canada, US, and Australian Punjabi diaspora audiences creates strong year-round pipeline momentum.',
+      'Targeting Jalandhar & Doaba alongside Chandigarh, Ludhiana, Amritsar, and Delhi NCR feeder audiences creates strong year-round pipeline momentum.',
     executionPillars: [
       {
         step: '01',
@@ -3378,6 +3379,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
       { label: 'Destination Wedding Marketing', path: '/destination-wedding-marketing' },
     ],
   },
+  ...TIER_2_CITY_PAGES,
 };
 
 export const SEO_LANDING_LIST = Object.values(SEO_LANDING_PAGES);
