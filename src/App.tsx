@@ -3,6 +3,7 @@ import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-route
 import { MotionConfig } from 'motion/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
+import GrowthSpotlightDrawer from './components/insights/GrowthSpotlightDrawer';
 import HomePage from './pages/HomePage';
 import { initTrackingScripts } from './lib/analytics';
 import { registerWebMcpTools } from './lib/webmcp';
@@ -184,6 +185,7 @@ export default function App() {
             </Suspense>
           </main>
           <Footer />
+          <GrowthSpotlightDrawer />
         </div>
       </BrowserRouter>
     </MotionConfig>
