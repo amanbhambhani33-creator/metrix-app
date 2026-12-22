@@ -20,10 +20,33 @@ export default class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBo
 
   componentDidCatch(error: Error, info: ErrorInfo) {
     console.error('Supreme Metrix render recovery:', error, info.componentStack);
+    if (
+      typeof window !== 'undefined' &&
+      /reading 'useContext'|reading 'useState'|reading 'useEffect'|Invalid hook call/i.test(
+        error.message || ''
+      )
+    ) {
+      const reloadKey = 'sm_dep_mismatch_reload_attempted';
+      try {
+        if (!window.sessionStorage.getItem(reloadKey)) {
+          window.sessionStorage.setItem(reloadKey, '1');
+          window.location.reload();
+        }
+      } catch {
+        // ignore storage restrictions
+      }
+    }
   }
 
   handleReload = () => {
     if (typeof window !== 'undefined') {
+      try {
+        window.sessionStorage.removeItem('sm_dep_mismatch_reload_attempted');
+        window.sessionStorage.removeItem('sm_preload_reload_attempted');
+        window.sessionStorage.removeItem('sm_chunk_reload_attempted');
+      } catch {
+        // ignore storage restrictions
+      }
       window.location.reload();
     }
   };

@@ -178,6 +178,7 @@ async function startServer() {
         );
         const transformed = await vite.transformIndexHtml(req.originalUrl, seoHtml);
         setSeoHtmlHeaders(res, isKnownRoute, siteBase);
+        res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
         res
           .status(isKnownRoute ? 200 : 404)
           .set({ 'Content-Type': 'text/html' })
