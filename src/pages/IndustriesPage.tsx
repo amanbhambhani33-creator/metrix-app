@@ -3,6 +3,7 @@ import { ArrowRight, MapPin } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
+import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import { IMAGES, INDIAN_CITIES, TIER_2_CITIES, SITE_URL } from '../data/siteData';
 
 const SECTOR_PLAYBOOKS = [
@@ -378,6 +379,25 @@ export default function IndustriesPage() {
           </div>
         </div>
       </RevealSection>
+
+      <GrowthIntelligenceStrip
+        eyebrow="Industry Playbooks"
+        heading="Sector-specific strategy guides for Real Estate, D2C & Local Businesses."
+        description="Inspect original Creative Breakdowns and lead-quality frameworks built around how different Indian buyers actually make decisions."
+        articleSlugs={[
+          'meta-ads-for-real-estate-lead-quality',
+          'creative-breakdown-real-estate-site-visit-ad',
+          'creative-breakdown-d2c-skincare-problem-solution',
+          'creative-breakdown-local-clinic-appointment-ad',
+        ]}
+        ctaLabel="Explore Creative Breakdowns"
+        ctaPath="/insights/ad-creative"
+        secondaryLink={{
+          label: 'Industry Growth Playbooks',
+          path: '/insights/industry-growth-playbooks',
+        }}
+        surface="white"
+      />
     </>
   );
 }

@@ -275,6 +275,7 @@ export const HEADER_NAV_LINKS = [
   { label: 'Industries', path: '/industries' },
   { label: 'Our Work', path: '/work' },
   { label: 'About', path: '/about' },
+  { label: 'Insights', path: '/insights' },
 ] as const;
 
 export const FOOTER_GROUPS = [
@@ -320,6 +321,8 @@ export const FOOTER_GROUPS = [
       { label: 'FAQs', path: '/faqs' },
       { label: 'About Supreme Metrix', path: '/about' },
       { label: 'Contact Us', path: '/contact' },
+      { label: 'Growth Intelligence', path: '/insights' },
+      { label: 'Business Growth Tools', path: '/insights/tools' },
     ],
   },
 ] as const;

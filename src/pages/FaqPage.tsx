@@ -244,6 +244,51 @@ const ALL_FAQS: FaqItem[] = [
     relatedLabel: 'Marriage Bureau Marketing',
     relatedPath: '/marriage-bureau-marketing',
   },
+  {
+    id: 'why-agencies-charge-5k-vs-25k-faq',
+    question: 'Why does one agency charge ₹5,000 and another ₹25,000 for Meta Ads?',
+    category: 'Pricing & Agency Services',
+    answer:
+      'The fee gap usually reflects how much skilled time, research, creative testing, tracking setup, and weekly lead-quality auditing can realistically fit inside the retainer. Lower fees can work for simple lean setups, while structured retainers cover deeper strategy, creative iteration, Conversion API hygiene, and sales-aligned reporting.',
+    relatedLabel: 'Read ₹5,000 vs ₹25,000 Breakdown',
+    relatedPath: '/insights/agency-pricing/why-agencies-charge-5000-vs-25000',
+  },
+  {
+    id: 'why-cheap-leads-expensive-faq',
+    question: 'Why are cheaper leads often more expensive for my business?',
+    category: 'Performance Marketing',
+    answer:
+      'Unfiltered ads and default autofill forms lower Cost Per Lead (CPL) by attracting low-intent browsers. Once you measure qualified leads and actual closed sales, a higher CPL with proper budget screening frequently yields a much lower Cost Per Customer (CAC) and saves hours of wasted sales calls.',
+    relatedLabel: 'Read Cheap Leads vs CAC Guide',
+    relatedPath: '/insights/lead-generation/why-cheap-leads-are-expensive',
+  },
+  {
+    id: 'freelancer-vs-agency-faq',
+    question: 'Should I hire a freelancer or a marketing agency for Meta Ads?',
+    category: 'Pricing & Agency Services',
+    answer:
+      'A focused freelancer can be a great fit when you already have internal designers, landing pages, and time to coordinate execution. A structured agency adds value when media buying, ad creatives, tracking, web conversion pages, and CRM pipelines need coordinated weekly execution with backup coverage.',
+    relatedLabel: 'Compare Freelancer vs Agency',
+    relatedPath: '/insights/agency-pricing/freelancer-vs-agency-real-difference',
+  },
+  {
+    id: 'meet-strategist-before-hiring-faq',
+    question: 'Should I speak to the person executing my campaigns before hiring an agency?',
+    category: 'Pricing & Agency Services',
+    answer:
+      'Yes. Sales conversations help clarify commercial fit and scope, while meeting the actual campaign strategist confirms how they think about your customer, creative testing, tracking, and lead quality before you commit budget.',
+    relatedLabel: 'Read 5 Questions to Ask',
+    relatedPath: '/insights/founder-insights/before-hiring-marketing-agency-talk-to-strategist',
+  },
+  {
+    id: '3x-roas-not-profitable-faq',
+    question: 'Does a 3x ROAS on Meta Ads always mean my campaign is profitable?',
+    category: 'E-commerce & D2C',
+    answer:
+      'No. ROAS divides top-line sales revenue by ad spend without subtracting product cost (COGS), shipping, packaging, returns/RTO, discounts, payment fees, or agency retainers. Only contribution margin after variable costs shows whether a campaign actually makes money.',
+    relatedLabel: 'Read Contribution Margin Guide',
+    relatedPath: '/insights/business-growth/3x-roas-not-profitable',
+  },
 ];
 
 export default function FaqPage() {

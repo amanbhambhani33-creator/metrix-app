@@ -222,6 +222,9 @@ function getRoutePriority(routePath) {
     routePath === '/wedding-decorator-marketing' ||
     routePath === '/marriage-bureau-marketing' ||
     routePath.startsWith('/digital-marketing-agency-') ||
+    routePath === '/insights' ||
+    routePath === '/insights/tools' ||
+    routePath.startsWith('/insights/') ||
     routePath === '/services' ||
     routePath === '/work' ||
     routePath === '/contact'
@@ -383,6 +386,21 @@ export function renderMarkdownForRoute(reqPath, routeMeta, siteBase) {
         `- [Privacy Policy](${siteBase}/privacy-policy)`,
         `- [Terms & Conditions](${siteBase}/terms-and-conditions)`,
         `- [AI Summary (llms.txt)](${siteBase}/llms.txt)`,
+        '',
+        '## Growth Intelligence & Interactive Calculators',
+        `- [Growth Intelligence Hub](${siteBase}/insights)`,
+        `- [Business Growth Tools & Calculators](${siteBase}/insights/tools)`,
+        `- [Meta Ads Intelligence](${siteBase}/insights/meta-ads)`,
+        `- [Agency Pricing & Economics](${siteBase}/insights/agency-pricing)`,
+        `- [Lead Generation & CPL](${siteBase}/insights/lead-generation)`,
+        `- [Creative Intelligence & Breakdowns](${siteBase}/insights/ad-creative)`,
+        `- [Customer Economics & Business Growth](${siteBase}/insights/business-growth)`,
+        `- [Founder Insights & Market Reality](${siteBase}/insights/founder-insights)`,
+        `- [Agency Selection Test](${siteBase}/insights/agency-selection-test)`,
+        `- [First 30 Days With an Agency](${siteBase}/insights/first-30-days-with-an-agency)`,
+        `- [The Cost of Marketing Mistakes](${siteBase}/insights/cost-of-marketing-mistakes)`,
+        `- [Industry Growth Playbooks](${siteBase}/insights/industry-growth-playbooks)`,
+        `- [The Supreme Metrix Perspective](${siteBase}/insights/supreme-metrix-perspective)`,
       ].join('\n'),
     };
   }
@@ -544,7 +562,30 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       ]
     : defaultAreaServed;
 
-  if (!NON_SERVICE_ROUTES.has(cleanPath)) {
+  const isInsightsRoute = cleanPath === '/insights' || cleanPath.startsWith('/insights/');
+  if (isInsightsRoute) {
+    const parts = cleanPath.split('/').filter(Boolean);
+    const isArticle = parts.length === 3 || cleanPath === '/insights/property-portals-vs-facebook-instagram-ads';
+    graphNodes.push({
+      '@type': isArticle ? 'Article' : 'CollectionPage',
+      ...(isArticle ? { headline: meta.title.split('|')[0].trim() } : { name: meta.title.split('|')[0].trim() }),
+      description: meta.description,
+      url: canonicalUrl,
+      mainEntityOfPage: canonicalUrl,
+      inLanguage: 'en-IN',
+      author: {
+        '@type': 'Organization',
+        name: 'Supreme Metrix',
+        url: siteBase,
+      },
+      publisher: {
+        '@type': 'Organization',
+        '@id': `${siteBase}/#organization`,
+        name: 'Supreme Metrix',
+        url: siteBase,
+      },
+    });
+  } else if (!NON_SERVICE_ROUTES.has(cleanPath)) {
     graphNodes.push({
       '@type': 'Service',
       name: meta.title.split('—')[0].split('|')[0].trim(),

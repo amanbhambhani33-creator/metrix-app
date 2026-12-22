@@ -4,6 +4,7 @@ import { ArrowRight } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
+import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import { SERVICE_LIST } from '../data/servicePages';
 import { SITE_URL } from '../data/siteData';
 
@@ -142,6 +143,25 @@ export default function ServicesIndexPage() {
           </div>
         </div>
       </RevealSection>
+
+      <GrowthIntelligenceStrip
+        eyebrow="Agency Pricing & Deliverables"
+        heading="What professional campaign management actually includes."
+        description="Compare retainer scope, ad spend separation, and freelancer versus agency trade-offs clearly before committing your budget."
+        articleSlugs={[
+          'what-professional-meta-ads-management-includes',
+          'why-agencies-charge-5000-vs-25000',
+          'freelancer-vs-agency-real-difference',
+          'ad-spend-vs-agency-fee-india',
+        ]}
+        ctaLabel="Agency Pricing Guides"
+        ctaPath="/insights/agency-pricing"
+        secondaryLink={{
+          label: 'Agency Selection Test',
+          path: '/insights/agency-selection-test',
+        }}
+        surface="white"
+      />
     </>
   );
 }

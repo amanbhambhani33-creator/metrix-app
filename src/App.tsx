@@ -49,6 +49,22 @@ const ContactPage = lazyWithRetry(() => import('./pages/ContactPage'));
 const RealEstatePortalComparisonPage = lazyWithRetry(
   () => import('./pages/RealEstatePortalComparisonPage')
 );
+const InsightsHubPage = lazyWithRetry(() => import('./pages/InsightsHubPage'));
+const InsightsToolsPage = lazyWithRetry(() => import('./pages/InsightsToolsPage'));
+const InsightsCategoryPage = lazyWithRetry(() => import('./pages/InsightsCategoryPage'));
+const InsightsArticlePage = lazyWithRetry(() => import('./pages/InsightsArticlePage'));
+const AgencySelectionTestPage = lazyWithRetry(() => import('./pages/AgencySelectionTestPage'));
+const First30DaysPage = lazyWithRetry(() => import('./pages/First30DaysPage'));
+const MarketingMistakesPage = lazyWithRetry(() => import('./pages/MarketingMistakesPage'));
+const MarketingMistakeArticlePage = lazyWithRetry(
+  () => import('./pages/MarketingMistakeArticlePage')
+);
+const IndustryPlaybooksPage = lazyWithRetry(() => import('./pages/IndustryPlaybooksPage'));
+const IndustryPlaybookDetailPage = lazyWithRetry(
+  () => import('./pages/IndustryPlaybookDetailPage')
+);
+const PerspectiveHubPage = lazyWithRetry(() => import('./pages/PerspectiveHubPage'));
+const PerspectiveArticlePage = lazyWithRetry(() => import('./pages/PerspectiveArticlePage'));
 const ClientsPage = lazyWithRetry(() => import('./pages/ClientsPage'));
 const SeoRouteResolver = lazyWithRetry(() => import('./pages/SeoRouteResolver'));
 const FaqPage = lazyWithRetry(() => import('./pages/FaqPage'));
@@ -115,6 +131,42 @@ export default function App() {
                   path="/insights/property-portals-vs-facebook-instagram-ads"
                   element={<RealEstatePortalComparisonPage />}
                 />
+                <Route path="/insights" element={<InsightsHubPage />} />
+                <Route path="/insights/tools" element={<InsightsToolsPage />} />
+                <Route
+                  path="/insights/agency-selection-test"
+                  element={<AgencySelectionTestPage />}
+                />
+                <Route
+                  path="/insights/first-30-days-with-an-agency"
+                  element={<First30DaysPage />}
+                />
+                <Route
+                  path="/insights/cost-of-marketing-mistakes"
+                  element={<MarketingMistakesPage />}
+                />
+                <Route
+                  path="/insights/cost-of-marketing-mistakes/:slug"
+                  element={<MarketingMistakeArticlePage />}
+                />
+                <Route
+                  path="/insights/industry-growth-playbooks"
+                  element={<IndustryPlaybooksPage />}
+                />
+                <Route
+                  path="/insights/industry-growth-playbooks/:industrySlug"
+                  element={<IndustryPlaybookDetailPage />}
+                />
+                <Route
+                  path="/insights/supreme-metrix-perspective"
+                  element={<PerspectiveHubPage />}
+                />
+                <Route
+                  path="/insights/supreme-metrix-perspective/:slug"
+                  element={<PerspectiveArticlePage />}
+                />
+                <Route path="/insights/:category" element={<InsightsCategoryPage />} />
+                <Route path="/insights/:category/:slug" element={<InsightsArticlePage />} />
                 <Route path="/work" element={<WorkPage />} />
                 <Route path="/industries" element={<IndustriesPage />} />
                 <Route path="/faqs" element={<FaqPage />} />

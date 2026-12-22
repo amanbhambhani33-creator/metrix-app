@@ -4,6 +4,7 @@ import PageSEO from '../components/PageSEO';
 import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
+import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import { IMAGES, SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
 
 export default function AboutPage() {
@@ -226,6 +227,25 @@ export default function AboutPage() {
           </div>
         </div>
       </RevealSection>
+
+      <GrowthIntelligenceStrip
+        eyebrow="Founder Philosophy"
+        heading="Customer understanding, execution clarity, and real accountability."
+        description="Read our straightforward founder perspectives on agency selection, building long-term trust, and measuring marketing beyond vanity reports."
+        articleSlugs={[
+          'before-hiring-marketing-agency-talk-to-strategist',
+          'why-legacy-businesses-get-more-customers',
+          'customer-acquisition-is-only-the-beginning',
+          'who-should-own-your-meta-ad-account',
+        ]}
+        ctaLabel="Read Founder Insights"
+        ctaPath="/insights/founder-insights"
+        secondaryLink={{
+          label: 'Supreme Metrix Perspective',
+          path: '/insights/supreme-metrix-perspective',
+        }}
+        surface="tint"
+      />
     </>
   );
 }

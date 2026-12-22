@@ -18,6 +18,7 @@ import PageSEO from '../components/PageSEO';
 import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
+import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import {
   IMAGES,
   SELECTED_WORK,
@@ -2062,6 +2063,22 @@ export default function HomePage() {
           </div>
         </div>
       </RevealSection>
+
+      <GrowthIntelligenceStrip
+        eyebrow="Growth Intelligence"
+        heading="Beyond Ads. Beyond Clicks. Beyond Marketing Myths."
+        description="Practical marketing knowledge, advertising insights and business growth perspectives to help you understand what actually drives customers and revenue."
+        articleSlugs={[
+          'why-agencies-charge-5000-vs-25000',
+          '3x-roas-not-profitable',
+          'before-hiring-marketing-agency-talk-to-strategist',
+          'why-cheap-leads-are-expensive',
+        ]}
+        ctaLabel="Explore Growth Intelligence"
+        ctaPath="/insights"
+        secondaryLink={{ label: 'Open Growth Tools', path: '/insights/tools' }}
+        surface="tint"
+      />
     </>
   );
 }

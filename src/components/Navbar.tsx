@@ -13,6 +13,7 @@ const PRIMARY_MOBILE_LINKS = [
   { label: 'Our Work', path: '/work' },
   { label: 'FAQs', path: '/faqs' },
   { label: 'About', path: '/about' },
+  { label: 'Growth Intelligence', path: '/insights' },
 ] as const;
 
 export default function Navbar() {

@@ -374,5 +374,345 @@
   "/cookie-policy": {
     "title": "Cookie Policy | Supreme Metrix",
     "description": "Understand how Supreme Metrix uses essential, analytics, and advertising measurement cookies, and how you can manage cookie settings in your browser."
+  },
+  "/insights": {
+    "title": "Growth Intelligence — Meta Ads & Economics | Supreme Metrix",
+    "description": "Beyond Ads. Beyond Clicks. Beyond Marketing Myths. Explore practical Meta Ads guides, agency pricing economics, creative breakdowns, and growth calculators."
+  },
+  "/insights/tools": {
+    "title": "Meta Ads & Growth Calculators India | Supreme Metrix",
+    "description": "Free interactive calculators for CPL, CPQL, CAC, Meta Ads budget planning, agency fee value breakdowns, and customer LTV economics in INR."
+  },
+  "/insights/meta-ads": {
+    "title": "Meta Ads Intelligence & Guides | Supreme Metrix",
+    "description": "Practical Meta Ads guides covering Facebook and Instagram auctions, learning phase, Conversion API, Advantage+ targeting, and campaign diagnostics in India."
+  },
+  "/insights/agency-pricing": {
+    "title": "Agency Pricing & Economics Guides | Supreme Metrix",
+    "description": "Honest breakdown of Meta Ads agency fees in India, freelancer vs agency trade-offs, retainers, deliverables, and ad spend versus management costs."
+  },
+  "/insights/lead-generation": {
+    "title": "Lead Generation & CPL Guides India | Supreme Metrix",
+    "description": "Learn CPL, CPQL, and CAC formulas, why cheap leads waste sales time, landing pages vs instant forms, and real estate lead qualification across India."
+  },
+  "/insights/ad-creative": {
+    "title": "Ad Creative Strategy & Breakdowns | Supreme Metrix",
+    "description": "Explore original Meta Ads Creative Breakdowns, 3-second hook structures, Reels vs static testing plans, and practical ad fatigue solutions."
+  },
+  "/insights/business-growth": {
+    "title": "Customer Economics & Growth Guides | Supreme Metrix",
+    "description": "Understand contribution margin vs ROAS, customer lifetime value, CAC payback periods, retention, and building lasting brand trust beyond ads."
+  },
+  "/insights/founder-insights": {
+    "title": "Founder Insights & Agency Reality | Supreme Metrix",
+    "description": "Honest perspectives for Indian founders on hiring marketing agencies, questioning retainers, ad account ownership, and evaluating execution teams."
+  },
+  "/insights/agency-pricing/why-agencies-charge-5000-vs-25000": {
+    "title": "₹5,000 vs ₹25,000 Agency Fees Explained | Supreme Metrix",
+    "description": "See why Meta Ads agency fees in India range from ₹5,000 to ₹25,000+ per month—and compare hours, deliverables, creative depth, and tracking scope."
+  },
+  "/insights/agency-pricing/is-a-cheap-marketing-agency-saving-money": {
+    "title": "Is a Cheap Marketing Agency Saving Money? | Supreme Metrix",
+    "description": "Look at the hidden cost of under-serviced ad accounts: wasted ad spend, slow testing, weak leads, and how to measure true total marketing investment."
+  },
+  "/insights/agency-pricing/freelancer-vs-agency-real-difference": {
+    "title": "Freelancer vs Marketing Agency in India | Supreme Metrix",
+    "description": "An unbiased comparison of hiring a Meta Ads freelancer versus a structured marketing agency across cost, skills, backup, speed, and accountability."
+  },
+  "/insights/agency-pricing/what-professional-meta-ads-management-includes": {
+    "title": "What Meta Ads Management Should Include | Supreme Metrix",
+    "description": "A clear checklist of deliverables professional Meta Ads management covers in India—from tracking and creative briefs to qualification and reporting."
+  },
+  "/insights/agency-pricing/ad-spend-vs-agency-fee-india": {
+    "title": "Ad Spend vs Agency Fee Explained | Supreme Metrix",
+    "description": "Learn why Meta ad media spend should always be billed directly from your own ad account while agency fees cover execution and creative work."
+  },
+  "/insights/agency-pricing/red-flags-in-agency-pricing-proposals": {
+    "title": "6 Red Flags in Agency Pricing Proposals | Supreme Metrix",
+    "description": "Review six practical warning signs in Meta Ads and digital marketing proposals in India before committing budget or long lock-in contracts."
+  },
+  "/insights/agency-pricing/percentage-of-spend-vs-fixed-retainer": {
+    "title": "Percentage of Spend vs Fixed Retainer | Supreme Metrix",
+    "description": "Compare fixed monthly retainers, percentage-of-spend pricing, and hybrid agency models to choose the right incentive structure for your business."
+  },
+  "/insights/agency-pricing/how-much-meta-ads-management-costs-india": {
+    "title": "Meta Ads Management Cost in India Guide | Supreme Metrix",
+    "description": "An honest framework for understanding Meta Ads management costs in India across solo freelancers, boutique teams, and full-service performance agencies."
+  },
+  "/insights/meta-ads/how-meta-ads-actually-work-for-businesses": {
+    "title": "How Meta Ads Work for Indian Businesses | Supreme Metrix",
+    "description": "A plain-English breakdown of Meta Ads auctions, creative hooks, Pixel signals, and why Facebook and Instagram ads create demand rather than waiting for searches."
+  },
+  "/insights/meta-ads/why-meta-ads-arent-generating-sales": {
+    "title": "Why Meta Ads Get Clicks But No Sales | Supreme Metrix",
+    "description": "Diagnose why Facebook and Instagram ads fail to convert into revenue: offer gaps, weak creative filtering, landing page friction, and slow sales follow-up."
+  },
+  "/insights/meta-ads/boosting-posts-vs-ads-manager": {
+    "title": "Boosted Posts vs Meta Ads Manager | Supreme Metrix",
+    "description": "Compare the Instagram Boost button against full Meta Ads Manager across objectives, tracking, lead qualification, creative testing, and budget control."
+  },
+  "/insights/meta-ads/understanding-cpm-ctr-cpc-cpl-cac": {
+    "title": "CPM, CTR, CPC, CPL & CAC Explained | Supreme Metrix",
+    "description": "A clear glossary explaining CPM, CTR, CPC, CPL, and CAC on Meta Ads—showing which metrics are diagnostic clues and which govern real business profit."
+  },
+  "/insights/meta-ads/meta-ads-learning-phase-explained": {
+    "title": "Meta Ads Learning Phase Explained | Supreme Metrix",
+    "description": "Learn how Meta Ads exits the learning phase, what counts as a significant edit, and why resetting campaigns daily inflates Indian acquisition costs."
+  },
+  "/insights/meta-ads/advantage-plus-vs-manual-targeting": {
+    "title": "Advantage+ vs Manual Meta Targeting | Supreme Metrix",
+    "description": "Understand when Meta Advantage+ broad delivery works well for Indian businesses and when tighter geographic or manual targeting protects lead quality."
+  },
+  "/insights/meta-ads/why-roas-dropped-after-scaling": {
+    "title": "Why Meta Ads Drop After Scaling Budget | Supreme Metrix",
+    "description": "Understand why doubling ad spend often raises CPL or lowers ROAS—and how gradual scaling, fresh creative volume, and audience expansion keep performance steady."
+  },
+  "/insights/meta-ads/facebook-vs-instagram-placements-india": {
+    "title": "Facebook vs Instagram Placements India | Supreme Metrix",
+    "description": "Compare how Indian buyers behave across Instagram Reels, Stories, Facebook Feeds, and Audience Network so your creative format fits each placement."
+  },
+  "/insights/meta-ads/meta-pixel-and-conversion-api-basics": {
+    "title": "Meta Pixel & Conversion API Guide | Supreme Metrix",
+    "description": "Plain-English explanation of Meta Pixel, server-side Conversion API, event deduplication, and why clean tracking directly affects ad efficiency."
+  },
+  "/insights/meta-ads/how-long-meta-ads-take-to-stabilize": {
+    "title": "How Long Meta Ads Take to Stabilize | Supreme Metrix",
+    "description": "Set realistic timelines for Meta Ads testing, signal learning, creative iteration, and sales feedback across local, D2C, and real estate campaigns."
+  },
+  "/insights/lead-generation/what-is-cpl-and-how-to-calculate-it": {
+    "title": "What Is CPL & How to Calculate It | Supreme Metrix",
+    "description": "Learn the exact Cost Per Lead (CPL) formula with illustrative Indian rupee examples, plus why ad-spend-only CPL differs from fully loaded CPL."
+  },
+  "/insights/lead-generation/why-cheap-leads-are-expensive": {
+    "title": "Why Cheap Leads Are Often Expensive | Supreme Metrix",
+    "description": "Compare two illustrative Meta Ads lead scenarios showing how a lower CPL can still produce a much higher Cost Per Customer (CAC) and waste sales capacity."
+  },
+  "/insights/lead-generation/cpl-vs-cpql-vs-cac": {
+    "title": "CPL vs CPQL vs CAC Formulas Explained | Supreme Metrix",
+    "description": "Master the difference between Cost Per Lead (CPL), Cost Per Qualified Lead (CPQL), and Customer Acquisition Cost (CAC) with simple INR formulas."
+  },
+  "/insights/lead-generation/instant-forms-vs-landing-pages-india": {
+    "title": "Meta Instant Forms vs Landing Pages | Supreme Metrix",
+    "description": "Compare Meta Lead Ads Instant Forms against mobile landing pages across speed, CPL, buyer education, Pixel signals, and Indian lead quality."
+  },
+  "/insights/lead-generation/click-to-whatsapp-lead-quality-guide": {
+    "title": "Click-to-WhatsApp Meta Ads Guide India | Supreme Metrix",
+    "description": "Learn how Indian businesses run Click-to-WhatsApp Meta Ads cleanly with pre-filled qualification prompts, quick replies, and structured CRM tagging."
+  },
+  "/insights/lead-generation/how-qualification-questions-filter-junk-leads": {
+    "title": "Lead Form Qualification Questions Guide | Supreme Metrix",
+    "description": "Practical framework for adding budget, timeline, and location qualifying questions inside Meta Lead Forms without losing genuine high-intent buyers."
+  },
+  "/insights/lead-generation/speed-to-lead-sales-follow-up-reality": {
+    "title": "Speed to Lead & Follow-Up Guide | Supreme Metrix",
+    "description": "See why delayed callbacks turn warm Instagram and Facebook leads cold—and build a practical follow-up rhythm linking Meta Ads directly to WhatsApp and CRM."
+  },
+  "/insights/lead-generation/meta-ads-for-real-estate-lead-quality": {
+    "title": "Meta Ads for Real Estate Lead Quality | Supreme Metrix",
+    "description": "Learn how Indian developers and channel partners improve Meta Ads real estate lead quality with micro-market hooks, budget bands, and CRM site-visit tracking."
+  },
+  "/insights/lead-generation/why-leads-stop-picking-up-the-phone": {
+    "title": "Why Meta Leads Dont Pick Up Calls | Supreme Metrix",
+    "description": "Common reasons Indian prospects ignore calls after submitting Facebook or Instagram forms—and practical steps to boost pickup and conversation rates."
+  },
+  "/insights/ad-creative/creative-breakdown-real-estate-site-visit-ad": {
+    "title": "Real Estate Meta Ad Creative Breakdown | Supreme Metrix",
+    "description": "Original Creative Breakdown analyzing target audience, hook, problem, offer, hierarchy, copy, CTA, and testing ideas for an Indian residential project ad."
+  },
+  "/insights/ad-creative/creative-breakdown-d2c-skincare-problem-solution": {
+    "title": "D2C Problem-Solution Ad Breakdown | Supreme Metrix",
+    "description": "Original Meta Ads Creative Breakdown for an Indian D2C skincare product covering hook, visual pacing, objection handling, copy, CTA, and testing ideas."
+  },
+  "/insights/ad-creative/creative-breakdown-local-clinic-appointment-ad": {
+    "title": "Local Business Ad Creative Breakdown | Supreme Metrix",
+    "description": "Original Creative Breakdown for a local Indian healthcare clinic or specialist studio ad—focusing on proximity, clarity, trust signals, and appointment intent."
+  },
+  "/insights/ad-creative/creative-breakdown-wedding-venue-enquiry-ad": {
+    "title": "Wedding Venue Meta Ad Breakdown | Supreme Metrix",
+    "description": "Original Creative Breakdown for an Indian wedding venue or planner ad balancing couple aesthetics with parent-level guest capacity and date clarity."
+  },
+  "/insights/ad-creative/why-creative-is-the-new-targeting-on-meta": {
+    "title": "Why Ad Creative Drives Meta Targeting | Supreme Metrix",
+    "description": "Learn how modern Meta Ads use visual hooks, headlines, and offer wording—not just interest lists—to attract qualified Indian buyers and filter noise."
+  },
+  "/insights/ad-creative/first-three-seconds-hook-framework": {
+    "title": "Meta Ads 3-Second Hook Framework | Supreme Metrix",
+    "description": "Explore four practical ad hook frameworks—problem recognition, visual contrast, specific callout, and misconception correction—for Reels and static ads."
+  },
+  "/insights/ad-creative/static-vs-carousel-vs-reels-ad-formats": {
+    "title": "Static vs Carousel vs Reels Ads | Supreme Metrix",
+    "description": "Understand when simple static graphics, multi-card carousels, and vertical Reels each perform best inside Meta Ads campaigns across India."
+  },
+  "/insights/ad-creative/how-to-build-a-structured-creative-testing-plan": {
+    "title": "Structured Meta Creative Testing Plan | Supreme Metrix",
+    "description": "A disciplined weekly creative testing framework that isolates buyer angles, hooks, and formats so your ad account learns cleanly without wasting budget."
+  },
+  "/insights/ad-creative/recognizing-and-fixing-ad-fatigue": {
+    "title": "How to Fix Meta Ads Fatigue | Supreme Metrix",
+    "description": "Spot early signs of creative fatigue—rising frequency, dipping CTR, and climbing CPL—and refresh winning angles smartly without resetting everything."
+  },
+  "/insights/business-growth/3x-roas-not-profitable": {
+    "title": "Why 3x ROAS Can Still Lose Money | Supreme Metrix",
+    "description": "See the real contribution margin math behind a 3x ROAS campaign (₹1L spend to ₹3L revenue) and why revenue alone never measures advertising profitability."
+  },
+  "/insights/business-growth/customer-lifetime-value-vs-one-time-revenue": {
+    "title": "Customer Lifetime Value vs First Sale | Supreme Metrix",
+    "description": "Understand the illustrative ₹1,000 CAC to ₹10,000 LTV example across 4 repeat purchases—and why LTV revenue must be weighed against margin and risk."
+  },
+  "/insights/business-growth/why-legacy-businesses-get-more-customers": {
+    "title": "Building 20 Years of Brand Trust Today | Supreme Metrix",
+    "description": "Why established legacy businesses convert customers more easily than newcomers—and how newer brands steadily build credibility through consistency and ads."
+  },
+  "/insights/business-growth/customer-acquisition-is-only-the-beginning": {
+    "title": "Customer Acquisition Is Only the Beginning | Supreme Metrix",
+    "description": "Why winning the first click or order is only step one—covering onboarding, service consistency, WhatsApp follow-up, referrals, and retention economics."
+  },
+  "/insights/business-growth/cac-payback-period-explained-for-founders": {
+    "title": "CAC Payback Period Explained | Supreme Metrix",
+    "description": "Learn how to calculate how many months it takes to earn back your Customer Acquisition Cost (CAC)—and why payback speed governs safe ad scaling."
+  },
+  "/insights/business-growth/why-discounts-erode-ad-profitability": {
+    "title": "Why Discounts Erode Ad Profitability | Supreme Metrix",
+    "description": "See why cutting prices by 20% to chase cheaper ad conversions can wipe out contribution margin—and explore healthier value-based offers instead."
+  },
+  "/insights/founder-insights/before-hiring-marketing-agency-talk-to-strategist": {
+    "title": "Meet the Strategist Before Hiring Agency | Supreme Metrix",
+    "description": "Five practical questions to ask the person who will actually plan and optimize your Meta Ads campaigns before signing a marketing agency retainer."
+  },
+  "/insights/founder-insights/why-agencies-promise-guaranteed-leads": {
+    "title": "Why Guaranteed Leads Need Scrutiny | Supreme Metrix",
+    "description": "Understand why real Meta Ads performance cannot be guaranteed upfront—and what honest agencies commit to instead across tracking, testing, and reporting."
+  },
+  "/insights/founder-insights/questions-to-ask-before-signing-a-marketing-retainer": {
+    "title": "Checklist Before Signing Agency Retainer | Supreme Metrix",
+    "description": "Verify scope, creative deliverables, ad account ownership, reporting cadence, exit terms, and communication channels before signing a marketing contract."
+  },
+  "/insights/founder-insights/who-should-own-your-meta-ad-account": {
+    "title": "Who Should Own Your Meta Ad Account | Supreme Metrix",
+    "description": "Understand why your company—never your agency—should hold primary Admin ownership of your Meta Business Manager, ad account, Pixel, and billing."
+  },
+  "/insights/founder-insights/marketing-cant-fix-a-broken-offer-or-sales-process": {
+    "title": "What Paid Ads Cannot Fix Alone | Supreme Metrix",
+    "description": "An honest reality check on business fundamentals paid ads amplify—pricing fit, product quality, trust proof, response speed, and sales handling."
+  },
+  "/insights/founder-insights/reading-a-marketing-report-like-a-business-owner": {
+    "title": "How to Read a Meta Ads Report | Supreme Metrix",
+    "description": "Cut through vanity impressions and slide filler. Focus on five core numbers and two plain-language questions when reviewing any agency marketing report."
+  },
+  "/insights/agency-selection-test": {
+    "title": "Agency Selection Test — 8 Questions | Supreme Metrix",
+    "description": "Take our 8-question educational self-assessment to check strategy, lead qualification, deliverables, and accountability before hiring a marketing agency."
+  },
+  "/insights/first-30-days-with-an-agency": {
+    "title": "First 30 Days With a Marketing Agency | Supreme Metrix",
+    "description": "See week by week what should happen in your first 30 days with a marketing agency—from research and tracking setup to campaign launch and review."
+  },
+  "/insights/cost-of-marketing-mistakes": {
+    "title": "The Cost of Marketing Mistakes | Supreme Metrix",
+    "description": "Explore 10 avoidable Meta Ads and lead generation mistakes with illustrative INR math, warning signs, and practical prevention steps."
+  },
+  "/insights/industry-growth-playbooks": {
+    "title": "Industry Growth Playbooks India | Supreme Metrix",
+    "description": "Explore genuinely industry-specific Meta Ads and lead generation playbooks for Real Estate, Ecommerce & D2C, Retail & Showrooms, and Events."
+  },
+  "/insights/supreme-metrix-perspective": {
+    "title": "The Supreme Metrix Perspective | Editorial Series",
+    "description": "Read 10 direct founder-led viewpoints challenging common marketing myths about lead counts, agency fees, bigger budgets, and sales alignment."
+  },
+  "/insights/cost-of-marketing-mistakes/spending-50000-without-conversion-tracking": {
+    "title": "₹50k Ad Spend Without Tracking Cost | Supreme Metrix",
+    "description": "See the illustrative cost of spending ₹50,000 on Meta Ads without clean Pixel or Conversion API tracking—and how to verify events before launch."
+  },
+  "/insights/cost-of-marketing-mistakes/generating-500-leads-without-follow-up-system": {
+    "title": "500 Leads With No Follow-Up System | Supreme Metrix",
+    "description": "Calculate the illustrative business waste of generating 500 Meta Ads leads without fast WhatsApp routing, CRM stages, or structured callback discipline."
+  },
+  "/insights/cost-of-marketing-mistakes/running-same-ad-creative-for-months": {
+    "title": "Cost of Running Same Ad Creative | Supreme Metrix",
+    "description": "Understand ad fatigue costs when businesses leave one Meta Ads graphic running for months—watching frequency climb, CTR dip, and CPL rise steadily."
+  },
+  "/insights/cost-of-marketing-mistakes/targeting-everyone-instead-of-actual-buyer": {
+    "title": "Cost of Targeting Everyone on Meta | Supreme Metrix",
+    "description": "Learn why vague \"everyone in India\" ads waste budget on non-buyers—with an illustrative INR comparison against focused buyer positioning and geography."
+  },
+  "/insights/cost-of-marketing-mistakes/hiring-agency-only-for-lower-fee": {
+    "title": "Risk of Hiring on Lowest Agency Fee | Supreme Metrix",
+    "description": "Compare total investment (agency fee + ad spend) in an illustrative INR example showing why choosing solely on the cheapest retainer can cost more overall."
+  },
+  "/insights/cost-of-marketing-mistakes/measuring-success-through-leads-instead-of-customers": {
+    "title": "Leads vs Customers Mistake Cost | Supreme Metrix",
+    "description": "See why celebrating 200 leads without tracking closed sales hides expensive campaigns—with illustrative INR math connecting leads to actual revenue."
+  },
+  "/insights/cost-of-marketing-mistakes/increasing-ad-budgets-without-understanding-performance": {
+    "title": "Scaling Ad Budget Too Early Cost | Supreme Metrix",
+    "description": "Learn why jumping monthly Meta Ads spend before validating unit economics, conversion rate, and creative capacity magnifies existing funnel leaks."
+  },
+  "/insights/cost-of-marketing-mistakes/sending-paid-traffic-to-weak-landing-page": {
+    "title": "Cost of a Weak Landing Page | Supreme Metrix",
+    "description": "See the illustrative conversion loss of paying for Meta Ads clicks and landing buyers on slow, cluttered, or confusing mobile pages."
+  },
+  "/insights/cost-of-marketing-mistakes/ignoring-existing-customers-while-acquiring-new-ones": {
+    "title": "Ignoring Existing Customers Cost | Supreme Metrix",
+    "description": "Understand why pouring 100% of marketing energy into cold ads while neglecting past buyers raises blended acquisition cost and caps long-term growth."
+  },
+  "/insights/cost-of-marketing-mistakes/focusing-on-low-cpl-instead-of-cac": {
+    "title": "Low CPL vs CAC Mistake Cost | Supreme Metrix",
+    "description": "See the illustrative math behind chasing ₹100 CPL instead of optimizing Customer Acquisition Cost (CAC)—and why cheap enquiries often hurt real profitability."
+  },
+  "/insights/industry-growth-playbooks/real-estate": {
+    "title": "Real Estate Growth Playbook | Supreme Metrix",
+    "description": "Industry-specific Meta Ads playbook for Indian real estate: buyer positioning, lead qualification, CRM site-visit pipelines, metrics, and common mistakes."
+  },
+  "/insights/industry-growth-playbooks/ecommerce-d2c": {
+    "title": "Ecommerce & D2C Growth Playbook | Supreme Metrix",
+    "description": "Practical Meta Ads playbook for Indian D2C and ecommerce brands covering CAC, add-to-cart drop-off, ROAS vs profit, LTV, positioning, and creative testing."
+  },
+  "/insights/industry-growth-playbooks/retail-showrooms": {
+    "title": "Retail & Showroom Growth Playbook | Supreme Metrix",
+    "description": "Local Meta Ads playbook for Indian retail stores and showrooms: driving qualified store enquiries, physical visits, offer positioning, and offline tracking."
+  },
+  "/insights/industry-growth-playbooks/events-hospitality": {
+    "title": "Events & Hospitality Playbook | Supreme Metrix",
+    "description": "Meta Ads growth playbook for Indian event venues, wedding planners, banquet halls, artists, and private screening lounges: bookings, pacing, and metrics."
+  },
+  "/insights/supreme-metrix-perspective/stop-asking-how-many-leads-ask-how-to-qualify": {
+    "title": "Ask How Leads Will Be Qualified | Supreme Metrix",
+    "description": "Founder perspective: why asking agencies for raw lead counts pushes them toward weak forms—and what qualification questions protect your sales team."
+  },
+  "/insights/supreme-metrix-perspective/your-agency-cannot-fix-your-sales-team": {
+    "title": "Why Agencies Cant Fix Sales Teams | Supreme Metrix",
+    "description": "Direct founder view on the honest boundary between marketing and sales—why fast follow-up, tone, and offer clarity decide whether leads close."
+  },
+  "/insights/supreme-metrix-perspective/if-agency-doesnt-understand-customer": {
+    "title": "Know the Customer Before Running Ads | Supreme Metrix",
+    "description": "Founder essay explaining why knowing buyer motivations, hesitations, and family dynamics matters far more than copying Meta Ads campaign templates."
+  },
+  "/insights/supreme-metrix-perspective/not-every-business-needs-bigger-ad-budget": {
+    "title": "You May Not Need a Bigger Ad Budget | Supreme Metrix",
+    "description": "Why pouring more money into leaky landing pages, weak follow-up, or untested offers wastes capital—and what to fix first before scaling spend."
+  },
+  "/insights/supreme-metrix-perspective/campaign-designed-around-customer-not-agency": {
+    "title": "Customer-First Campaign Design | Supreme Metrix",
+    "description": "Why cookie-cutter agency packages fail real businesses—and how campaign format, funnel, and follow-up should adapt to actual buyer behaviour."
+  },
+  "/insights/supreme-metrix-perspective/marketing-not-judged-only-by-monthly-fee": {
+    "title": "Judge Marketing Beyond Monthly Fee | Supreme Metrix",
+    "description": "Founder view on evaluating agency retainer fees alongside media spend, decision quality, deliverables, and long-term business economics."
+  },
+  "/insights/supreme-metrix-perspective/why-more-leads-do-not-mean-more-business": {
+    "title": "Why More Leads ≠ More Business | Supreme Metrix",
+    "description": "Why doubling enquiry volume with weak intent often lowers closing rate, exhausts sales teams, and raises real Cost Per Customer."
+  },
+  "/insights/supreme-metrix-perspective/before-hiring-meet-person-designing-campaigns": {
+    "title": "Meet Your Campaign Strategist First | Supreme Metrix",
+    "description": "Founder perspective on why speaking with the execution strategist alongside sales helps clarify real thinking before signing any marketing retainer."
+  },
+  "/insights/supreme-metrix-perspective/why-customer-retention-belongs-in-growth-strategy": {
+    "title": "Why Retention Belongs in Growth | Supreme Metrix",
+    "description": "Direct view on why treating ads as a one-time acquisition faucet wastes earned trust—and how post-sale care strengthens long-term growth."
+  },
+  "/insights/supreme-metrix-perspective/why-advertising-should-begin-with-business-understanding": {
+    "title": "Start Ads With Business Clarity | Supreme Metrix",
+    "description": "Why Supreme Metrix starts every engagement by studying business model, margins, buyers, and sales flow before drafting ad creatives."
   }
 }

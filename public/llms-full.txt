@@ -97,3 +97,19 @@ Real client examples featured on the portfolio board (without fabricated ROAS/CP
 - Supreme Metrix never guarantees fixed Cost Per Lead (CPL), exact lead counts, or fixed #1 search/AI rankings.
 - Clients always retain 100% ownership of their Meta Business Manager, ad accounts, Pixel data, and creative assets.
 - Enquiry forms comply with India's Digital Personal Data Protection (DPDP) Act (`/privacy-policy`).
+
+## 7. Growth Intelligence Platform & Interactive Business Growth Tools
+Supreme Metrix publishes **Growth Intelligence** (`/insights`) — *"Beyond Ads. Beyond Clicks. Beyond Marketing Myths."* — an educational platform containing 48 original practical guides across 6 categories plus the existing real estate portal comparison guide (`/insights/property-portals-vs-facebook-instagram-ads`):
+- **Meta Ads Intelligence** (`/insights/meta-ads`): Auctions, learning phase, placements, Advantage+ vs manual targeting, Pixel/CAPI deduplication, and campaign diagnostics.
+- **Agency Pricing & Economics** (`/insights/agency-pricing`): Why retainers differ (₹5,000 vs ₹25,000+), freelancer vs agency trade-offs, ad spend vs agency fee separation, and deliverable checklists.
+- **Lead Generation & CPL** (`/insights/lead-generation`): CPL, CPQL, and CAC formulas, why cheap leads often inflate CAC, instant forms vs landing pages, WhatsApp workflows, and real estate lead quality.
+- **Creative Intelligence** (`/insights/ad-creative`): Original hypothetical Creative Breakdown analyses (real estate, D2C skincare, local clinic, wedding venue), 3-second hook frameworks, testing plans, and ad fatigue fixes.
+- **Customer Economics & Business Growth** (`/insights/business-growth`): Illustrative contribution margin analysis behind 3x ROAS (₹1L spend to ₹3L revenue), illustrative ₹1k CAC to ₹10k lifetime revenue (noting revenue is not profit and repeat purchases are not guaranteed), long-term brand trust ("You Cannot Buy 20 Years of Trust. But You Can Start Building It Today."), and retention.
+- **Founder Insights & Market Reality** (`/insights/founder-insights`): Flagship guide on meeting the strategist who will actually design your campaigns (with 5 practical interview questions), why fixed-lead guarantees deserve scrutiny, and ad account ownership.
+- **Interactive Business Growth Tools** (`/insights/tools`): Four free client-side INR calculators — Meta Ads Performance Calculator, Agency Fee Value Calculator, Lead Generation Budget Planner, and Customer Economics Calculator. All outputs are estimates only, never guaranteed performance.
+- **The Agency Selection Test** (`/insights/agency-selection-test`): Interactive 8-question educational self-assessment generating tailored recommendations and decision-support categories before signing an agency retainer.
+- **First 30 Days With an Agency** (`/insights/first-30-days-with-an-agency`): Interactive 4-week timeline (Week 1 Research, Week 2 Strategy & Preparation, Week 3 Launch & Analysis, Week 4 Optimisation & Review) with honest timeline notes.
+- **The Cost of Marketing Mistakes** (`/insights/cost-of-marketing-mistakes`): 10 individual articles explaining common mistakes with clearly labelled illustrative INR calculations, business risks, detection signs, and prevention steps.
+- **Industry-Specific Growth Playbooks** (`/insights/industry-growth-playbooks`): Dedicated playbooks for Real Estate, Ecommerce & D2C, Retail & Showrooms, and Events & Hospitality covering challenges, buyer behaviour, journey, audience/creative strategy, conversion, metrics, and mistakes.
+- **The Supreme Metrix Perspective** (`/insights/supreme-metrix-perspective`): 10 founder-led essays challenging conventional assumptions around lead volume, agency fees, sales ownership, and business understanding.
+

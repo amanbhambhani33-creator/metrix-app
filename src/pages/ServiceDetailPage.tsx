@@ -5,6 +5,7 @@ import PageSEO from '../components/PageSEO';
 import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
 import ContactForm from '../components/ContactForm';
+import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import { SERVICE_PAGES } from '../data/servicePages';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
 
@@ -350,6 +351,57 @@ export default function ServiceDetailPage() {
           </div>
         </div>
       </RevealSection>
+
+      <GrowthIntelligenceStrip
+        eyebrow="Growth Intelligence"
+        heading={
+          service.slug === 'meta-ads'
+            ? 'Five realities behind effective Meta Ads execution.'
+            : `Further reading on ${service.title} economics.`
+        }
+        description={
+          service.slug === 'meta-ads'
+            ? 'Explore how audience understanding, creative testing, lead quality, optimization discipline, and unit economics work together.'
+            : 'Practical perspectives to help you evaluate campaign scope, lead quality, and customer economics honestly.'
+        }
+        articleSlugs={
+          service.slug === 'real-estate-marketing'
+            ? [
+                'meta-ads-for-real-estate-lead-quality',
+                'creative-breakdown-real-estate-site-visit-ad',
+                'why-cheap-leads-are-expensive',
+                'cpl-vs-cpql-vs-cac',
+              ]
+            : service.slug === 'd2c-ecommerce'
+              ? [
+                  '3x-roas-not-profitable',
+                  'customer-lifetime-value-vs-one-time-revenue',
+                  'creative-breakdown-d2c-skincare-problem-solution',
+                  'why-discounts-erode-ad-profitability',
+                ]
+              : [
+                  'how-meta-ads-actually-work-for-businesses',
+                  'why-creative-is-the-new-targeting-on-meta',
+                  'cpl-vs-cpql-vs-cac',
+                  '3x-roas-not-profitable',
+                ]
+        }
+        extraHighlights={
+          service.slug === 'meta-ads'
+            ? [
+                { label: 'Audience Understanding', detail: 'Start from buyer hesitations, not generic interest lists.' },
+                { label: 'Creative Testing', detail: 'Test distinct hooks and angles cleanly each week.' },
+                { label: 'Lead Quality', detail: 'Track qualified enquiries and sales feedback, not raw CPL.' },
+                { label: 'Optimization', detail: 'Avoid emotional daily edits that break auction learning.' },
+                { label: 'Ad Economics', detail: 'Judge scaling against contribution margin and payback.' },
+              ]
+            : undefined
+        }
+        ctaLabel="Explore Growth Intelligence"
+        ctaPath="/insights"
+        secondaryLink={{ label: 'Growth Calculators', path: '/insights/tools' }}
+        surface="tint"
+      />
     </>
   );
 }
