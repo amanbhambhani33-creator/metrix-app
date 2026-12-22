@@ -72,6 +72,10 @@ export default function RealEstatePortalComparisonPage() {
           'Property Portals vs Facebook and Instagram Ads: Which Is Better for Real Estate Enquiries?',
         description:
           'An independent comparison of property portals such as 99acres and Magicbricks versus Facebook and Instagram Meta Ads for real estate lead generation in India.',
+        image: `${SITE_URL}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`,
+        datePublished: '2026-12-22',
+        dateModified: '2026-12-22',
+        inLanguage: 'en-IN',
         author: {
           '@type': 'Organization',
           name: 'Supreme Metrix',
@@ -83,6 +87,24 @@ export default function RealEstatePortalComparisonPage() {
           url: SITE_URL,
         },
         mainEntityOfPage: `${SITE_URL}/insights/property-portals-vs-facebook-instagram-ads`,
+      },
+      {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+          {
+            '@type': 'ListItem',
+            position: 2,
+            name: 'Real Estate Marketing',
+            item: `${SITE_URL}/services/real-estate-marketing`,
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
+            name: 'Property Portals vs Facebook & Instagram Ads',
+            item: `${SITE_URL}/insights/property-portals-vs-facebook-instagram-ads`,
+          },
+        ],
       },
       {
         '@type': 'FAQPage',

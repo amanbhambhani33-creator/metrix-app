@@ -72,6 +72,7 @@ const FaqPage = lazyWithRetry(() => import('./pages/FaqPage'));
 const PrivacyPolicyPage = lazyWithRetry(() => import('./pages/PrivacyPolicyPage'));
 const TermsPage = lazyWithRetry(() => import('./pages/TermsPage'));
 const CookiePolicyPage = lazyWithRetry(() => import('./pages/CookiePolicyPage'));
+const SeoHealthDashboardPage = lazyWithRetry(() => import('./pages/SeoHealthDashboardPage'));
 const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage'));
 
 function RouteLoadingShell() {
@@ -177,6 +178,9 @@ export default function App() {
                 <Route path="/privacy-policy" element={<PrivacyPolicyPage />} />
                 <Route path="/terms-and-conditions" element={<TermsPage />} />
                 <Route path="/cookie-policy" element={<CookiePolicyPage />} />
+
+                {/* Private Noindex SEO Health Dashboard */}
+                <Route path="/seo-dashboard" element={<SeoHealthDashboardPage />} />
 
                 {/* Search-Intent SEO / AEO / GEO Landing Pages & 404 */}
                 <Route path="/:seoSlug" element={<SeoRouteResolver />} />

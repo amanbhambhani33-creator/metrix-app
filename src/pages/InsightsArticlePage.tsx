@@ -36,6 +36,7 @@ export default function InsightsArticlePage() {
         mainEntityOfPage: canonicalUrl,
         url: canonicalUrl,
         inLanguage: 'en-IN',
+        image: `${SITE_URL}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`,
         datePublished: article.publishedDate,
         dateModified: article.updatedDate,
         author: {

@@ -47,6 +47,14 @@ export default function ServiceDetailPage() {
         url: `${SITE_URL}${service.path}`,
       },
       {
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: `${SITE_URL}/` },
+          { '@type': 'ListItem', position: 2, name: 'Services', item: `${SITE_URL}/services` },
+          { '@type': 'ListItem', position: 3, name: service.title, item: `${SITE_URL}${service.path}` },
+        ],
+      },
+      {
         '@type': 'FAQPage',
         mainEntity: service.faqs.map((faq) => ({
           '@type': 'Question',

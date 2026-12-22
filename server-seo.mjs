@@ -1,6 +1,11 @@
 import fs from 'fs';
 import path from 'path';
+import zlib from 'zlib';
 import { attachGrowthEngine } from './server-growth-engine.mjs';
+import { attachSeoDashboardApi } from './server-seo-dashboard.mjs';
+
+const NOINDEX_ROUTES = new Set(['/seo-dashboard']);
+const COMPRESSIBLE_CT_RE = /^(?:text\/|application\/(?:json|xml|rss\+xml|javascript))/i;
 
 /** @typedef {{ title: string; description: string }} RouteMetaEntry */
 
@@ -452,19 +457,29 @@ export function maybeServeMarkdown(req, res, routeMeta) {
  * @param {string} reqPath
  * @param {Record<string, RouteMetaEntry>} routeMeta
  * @param {string} siteBase
- * @returns {{ html: string; isKnownRoute: boolean }}
+ * @returns {{ html: string; isKnownRoute: boolean; isNoindex: boolean }}
  */
 export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
   const cleanPath = reqPath === '/' ? '/' : reqPath.replace(/\/+$/, '');
   const meta = routeMeta[cleanPath];
   const ogImageUrl = `${siteBase}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`;
 
+  if (NOINDEX_ROUTES.has(cleanPath)) {
+    const noindexDashboard = html
+      .replace(/<title>[\s\S]*?<\/title>/, '<title>SEO Health Dashboard | Supreme Metrix</title>')
+      .replace(
+        /<meta\s+name="robots"\s+content="[\s\S]*?"\s*\/>/,
+        '<meta name="robots" content="noindex, nofollow, noarchive" />'
+      );
+    return { html: noindexDashboard, isKnownRoute: true, isNoindex: true };
+  }
+
   if (!meta) {
     const noindexHtml = html.replace(
       /<meta\s+name="robots"\s+content="[\s\S]*?"\s*\/>/,
       '<meta name="robots" content="noindex, nofollow" />'
     );
-    return { html: noindexHtml, isKnownRoute: false };
+    return { html: noindexHtml, isKnownRoute: false, isNoindex: true };
   }
 
   const canonicalUrl = `${siteBase}${cleanPath}`;
@@ -493,6 +508,28 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
   const streetAddress = process.env.ORG_STREET_ADDRESS?.trim();
   const postalCode = process.env.ORG_POSTAL_CODE?.trim();
 
+  const segmentToLabel = (seg) =>
+    seg.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
+  const pathParts = cleanPath === '/' ? [] : cleanPath.split('/').filter(Boolean);
+  const breadcrumbItems = [
+    { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
+    ...pathParts.map((part, idx) => {
+      const subPath = '/' + pathParts.slice(0, idx + 1).join('/');
+      const name =
+        subPath === '/insights'
+          ? 'Growth Intelligence'
+          : subPath === '/services'
+            ? 'Services'
+            : segmentToLabel(part);
+      return {
+        '@type': 'ListItem',
+        position: idx + 2,
+        name,
+        item: `${siteBase}${subPath}`,
+      };
+    }),
+  ];
+
   /** @type {Array<Record<string, unknown>>} */
   const graphNodes = [
     {
@@ -506,12 +543,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     },
     {
       '@type': 'BreadcrumbList',
-      itemListElement: [
-        { '@type': 'ListItem', position: 1, name: 'Home', item: `${siteBase}/` },
-        ...(cleanPath === '/'
-          ? []
-          : [{ '@type': 'ListItem', position: 2, name: labelSlug, item: canonicalUrl }]),
-      ],
+      itemListElement: breadcrumbItems,
     },
   ];
 
@@ -573,6 +605,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       url: canonicalUrl,
       mainEntityOfPage: canonicalUrl,
       inLanguage: 'en-IN',
+      ...(isArticle ? { image: ogImageUrl } : {}),
       author: {
         '@type': 'Organization',
         name: 'Supreme Metrix',
@@ -621,8 +654,8 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
   const gscCode = process.env.GOOGLE_SITE_VERIFICATION?.trim();
   const extraHeadTags = [
     '<meta property="og:image:type" content="image/png" />',
-    '<meta property="og:image:width" content="1200" />',
-    '<meta property="og:image:height" content="630" />',
+    '<meta property="og:image:width" content="1254" />',
+    '<meta property="og:image:height" content="1254" />',
     '<meta name="author" content="Supreme Metrix" />',
     ...(gscCode
       ? [`<meta name="google-site-verification" content="${escapeHtmlAttr(gscCode)}" />`]
@@ -703,24 +736,25 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
   }
   enriched = enriched.replace(/https:\/\/supremefinal\.vercel\.app/g, siteBase);
   enriched = enriched.replace('</head>', `    ${extraHeadTags}\n  </head>`);
-  return { html: enriched, isKnownRoute: true };
+  return { html: enriched, isKnownRoute: true, isNoindex: false };
 }
 
 /**
  * @param {import('express').Response} res
  * @param {boolean} isKnownRoute
  * @param {string} siteBase
+ * @param {boolean} [isNoindex]
  */
-export function setSeoHtmlHeaders(res, isKnownRoute, siteBase) {
+export function setSeoHtmlHeaders(res, isKnownRoute, siteBase, isNoindex = false) {
   res.setHeader(
     'X-Robots-Tag',
-    isKnownRoute
+    isKnownRoute && !isNoindex
       ? 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'
       : 'noindex, nofollow'
   );
   res.setHeader('Content-Language', 'en-IN');
   res.setHeader('Link', `<${siteBase}/llms.txt>; rel="alternate"; type="text/plain"`);
-  res.setHeader('Vary', 'Accept');
+  res.setHeader('Vary', 'Accept, Accept-Encoding');
 }
 
 /**
@@ -751,17 +785,64 @@ export function applyBackendSeoMiddleware(app, rootDir) {
     next();
   });
 
-  // Canonical host 301 redirect: consolidate www.suprememetrix.com -> https://suprememetrix.com
+  // Zero-dependency gzip compression for text/JSON/XML/HTML/Markdown responses
   app.use((req, res, next) => {
+    const acceptEncoding = (req.get('accept-encoding') || '').toLowerCase();
+    if (!acceptEncoding.includes('gzip') || req.method === 'HEAD') {
+      next();
+      return;
+    }
+    const origSend = res.send.bind(res);
+    res.send = function compressedSend(body) {
+      if (
+        res.headersSent ||
+        res.getHeader('Content-Encoding') ||
+        res.statusCode < 200 ||
+        res.statusCode === 204 ||
+        res.statusCode === 304
+      ) {
+        return origSend(body);
+      }
+      const ct = String(res.getHeader('Content-Type') || '');
+      const buf =
+        Buffer.isBuffer(body)
+          ? body
+          : typeof body === 'string'
+            ? Buffer.from(body, 'utf8')
+            : null;
+      if (buf && buf.length >= 1024 && COMPRESSIBLE_CT_RE.test(ct)) {
+        const gzipped = zlib.gzipSync(buf, { level: 6 });
+        res.setHeader('Content-Encoding', 'gzip');
+        res.setHeader('Content-Length', String(gzipped.length));
+        const existingVary = String(res.getHeader('Vary') || '');
+        if (!existingVary.toLowerCase().includes('accept-encoding')) {
+          res.setHeader('Vary', existingVary ? `${existingVary}, Accept-Encoding` : 'Accept-Encoding');
+        }
+        return origSend(gzipped);
+      }
+      return origSend(body);
+    };
+    next();
+  });
+
+  // Single-hop canonical HTTPS + non-www 301 redirect for suprememetrix.com
+  app.use((req, res, next) => {
+    if (req.method !== 'GET' && req.method !== 'HEAD') {
+      next();
+      return;
+    }
     const rawHost = (req.get('x-forwarded-host') || req.get('host') || '')
       .split(',')[0]
       .trim()
       .toLowerCase()
       .replace(/:\d+$/, '');
-    if (
-      (req.method === 'GET' || req.method === 'HEAD') &&
-      rawHost === 'www.suprememetrix.com'
-    ) {
+    const rawProto = (req.get('x-forwarded-proto') || req.protocol || 'https')
+      .split(',')[0]
+      .trim()
+      .toLowerCase();
+    const isWww = rawHost === 'www.suprememetrix.com';
+    const isCanonicalHttp = rawHost === 'suprememetrix.com' && rawProto === 'http';
+    if (isWww || isCanonicalHttp) {
       const safePath =
         typeof req.originalUrl === 'string' &&
         req.originalUrl.startsWith('/') &&
@@ -774,10 +855,10 @@ export function applyBackendSeoMiddleware(app, rootDir) {
     next();
   });
 
-  // Trailing-slash canonical 301 normalization
+  // Trailing-slash canonical 301 normalization (handles both GET and HEAD)
   app.use((req, res, next) => {
     if (
-      req.method === 'GET' &&
+      (req.method === 'GET' || req.method === 'HEAD') &&
       req.path.length > 1 &&
       req.path.endsWith('/') &&
       !req.path.startsWith('/api/')
@@ -798,72 +879,89 @@ export function applyBackendSeoMiddleware(app, rootDir) {
     });
   }
 
-  // Dynamic robots.txt with Content-Signal, AI, and LinkedIn crawler access
+  // Dynamic robots.txt with RFC 9309 per-bot private-path Disallow rules & separate OAI-SearchBot / GPTBot blocks
   app.get('/robots.txt', (req, res) => {
     const siteBase = getSiteBase(req);
+    const privateDisallows = ['Disallow: /api/', 'Disallow: /seo-dashboard'];
     const lines = [
       'User-agent: *',
       'Content-Signal: search=yes, ai-input=yes, ai-train=no',
       'Allow: /',
-      'Disallow: /api/',
+      ...privateDisallows,
       '',
       'User-agent: Googlebot',
       'Allow: /',
-      'Disallow: /api/',
-      '',
-      'User-agent: Google-Extended',
-      'Allow: /',
-      '',
-      'User-agent: OAI-SearchBot',
-      'Allow: /',
-      '',
-      'User-agent: ChatGPT-User',
-      'Allow: /',
-      '',
-      'User-agent: GPTBot',
-      'Allow: /',
-      '',
-      'User-agent: PerplexityBot',
-      'Allow: /',
-      '',
-      'User-agent: ClaudeBot',
-      'Allow: /',
-      '',
-      'User-agent: Applebot-Extended',
-      'Allow: /',
-      '',
-      'User-agent: LinkedInBot',
-      'Allow: /',
+      ...privateDisallows,
       '',
       'User-agent: Bingbot',
       'Allow: /',
-      'Disallow: /api/',
+      ...privateDisallows,
       '',
       'User-agent: Slurp',
       'Allow: /',
-      'Disallow: /api/',
+      ...privateDisallows,
       '',
       'User-agent: DuckDuckBot',
       'Allow: /',
-      'Disallow: /api/',
+      ...privateDisallows,
+      '',
+      '# OpenAI Search indexing (kept separate from GPTBot model training crawler)',
+      'User-agent: OAI-SearchBot',
+      'Allow: /',
+      ...privateDisallows,
+      '',
+      'User-agent: ChatGPT-User',
+      'Allow: /',
+      ...privateDisallows,
+      '',
+      '# OpenAI model training crawler (managed independently from OAI-SearchBot)',
+      'User-agent: GPTBot',
+      'Allow: /',
+      ...privateDisallows,
+      '',
+      'User-agent: Google-Extended',
+      'Allow: /',
+      ...privateDisallows,
+      '',
+      'User-agent: PerplexityBot',
+      'Allow: /',
+      ...privateDisallows,
+      '',
+      'User-agent: ClaudeBot',
+      'Allow: /',
+      ...privateDisallows,
+      '',
+      'User-agent: Applebot-Extended',
+      'Allow: /',
+      ...privateDisallows,
+      '',
+      'User-agent: LinkedInBot',
+      'Allow: /',
+      ...privateDisallows,
       '',
       'User-agent: facebookexternalhit',
       'Allow: /',
+      ...privateDisallows,
       '',
       'User-agent: FacebookBot',
       'Allow: /',
+      ...privateDisallows,
       '',
       'User-agent: meta-externalagent',
       'Allow: /',
+      ...privateDisallows,
       '',
       'User-agent: meta-externalfetcher',
       'Allow: /',
+      ...privateDisallows,
       '',
       'User-agent: Amazonbot',
       'Allow: /',
+      ...privateDisallows,
       '',
       'User-agent: MistralAI-User',
       'Allow: /',
+      ...privateDisallows,
       '',
       `Sitemap: ${siteBase}/sitemap.xml`,
       `# AI Knowledge Summary: ${siteBase}/llms.txt`,
@@ -875,11 +973,12 @@ export function applyBackendSeoMiddleware(app, rootDir) {
     res.type('text/plain').send(lines.join('\n'));
   });
 
-  // Dynamic XML Sitemap built cleanly from route-meta.json with honest lastmod from file mtime
+  // Dynamic XML Sitemap built cleanly from canonical indexable routes (excludes noindex routes)
   app.get('/sitemap.xml', (req, res) => {
     const siteBase = getSiteBase(req);
     const lastMod = getLastModDate();
     const urls = Object.keys(routeMeta)
+      .filter((routePath) => !NOINDEX_ROUTES.has(routePath))
       .map(
         (routePath) =>
           `  <url><loc>${escapeXml(`${siteBase}${routePath}`)}</loc><lastmod>${lastMod}</lastmod><priority>${getRoutePriority(routePath)}</priority></url>`
@@ -891,7 +990,17 @@ export function applyBackendSeoMiddleware(app, rootDir) {
   });
 
   // Mount 24/7 Growth Engine (Google India keyword refresh, IndexNow auto-push & daily publishing plan)
-  attachGrowthEngine(app, routeMeta, getLastModDate);
+  const growthEngine = attachGrowthEngine(app, routeMeta, getLastModDate);
+
+  // Mount private, authenticated SEO Health Dashboard API
+  attachSeoDashboardApi(app, {
+    rootDir,
+    routeMeta,
+    legacyRedirects: LEGACY_REDIRECTS,
+    getSiteBase,
+    getLastModDate,
+    growthEngine,
+  });
 
   // Dynamic MCP Server Card exposing real enquiry & knowledge tools
   const sendMcpCard = (req, res) => {

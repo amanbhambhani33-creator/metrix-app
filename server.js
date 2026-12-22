@@ -137,7 +137,15 @@ async function startServer() {
     })
   );
 
-  app.use(express.static(distPath, { index: false }));
+  app.use(
+    '/src/assets',
+    express.static(path.join(distPath, 'src', 'assets'), {
+      maxAge: '30d',
+      fallthrough: true,
+    })
+  );
+
+  app.use(express.static(distPath, { index: false, maxAge: '7d' }));
 
   app.get('*', (req, res) => {
     if (req.path.startsWith('/api/')) {
@@ -166,13 +174,13 @@ async function startServer() {
       res.setHeader('Pragma', 'no-cache');
       res.setHeader('Expires', '0');
       const rawHtml = fs.readFileSync(indexFile, 'utf8');
-      const { html: seoHtml, isKnownRoute } = injectRouteSeo(
+      const { html: seoHtml, isKnownRoute, isNoindex } = injectRouteSeo(
         rawHtml,
         req.path,
         routeMeta,
         siteBase
       );
-      setSeoHtmlHeaders(res, isKnownRoute, siteBase);
+      setSeoHtmlHeaders(res, isKnownRoute, siteBase, isNoindex);
       res.status(isKnownRoute ? 200 : 404).type('html').send(seoHtml);
     } else {
       res.status(500).send('Application build not found.');

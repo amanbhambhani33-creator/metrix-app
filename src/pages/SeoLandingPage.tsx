@@ -6,6 +6,7 @@ import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
 import ContactForm from '../components/ContactForm';
+import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import type { SeoLandingPageContent } from '../data/seoLandingPages';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
 import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
@@ -36,26 +37,31 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           url: SITE_URL,
           telephone: '+91-9667173693',
         },
-        areaServed: [
-          { '@type': 'Country', name: 'India' },
-          { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
-          { '@type': 'AdministrativeArea', name: 'Punjab' },
-          { '@type': 'City', name: 'New Delhi' },
-          { '@type': 'City', name: 'Gurugram' },
-          { '@type': 'City', name: 'Noida' },
-          { '@type': 'City', name: 'Chandigarh' },
-          { '@type': 'City', name: 'Mohali' },
-          { '@type': 'City', name: 'Ludhiana' },
-          { '@type': 'City', name: 'Jalandhar' },
-          { '@type': 'City', name: 'Amritsar' },
-          { '@type': 'City', name: 'Mumbai' },
-          { '@type': 'City', name: 'Bengaluru' },
-          { '@type': 'City', name: 'Hyderabad' },
-          { '@type': 'City', name: 'Pune' },
-          { '@type': 'City', name: 'Chennai' },
-          { '@type': 'City', name: 'Kolkata' },
-          { '@type': 'City', name: 'Ahmedabad' },
-        ],
+        areaServed: page.path.startsWith('/digital-marketing-agency-')
+          ? [
+              {
+                '@type': 'City',
+                name: page.slug.replace(/^digital-marketing-agency-/, '').replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase()),
+                containedInPlace: { '@type': 'Country', name: 'India' },
+              },
+              { '@type': 'Country', name: 'India' },
+            ]
+          : [
+              { '@type': 'Country', name: 'India' },
+              { '@type': 'AdministrativeArea', name: 'Delhi NCR' },
+              { '@type': 'AdministrativeArea', name: 'Punjab' },
+              { '@type': 'City', name: 'New Delhi' },
+              { '@type': 'City', name: 'Gurugram' },
+              { '@type': 'City', name: 'Noida' },
+              { '@type': 'City', name: 'Chandigarh' },
+              { '@type': 'City', name: 'Mumbai' },
+              { '@type': 'City', name: 'Bengaluru' },
+              { '@type': 'City', name: 'Hyderabad' },
+              { '@type': 'City', name: 'Pune' },
+              { '@type': 'City', name: 'Chennai' },
+              { '@type': 'City', name: 'Kolkata' },
+              { '@type': 'City', name: 'Ahmedabad' },
+            ],
         description: page.seoDescription,
         url: `${SITE_URL}${page.path}`,
       },
@@ -541,6 +547,55 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           </div>
         </section>
       )}
+      <GrowthIntelligenceStrip
+        eyebrow="Growth Intelligence & Playbooks"
+        heading={
+          page.formDefaultService === 'Real Estate Marketing'
+            ? 'Further reading for Indian real estate marketers.'
+            : page.formDefaultService === 'Event & Wedding Marketing'
+              ? 'How high-value event & wedding enquiries are built.'
+              : 'Practical Meta Ads guides before you scale.'
+        }
+        description="Explore honest breakdowns of lead quality, creative strategy, agency selection, and customer economics before committing campaign budgets."
+        articleSlugs={
+          page.formDefaultService === 'Real Estate Marketing'
+            ? [
+                'meta-ads-for-real-estate-lead-quality',
+                'creative-breakdown-real-estate-site-visit-ad',
+                'why-cheap-leads-are-expensive',
+                'cpl-vs-cpql-vs-cac',
+              ]
+            : page.formDefaultService === 'Event & Wedding Marketing'
+              ? [
+                  'creative-breakdown-wedding-venue-enquiry-ad',
+                  'why-cheap-leads-are-expensive',
+                  'before-hiring-marketing-agency-talk-to-strategist',
+                  'cpl-vs-cpql-vs-cac',
+                ]
+              : [
+                  'how-meta-ads-actually-work-for-businesses',
+                  'why-creative-is-the-new-targeting-on-meta',
+                  'cpl-vs-cpql-vs-cac',
+                  'before-hiring-marketing-agency-talk-to-strategist',
+                ]
+        }
+        ctaLabel={
+          page.formDefaultService === 'Real Estate Marketing'
+            ? 'Real Estate Playbook'
+            : page.formDefaultService === 'Event & Wedding Marketing'
+              ? 'Events & Hospitality Playbook'
+              : 'Agency Selection Test'
+        }
+        ctaPath={
+          page.formDefaultService === 'Real Estate Marketing'
+            ? '/insights/industry-growth-playbooks/real-estate'
+            : page.formDefaultService === 'Event & Wedding Marketing'
+              ? '/insights/industry-growth-playbooks/events-hospitality'
+              : '/insights/agency-selection-test'
+        }
+        secondaryLink={{ label: 'Business Growth Calculators', path: '/insights/tools' }}
+        surface="white"
+      />
     </>
   );
 }

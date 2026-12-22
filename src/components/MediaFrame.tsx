@@ -10,6 +10,15 @@ interface MediaFrameProps {
   fallbackLabel?: string;
 }
 
+const INTRINSIC_DIMENSIONS: Record<string, { width: number; height: number }> = {
+  '/src/assets/images/hero_agency_studio_1796299911678.jpg': { width: 1376, height: 768 },
+  '/src/assets/images/work_real_estate_luxury_1796299910629.jpg': { width: 1200, height: 896 },
+  '/src/assets/images/work_wedding_venue_decor_1796299912455.jpg': { width: 1200, height: 896 },
+  '/src/assets/images/work_private_theatre_lounge_1796299912665.jpg': { width: 1200, height: 896 },
+  '/src/assets/images/work_d2c_skincare_product_1796299913632.jpg': { width: 1200, height: 896 },
+  '/src/assets/images/work_b2b_industrial_facility_1796299915332.jpg': { width: 1200, height: 896 },
+};
+
 export default function MediaFrame({
   src,
   alt,
@@ -19,6 +28,7 @@ export default function MediaFrame({
   fallbackLabel,
 }: MediaFrameProps) {
   const [failed, setFailed] = useState(false);
+  const dims = INTRINSIC_DIMENSIONS[src];
 
   return (
     <div
@@ -28,9 +38,12 @@ export default function MediaFrame({
         <img
           src={src}
           alt={alt}
+          width={dims?.width}
+          height={dims?.height}
           referrerPolicy="no-referrer"
           loading={priority ? 'eager' : 'lazy'}
-          decoding="async"
+          decoding={priority ? 'sync' : 'async'}
+          fetchPriority={priority ? 'high' : undefined}
           onError={() => setFailed(true)}
           className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
         />
