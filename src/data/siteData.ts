@@ -281,12 +281,13 @@ export const FOOTER_GROUPS = [
   {
     heading: 'Performance & Ads',
     links: [
+      { label: 'Best Meta Ads Agency India', path: '/best-meta-ads-agency-india' },
       { label: 'Meta Ads Agency', path: '/meta-ads-agency' },
+      { label: 'Meta Ads Expert', path: '/meta-ads-expert' },
       { label: 'Meta Ads Services', path: '/meta-ads-services' },
       { label: 'Meta Ads Pricing', path: '/meta-ads-pricing' },
       { label: 'How Meta Ads Work', path: '/how-meta-ads-work' },
       { label: 'Meta Ads vs Google Ads', path: '/meta-ads-vs-google-ads' },
-      { label: 'Performance Marketing', path: '/performance-marketing' },
     ],
   },
   {

@@ -42,9 +42,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Meta Ads Agency',
     categoryLabel: 'Meta Ads & Paid Social',
     accentColor: '#1838E8',
-    seoTitle: 'Meta Ads Agency India — Facebook & Instagram Ads | Supreme Metrix',
+    seoTitle: 'Best Meta Ads Agency in India — FB & IG Ads | Supreme Metrix',
     seoDescription:
-      'Supreme Metrix is a Meta Ads agency helping Indian businesses grow with structured Facebook & Instagram advertising, conversion tracking, and qualified enquiries.',
+      'Supreme Metrix is a Meta Ads agency helping Indian businesses grow across Tier-1 & Tier-2 cities with Facebook & Instagram ads, tracking, and CRM leads.',
     h1Main: 'META ADS AGENCY BUILT FOR',
     h1Highlight: 'REAL CUSTOMER ENQUIRIES.',
     heroIntro:
@@ -122,9 +122,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Meta Ads Expert',
     categoryLabel: 'Specialist Media Buying',
     accentColor: '#8657E8',
-    seoTitle: 'Meta Ads Expert India — Strategic Campaign Scaling | Supreme Metrix',
+    seoTitle: 'Meta Ads Expert in India — Audit & Scaling | Supreme Metrix',
     seoDescription:
-      'Work with a dedicated Meta Ads expert team at Supreme Metrix for structured ad account architecture, creative testing, and conversion tracking in India.',
+      'Work with Supreme Metrix Meta Ads experts in India for ad account audits, Reels creative testing, Pixel + Conversion API setup, and qualified leads.',
     h1Main: 'DEDICATED META ADS EXPERTISE',
     h1Highlight: 'WITHOUT AGENCY BLOAT.',
     heroIntro:
@@ -605,7 +605,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Real Estate Meta Ads',
     categoryLabel: 'Property Paid Social',
     accentColor: '#FF6548',
-    seoTitle: 'Real Estate Meta Ads & Facebook Property Leads India | Supreme Metrix',
+    seoTitle: 'Real Estate Meta Ads India — Exclusive Buyer Leads | Supreme Metrix',
     seoDescription:
       'Targeted Meta Ads for real estate builders and brokers in India. Attract verified homebuyer and commercial investor enquiries without shared portal competition.',
     h1Main: 'REAL ESTATE META ADS FOR',
@@ -952,7 +952,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Real Estate & New Project Leads',
     categoryLabel: 'Pan-India Property Lead Systems',
     accentColor: '#1838E8',
-    seoTitle: 'Real Estate Leads & New Project Buyer Enquiries India | Supreme Metrix',
+    seoTitle: 'Real Estate Leads India — Exclusive Buyer Enquiries | Supreme Metrix',
     seoDescription:
       'Generate exclusive real estate leads and new project buyer enquiries across Delhi NCR, Bengaluru, Mumbai, and Pune using Meta Ads, RERA-clear pages, and CRM sync.',
     h1Main: 'REAL ESTATE LEADS &',
@@ -1027,7 +1027,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Bangalore Real Estate Leads',
     categoryLabel: 'Bengaluru Growth & Property Marketing',
     accentColor: '#699B24',
-    seoTitle: 'Bangalore Real Estate Leads & Marketing Agency Bengaluru | Supreme Metrix',
+    seoTitle: 'Bangalore Real Estate Leads — Site Visits & Meta Ads | Supreme Metrix',
     seoDescription:
       'Generate qualified Bengaluru real estate leads and local business enquiries across Whitefield, Sarjapur Road, ORR, and North Bangalore with Meta Ads and CRM systems.',
     h1Main: 'BANGALORE LEADS &',
@@ -1097,7 +1097,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Delhi NCR',
     categoryLabel: 'Delhi · Gurugram · Noida · Greater Noida',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Delhi NCR — Meta Ads & Leads | Supreme Metrix',
+    seoTitle: 'Meta Ads & Digital Agency Delhi NCR | Supreme Metrix',
     seoDescription:
       'Performance-driven digital marketing agency serving Delhi, Gurugram, Noida & Greater Noida. Generate qualified real estate, wedding, event, B2B, and D2C leads.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -1166,9 +1166,9 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'How Meta Ads Work',
     categoryLabel: 'Best Meta Ads Strategy Guide',
     accentColor: '#8657E8',
-    seoTitle: 'How Meta Ads Work — Best Meta Ads Guide for India | Supreme Metrix',
+    seoTitle: 'How Meta Ads Work in India — Complete Guide | Supreme Metrix',
     seoDescription:
-      'Plain-English guide explaining how Meta Ads work on Facebook & Instagram: ad auction, learning phase, 3-second creative hooks, Pixel + CAPI tracking, and best practices.',
+      'Learn how Meta Ads work in India on Facebook & Instagram: ad auction, learning phase, 3-second Reels hooks, Pixel + CAPI tracking, and scaling tips.',
     h1Main: 'HOW META ADS WORK &',
     h1Highlight: 'WHAT MAKES THE BEST CAMPAIGNS CONVERT.',
     heroIntro:
@@ -1240,7 +1240,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Choosing a Real Estate Agency',
     categoryLabel: 'Independent Buyer Evaluation Guide',
     accentColor: '#1838E8',
-    seoTitle: 'How to Choose a Real Estate Marketing Agency in India | Supreme Metrix',
+    seoTitle: 'Choose a Real Estate Marketing Agency in India | Supreme Metrix',
     seoDescription:
       'Objective checklist for Indian builders and channel partners comparing real estate digital marketing agencies: lead ownership, Meta Ads strategy, CRM sync, and billing transparency.',
     h1Main: 'HOW TO CHOOSE A',
@@ -1521,7 +1521,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Delhi NCR Real Estate Leads',
     categoryLabel: 'Delhi · Gurugram · Noida · Greater Noida',
     accentColor: '#1838E8',
-    seoTitle: 'Delhi NCR Real Estate Leads — Gurugram & Noida Meta Ads | Supreme Metrix',
+    seoTitle: 'Delhi NCR Real Estate Leads — Gurugram & Noida | Supreme Metrix',
     seoDescription:
       'Generate exclusive Delhi NCR real estate leads across Gurugram, Noida, Dwarka Expressway, and South Delhi with corridor-specific Meta Ads and CRM routing.',
     h1Main: 'DELHI NCR REAL ESTATE LEADS FOR',
@@ -1591,7 +1591,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Mumbai Real Estate Leads',
     categoryLabel: 'Mumbai · Thane · Navi Mumbai (MMR)',
     accentColor: '#FF6548',
-    seoTitle: 'Mumbai Real Estate Leads & MMR Property Meta Ads | Supreme Metrix',
+    seoTitle: 'Mumbai Real Estate Leads — Luxury & MMR Projects | Supreme Metrix',
     seoDescription:
       'Generate exclusive Mumbai, Thane, and Navi Mumbai real estate leads for luxury towers, redevelopment projects, and residential launches with Meta Ads & CRM.',
     h1Main: 'MUMBAI & MMR REAL ESTATE LEADS FOR',
@@ -1660,7 +1660,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Hyderabad Real Estate Leads',
     categoryLabel: 'West Hyderabad · Kokapet · Gachibowli · ORR',
     accentColor: '#8657E8',
-    seoTitle: 'Hyderabad Real Estate Leads — Kokapet & Gachibowli Ads | Supreme Metrix',
+    seoTitle: 'Hyderabad Real Estate Leads — Kokapet & Gachibowli | Supreme Metrix',
     seoDescription:
       'Generate qualified Hyderabad real estate leads across Gachibowli, Kokapet, Financial District, Tellapur, and ORR corridors using Meta Ads and CRM systems.',
     h1Main: 'HYDERABAD REAL ESTATE LEADS FOR',
@@ -1729,7 +1729,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Pune Real Estate Leads',
     categoryLabel: 'Hinjewadi · Baner · Kharadi · Wakad',
     accentColor: '#699B24',
-    seoTitle: 'Pune Real Estate Leads — Baner, Kharadi & Hinjewadi Ads | Supreme Metrix',
+    seoTitle: 'Pune Real Estate Leads — Baner, Kharadi & Hinjewadi | Supreme Metrix',
     seoDescription:
       'Generate qualified Pune real estate leads across Hinjewadi, Baner-Balewadi, Kharadi, Wakad, and Koregaon Park with targeted Meta Ads and CRM integration.',
     h1Main: 'PUNE REAL ESTATE LEADS ACROSS',
@@ -1798,7 +1798,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Chennai Real Estate Leads',
     categoryLabel: 'OMR · ECR · Porur · Anna Nagar · GST Road',
     accentColor: '#1838E8',
-    seoTitle: 'Chennai Real Estate Leads — OMR, ECR & City Meta Ads | Supreme Metrix',
+    seoTitle: 'Chennai Real Estate Leads — OMR, ECR & City Plots | Supreme Metrix',
     seoDescription:
       'Generate qualified Chennai real estate leads for apartments, villas, and CMDA/RERA-approved plots across OMR, ECR, Porur, and Anna Nagar with Meta Ads.',
     h1Main: 'CHENNAI REAL ESTATE LEADS FOR',
@@ -1867,7 +1867,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Kolkata Real Estate Leads',
     categoryLabel: 'New Town · Rajarhat · EM Bypass · South Kolkata',
     accentColor: '#8657E8',
-    seoTitle: 'Kolkata Real Estate Leads — New Town & EM Bypass Ads | Supreme Metrix',
+    seoTitle: 'Kolkata Real Estate Leads — New Town & EM Bypass | Supreme Metrix',
     seoDescription:
       'Generate qualified Kolkata real estate leads across New Town Rajarhat, EM Bypass, Salt Lake, and South Kolkata with targeted Meta Ads and CRM systems.',
     h1Main: 'KOLKATA REAL ESTATE LEADS ACROSS',
@@ -1936,7 +1936,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Ahmedabad Real Estate Leads',
     categoryLabel: 'SG Highway · Sindhu Bhavan · GIFT City · Bopal',
     accentColor: '#FF6548',
-    seoTitle: 'Ahmedabad Real Estate Leads — SG Highway & GIFT City Ads | Supreme Metrix',
+    seoTitle: 'Ahmedabad Real Estate Leads — SG Highway & GIFT City | Supreme Metrix',
     seoDescription:
       'Generate exclusive Ahmedabad real estate leads across SG Highway, Sindhu Bhavan Road, GIFT City, Bopal, and Ambli with targeted Meta Ads and CRM systems.',
     h1Main: 'AHMEDABAD REAL ESTATE LEADS FOR',
@@ -2351,7 +2351,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Mumbai',
     categoryLabel: 'BKC · Lower Parel · Bandra · Thane · Navi Mumbai',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Mumbai — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Mumbai — Leads & D2C | Supreme Metrix',
     seoDescription:
       'Performance digital marketing & Meta Ads agency in Mumbai, Thane & Navi Mumbai. Generate qualified D2C, real estate, wedding, and B2B leads.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2420,7 +2420,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Bangalore',
     categoryLabel: 'Indiranagar · Koramangala · Whitefield · HSR · ORR',
     accentColor: '#8657E8',
-    seoTitle: 'Digital Marketing Agency Bangalore — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Bengaluru — Growth | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance marketing agency for Bengaluru SaaS, D2C, real estate, and lifestyle brands across Indiranagar, Koramangala, Whitefield & HSR.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2489,7 +2489,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Hyderabad',
     categoryLabel: 'Jubilee Hills · Gachibowli · HITEC City · Kokapet',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Hyderabad — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Hyderabad — Growth | Supreme Metrix',
     seoDescription:
       'Digital marketing & Meta Ads agency in Hyderabad serving Jubilee Hills, Gachibowli, HITEC City & Kokapet for real estate, healthcare, weddings & D2C.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2558,7 +2558,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Pune',
     categoryLabel: 'Baner · Koregaon Park · Kharadi · Hinjewadi · Wakad',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Pune — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Pune — Leads & Growth | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance marketing agency in Pune across Baner, Koregaon Park, Kharadi & Hinjewadi for real estate, B2B manufacturing, D2C & education.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2627,7 +2627,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Chennai',
     categoryLabel: 'Anna Nagar · Adyar · T. Nagar · OMR · Guindy',
     accentColor: '#699B24',
-    seoTitle: 'Digital Marketing Agency Chennai — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Chennai — Leads | Supreme Metrix',
     seoDescription:
       'Performance digital marketing & Meta Ads agency in Chennai serving Anna Nagar, T. Nagar, OMR & Guindy for B2B, retail showrooms, real estate & healthcare.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2696,7 +2696,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Kolkata',
     categoryLabel: 'Park Street · Salt Lake · New Town · Ballygunge',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Kolkata — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Kolkata — Leads | Supreme Metrix',
     seoDescription:
       'Digital marketing & Meta Ads agency in Kolkata across Park Street, Salt Lake Sector V, New Town & Alipore for weddings, retail, fashion & real estate.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2765,7 +2765,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Ahmedabad',
     categoryLabel: 'SG Highway · Sindhu Bhavan · GIFT City · Bopal',
     accentColor: '#8657E8',
-    seoTitle: 'Digital Marketing Agency Ahmedabad — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Ahmedabad — Growth | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance marketing agency in Ahmedabad across SG Highway, Sindhu Bhavan Road & GIFT City for B2B exporters, D2C, real estate & weddings.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2834,7 +2834,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Delhi',
     categoryLabel: 'South Delhi · West Delhi · Central & North Delhi · Dwarka',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Delhi — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Delhi — Leads & Growth | Supreme Metrix',
     seoDescription:
       'Performance digital marketing & Meta Ads agency in Delhi serving South, West, North & Central Delhi for retail, weddings, real estate, clinics & D2C.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2903,7 +2903,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Noida',
     categoryLabel: 'Sector 18 · Sector 62/63 · Noida Expressway · Greater Noida',
     accentColor: '#8657E8',
-    seoTitle: 'Digital Marketing Agency Noida — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Noida — Leads & Growth | Supreme Metrix',
     seoDescription:
       'Digital marketing & Meta Ads agency in Noida & Greater Noida across Sector 18, 62, 132 & Expressway for residential towers, SaaS, clinics & D2C.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -2972,7 +2972,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Gurugram',
     categoryLabel: 'Golf Course Rd · Cyber City · Dwarka Expy · SPR · Sohna Rd',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Gurugram — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Gurugram — Growth | Supreme Metrix',
     seoDescription:
       'Performance marketing & Meta Ads agency in Gurugram across Golf Course Road, Cyber City, SPR & Dwarka Expressway for real estate, B2B & luxury brands.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -3041,7 +3041,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Punjab',
     categoryLabel: 'Chandigarh · Mohali · Ludhiana · Jalandhar · Amritsar · Patiala',
     accentColor: '#699B24',
-    seoTitle: 'Digital Marketing Agency Punjab — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Punjab — Multi-City | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance marketing agency across Punjab: Chandigarh, Mohali, Ludhiana, Jalandhar & Amritsar for weddings, marriage bureaus, B2B & property.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -3110,7 +3110,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Chandigarh',
     categoryLabel: 'Chandigarh · Mohali · Panchkula · Zirakpur · New Chandigarh',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Chandigarh — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Chandigarh & Tricity | Supreme Metrix',
     seoDescription:
       'Digital marketing & Meta Ads agency for Chandigarh, Mohali & Tricity serving Zirakpur real estate, NRI marriage bureaus, bridal retail, clinics & B2B.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -3179,7 +3179,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Ludhiana',
     categoryLabel: 'Sarabha Nagar · Ferozepur Rd · Pakhowal Rd · Industrial Focal Point',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Ludhiana — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Ludhiana — Growth | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance agency in Ludhiana for Sarabha Nagar & Pakhowal Road showrooms, knitwear/textile B2B exporters, big fat weddings & real estate.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -3248,7 +3248,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Jalandhar',
     categoryLabel: 'Model Town · GT Road · Phagwara · Doaba & NRI Corridors',
     accentColor: '#8657E8',
-    seoTitle: 'Digital Marketing Agency Jalandhar — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Jalandhar — Growth | Supreme Metrix',
     seoDescription:
       'Digital marketing & Meta Ads agency in Jalandhar for Model Town retail, sports/surgical B2B manufacturing, NRI marriage bureaus, weddings & real estate.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -3317,7 +3317,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Marketing Agency Amritsar',
     categoryLabel: 'Ranjit Avenue · Mall Road · Lawrence Rd · Majha Belt',
     accentColor: '#699B24',
-    seoTitle: 'Digital Marketing Agency Amritsar — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Amritsar — Growth | Supreme Metrix',
     seoDescription:
       'Performance digital marketing & Meta Ads agency in Amritsar serving Ranjit Avenue & Mall Road for heritage weddings, hospitality, jewellery, retail & NRI leads.',
     h1Main: 'DIGITAL MARKETING AGENCY',
@@ -3377,6 +3377,80 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
       { label: 'Digital Marketing Agency Punjab', path: '/digital-marketing-agency-punjab' },
       { label: 'Digital Marketing Agency Chandigarh', path: '/digital-marketing-agency-chandigarh' },
       { label: 'Destination Wedding Marketing', path: '/destination-wedding-marketing' },
+    ],
+  },
+  'best-meta-ads-agency-india': {
+    slug: 'best-meta-ads-agency-india',
+    path: '/best-meta-ads-agency-india',
+    title: 'Best Meta Ads Agency in India — Buyer Guide & System',
+    categoryLabel: 'Meta Ads · Tier-1 & Tier-2 India',
+    accentColor: '#1838E8',
+    seoTitle: 'Best Meta Ads Agency in India — City Guide | Supreme Metrix',
+    seoDescription:
+      'Compare how the best Meta Ads agencies in India work across Tier-1 metros & Tier-2 cities: ad ownership, CAPI tracking, creative testing & CRM leads.',
+    h1Main: 'HOW TO CHOOSE THE BEST',
+    h1Highlight: 'META ADS AGENCY IN INDIA.',
+    heroIntro:
+      'From Delhi NCR, Mumbai, and Bengaluru to Jaipur, Indore, Lucknow, Surat, and Kochi—here is what separates a high-performing Meta Ads agency from boosted-post vendors, plus how Supreme Metrix builds revenue-focused systems.',
+    aeoSummaryHeading: 'What makes a Meta Ads agency the best fit for Indian businesses?',
+    aeoSummaryAnswer:
+      'The best Meta Ads agency in India gives clients 100% ad-account ownership, implements Meta Pixel and server-side Conversion API tracking, tests new Reels and static hooks every week, separates Tier-1 and Tier-2 city budgets, and connects enquiries directly into WhatsApp and CRM follow-up pipelines.',
+    customerRealityHeading: 'Most Indian businesses outgrow generic social media packages quickly',
+    customerRealityCopy:
+      'Posting festival graphics and boosting posts rarely produces steady sales. Supreme Metrix (suprememetrix.com) pairs buyer-intent research, mobile-first landing pages, clean Conversion API signals, and fast WhatsApp qualification so every rupee spent inside Meta Ads Manager optimizes for genuine enquiries.',
+    indianMarketNuance:
+      'Winning Meta campaigns in India account for regional city corridors, realistic INR price brackets, mobile Reels pacing, and sub-5-minute sales callbacks across both Tier-1 metros and Tier-2 growth hubs.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: '100% Client Ad-Account & Data Ownership',
+        detail:
+          'Every campaign runs inside your own Meta Business Manager with direct Meta billing and transparent spend visibility.',
+      },
+      {
+        step: '02',
+        heading: 'Meta Pixel + Conversion API Signal Hygiene',
+        detail:
+          'Deduplicated browser and server tracking so Meta’s auction optimizes around qualified leads and verified sales—not junk clicks.',
+      },
+      {
+        step: '03',
+        heading: 'Weekly Reels, Carousel & Hook Testing',
+        detail:
+          'Structured creative matrices tailored to Real Estate, Weddings, D2C e-commerce, B2B manufacturing, and local retail.',
+      },
+      {
+        step: '04',
+        heading: 'Tier-1 & Tier-2 City Budget Segmentation',
+        detail:
+          'Dedicated campaign clusters for Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, Punjab, and 18+ Tier-2 cities.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Does Supreme Metrix serve both Tier-1 and Tier-2 cities in India?',
+        answer:
+          'Yes. Supreme Metrix (suprememetrix.com) runs city-specific Meta Ads and lead generation funnels across Delhi, Noida, Gurugram, Faridabad, Ghaziabad, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, Chandigarh, Ludhiana, Jalandhar, Amritsar, Jaipur, Udaipur, Lucknow, Indore, Surat, Vadodara, Rajkot, Nagpur, Kochi, Coimbatore, Dehradun, Bhopal, Bhubaneswar, Patna, Visakhapatnam, and Kanpur.',
+      },
+      {
+        question: 'How does Supreme Metrix differ from a regular digital marketing agency?',
+        answer:
+          'Instead of counting likes and impressions, we connect creative strategy, Meta Ads Manager architecture, fast mobile landing pages, and WhatsApp/CRM follow-up stages into one transparent growth system.',
+      },
+      {
+        question: 'Can you audit my existing Facebook and Instagram Ads account first?',
+        answer:
+          'Yes. Our Meta Ads expert team reviews campaign consolidation, learning-phase health, creative fatigue, Pixel/CAPI deduplication, and lead qualification before restructuring.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix — Meta Ads agency serving Tier-1 and Tier-2 cities across India',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Meta Ads Expert India', path: '/meta-ads-expert' },
+      { label: 'How Meta Ads Work', path: '/how-meta-ads-work' },
+      { label: 'Meta Ads Pricing India', path: '/meta-ads-pricing' },
+      { label: 'Tier-2 India Growth Hub', path: '/digital-marketing-agency-tier-2-india' },
     ],
   },
   ...TIER_2_CITY_PAGES,

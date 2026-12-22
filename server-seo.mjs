@@ -1,12 +1,20 @@
 import fs from 'fs';
 import path from 'path';
+import { attachGrowthEngine } from './server-growth-engine.mjs';
 
 /** @typedef {{ title: string; description: string }} RouteMetaEntry */
 
 const LEGACY_REDIRECTS = {
   '/services/zoho-crm': '/services/crm-sales-automation',
   '/meta-ads': '/meta-ads-agency',
+  '/meta-ads-india': '/meta-ads-agency',
   '/best-meta-ads': '/how-meta-ads-work',
+  '/best-meta-agency-india': '/best-meta-ads-agency-india',
+  '/best-meta-ads-agency': '/best-meta-ads-agency-india',
+  '/best-meta-agency': '/best-meta-ads-agency-india',
+  '/meta-ads-expert-india': '/meta-ads-expert',
+  '/best-facebook-ads-agency-india': '/facebook-ads-agency',
+  '/best-instagram-ads-agency-india': '/instagram-ads-agency',
   '/bangalore-leads': '/bangalore-real-estate-leads',
   '/delhi-leads': '/delhi-ncr-real-estate-leads',
   '/mumbai-leads': '/mumbai-real-estate-leads',
@@ -157,8 +165,12 @@ export function getSiteBase(req) {
         .split(',')[0]
         .trim();
       const proto = rawProto === 'http' || rawProto === 'https' ? rawProto : 'https';
+      const normalizedHost =
+        rawHost.toLowerCase().replace(/:\d+$/, '') === 'www.suprememetrix.com'
+          ? 'suprememetrix.com'
+          : rawHost;
       if (!configured || configured.includes('supremefinal.vercel.app')) {
-        return `${proto}://${rawHost}`.replace(/\/+$/, '');
+        return `${proto}://${normalizedHost}`.replace(/\/+$/, '');
       }
     }
   }
@@ -193,6 +205,7 @@ function getRoutePriority(routePath) {
   if (
     routePath === '/clients' ||
     routePath === '/meta-ads-agency' ||
+    routePath === '/best-meta-ads-agency-india' ||
     routePath === '/meta-ads-services' ||
     routePath === '/real-estate-leads' ||
     routePath === '/wedding-planner-marketing'
@@ -299,7 +312,9 @@ export function renderMarkdownForRoute(reqPath, routeMeta, siteBase) {
         `- MCP Server Card: ${siteBase}/.well-known/mcp/server-card.json`,
         '',
         '## Core Services',
+        `- [Best Meta Ads Agency in India](${siteBase}/best-meta-ads-agency-india)`,
         `- [Meta Ads Agency India](${siteBase}/meta-ads-agency)`,
+        `- [Meta Ads Expert India](${siteBase}/meta-ads-expert)`,
         `- [Meta Ads Services & Creative Testing](${siteBase}/meta-ads-services)`,
         `- [Meta Ads Pricing & Budget Guide](${siteBase}/meta-ads-pricing)`,
         `- [How Meta Ads Work](${siteBase}/how-meta-ads-work)`,
@@ -537,7 +552,10 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       url: canonicalUrl,
       provider: {
         '@type': 'Organization',
+        '@id': `${siteBase}/#organization`,
         name: 'Supreme Metrix',
+        alternateName: ['SupremeMetrix', 'Supreme Metrix Agency', 'Supreme Metrix India', 'suprememetrix.com'],
+        disambiguatingDescription: 'Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com) is an Indian Meta Ads, performance marketing, lead generation, and CRM sales systems agency serving Tier-1 metros and Tier-2 cities across India.',
         url: siteBase,
         telephone: '+91-9667173693',
         sameAs: sameAsList,
@@ -561,6 +579,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
 
   const gscCode = process.env.GOOGLE_SITE_VERIFICATION?.trim();
   const extraHeadTags = [
+    '<meta property="og:image:type" content="image/png" />',
     '<meta property="og:image:width" content="1200" />',
     '<meta property="og:image:height" content="630" />',
     '<meta name="author" content="Supreme Metrix" />',
@@ -670,11 +689,47 @@ export function setSeoHtmlHeaders(res, isKnownRoute, siteBase) {
  */
 export function applyBackendSeoMiddleware(app, rootDir) {
   const routeMeta = loadRouteMeta(rootDir);
+  const getLastModDate = () => {
+    try {
+      const publicMeta = path.resolve(rootDir, 'public', 'route-meta.json');
+      const distMeta = path.resolve(rootDir, 'dist', 'route-meta.json');
+      const active = fs.existsSync(publicMeta) ? publicMeta : distMeta;
+      if (fs.existsSync(active)) {
+        return fs.statSync(active).mtime.toISOString().slice(0, 10);
+      }
+    } catch {
+      // fallback below
+    }
+    return new Date().toISOString().slice(0, 10);
+  };
 
   // Baseline SXO & security headers
   app.use((_req, res, next) => {
     res.setHeader('X-Content-Type-Options', 'nosniff');
     res.setHeader('Referrer-Policy', 'strict-origin-when-cross-origin');
+    next();
+  });
+
+  // Canonical host 301 redirect: consolidate www.suprememetrix.com -> https://suprememetrix.com
+  app.use((req, res, next) => {
+    const rawHost = (req.get('x-forwarded-host') || req.get('host') || '')
+      .split(',')[0]
+      .trim()
+      .toLowerCase()
+      .replace(/:\d+$/, '');
+    if (
+      (req.method === 'GET' || req.method === 'HEAD') &&
+      rawHost === 'www.suprememetrix.com'
+    ) {
+      const safePath =
+        typeof req.originalUrl === 'string' &&
+        req.originalUrl.startsWith('/') &&
+        !req.originalUrl.startsWith('//')
+          ? req.originalUrl
+          : '/';
+      res.redirect(301, `https://suprememetrix.com${safePath}`);
+      return;
+    }
     next();
   });
 
@@ -743,6 +798,32 @@ export function applyBackendSeoMiddleware(app, rootDir) {
       'Allow: /',
       'Disallow: /api/',
       '',
+      'User-agent: Slurp',
+      'Allow: /',
+      'Disallow: /api/',
+      '',
+      'User-agent: DuckDuckBot',
+      'Allow: /',
+      'Disallow: /api/',
+      '',
+      'User-agent: facebookexternalhit',
+      'Allow: /',
+      '',
+      'User-agent: FacebookBot',
+      'Allow: /',
+      '',
+      'User-agent: meta-externalagent',
+      'Allow: /',
+      '',
+      'User-agent: meta-externalfetcher',
+      'Allow: /',
+      '',
+      'User-agent: Amazonbot',
+      'Allow: /',
+      '',
+      'User-agent: MistralAI-User',
+      'Allow: /',
+      '',
       `Sitemap: ${siteBase}/sitemap.xml`,
       `# AI Knowledge Summary: ${siteBase}/llms.txt`,
       `# AI Full Knowledge Dossier: ${siteBase}/llms-full.txt`,
@@ -753,19 +834,23 @@ export function applyBackendSeoMiddleware(app, rootDir) {
     res.type('text/plain').send(lines.join('\n'));
   });
 
-  // Dynamic XML Sitemap built cleanly from route-meta.json
+  // Dynamic XML Sitemap built cleanly from route-meta.json with honest lastmod from file mtime
   app.get('/sitemap.xml', (req, res) => {
     const siteBase = getSiteBase(req);
+    const lastMod = getLastModDate();
     const urls = Object.keys(routeMeta)
       .map(
         (routePath) =>
-          `  <url><loc>${escapeXml(`${siteBase}${routePath}`)}</loc><priority>${getRoutePriority(routePath)}</priority></url>`
+          `  <url><loc>${escapeXml(`${siteBase}${routePath}`)}</loc><lastmod>${lastMod}</lastmod><priority>${getRoutePriority(routePath)}</priority></url>`
       )
       .join('\n');
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
     res.setHeader('Cache-Control', 'no-cache, max-age=0, must-revalidate');
     res.type('application/xml').send(xml);
   });
+
+  // Mount 24/7 Growth Engine (Google India keyword refresh, IndexNow auto-push & daily publishing plan)
+  attachGrowthEngine(app, routeMeta, getLastModDate);
 
   // Dynamic MCP Server Card exposing real enquiry & knowledge tools
   const sendMcpCard = (req, res) => {

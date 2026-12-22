@@ -8,7 +8,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency for Tier-2 Cities in India',
     categoryLabel: 'Pan-India Tier-2 Growth Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Tier-2 Cities India | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency for Tier-2 Cities India | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency for Tier-2 cities in India: Jaipur, Lucknow, Indore, Surat, Kochi, Coimbatore, Dehradun, Nagpur & Patna.',
     h1Main: 'META ADS BUILT FOR',
@@ -78,7 +78,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Jaipur',
     categoryLabel: 'Rajasthan · Tier-2 Hub',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Jaipur — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Jaipur — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance agency in Jaipur across Vaishali Nagar, Malviya Nagar, Mansarovar & C-Scheme for weddings, jewellery, property & D2C.',
     h1Main: 'META ADS & LEAD GROWTH',
@@ -147,7 +147,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Udaipur',
     categoryLabel: 'Rajasthan · Wedding & Hospitality Hub',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Udaipur — Weddings & Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Udaipur — Weddings | Supreme Metrix',
     seoDescription:
       'Performance marketing & Meta Ads agency in Udaipur for palace wedding venues, planners, boutique hotels, real estate & heritage hospitality.',
     h1Main: 'META ADS FOR UDAIPUR',
@@ -216,7 +216,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Lucknow',
     categoryLabel: 'Uttar Pradesh · Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Lucknow — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Lucknow — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Lucknow across Gomti Nagar, Hazratganj, Shaheed Path & Aliganj for real estate, weddings, clinics & D2C.',
     h1Main: 'META ADS & LEADS FOR',
@@ -285,7 +285,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Indore',
     categoryLabel: 'Madhya Pradesh · Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Indore — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Indore — Leads | Supreme Metrix',
     seoDescription:
       'Performance marketing & Meta Ads agency in Indore across Vijay Nagar, Super Corridor, AB Road & Palasia for real estate, D2C, B2B & clinics.',
     h1Main: 'META ADS BUILT FOR',
@@ -354,7 +354,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Surat',
     categoryLabel: 'Gujarat · Tier-2 Commercial Hub',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Surat — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Surat — D2C & Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance agency in Surat across Vesu, Adajan, Piplod & Varachha for textile/saree D2C, real estate, jewellery & B2B buyers.',
     h1Main: 'META ADS BUILT FOR',
@@ -423,7 +423,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Vadodara',
     categoryLabel: 'Gujarat · Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Vadodara — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Vadodara — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Vadodara across Alkapuri, Gotri, Bhayli & Waghodia Road for real estate, B2B engineering, clinics & weddings.',
     h1Main: 'PERFORMANCE ADS FOR',
@@ -492,7 +492,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Rajkot',
     categoryLabel: 'Gujarat · Industrial & Retail Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Rajkot — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Rajkot — B2B & Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & B2B lead agency in Rajkot for engineering/casting manufacturers, jewellery, Kalawad Road real estate, D2C & Saurashtra showrooms.',
     h1Main: 'META ADS FOR RAJKOT',
@@ -561,7 +561,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Nagpur',
     categoryLabel: 'Maharashtra · Central India Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Nagpur — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Nagpur — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Nagpur across Dharampeth, MIHAN, Wardha Road & Sitabuldi for real estate, clinics, education & weddings.',
     h1Main: 'META ADS BUILT FOR',
@@ -630,7 +630,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Kochi',
     categoryLabel: 'Kerala · Tier-2 Metro Hub',
     accentColor: '#8657E8',
-    seoTitle: 'Digital Marketing Agency Kochi — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Kochi — Leads & D2C | Supreme Metrix',
     seoDescription:
       'Performance marketing & Meta Ads agency in Kochi across Kakkanad, Infopark, Edappally & Panampilly Nagar for property, clinics, weddings & D2C.',
     h1Main: 'META ADS & GROWTH FOR',
@@ -699,7 +699,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Coimbatore',
     categoryLabel: 'Tamil Nadu · Industrial & Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Coimbatore — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Coimbatore — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Coimbatore across Avinashi Road, Saravanampatti & RS Puram for B2B manufacturing, property, D2C & clinics.',
     h1Main: 'META ADS FOR COIMBATORE',
@@ -768,7 +768,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Dehradun',
     categoryLabel: 'Uttarakhand · Tier-2 Growth Hub',
     accentColor: '#FF6548',
-    seoTitle: 'Digital Marketing Agency Dehradun — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Dehradun — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Dehradun across Rajpur Road, Sahastradhara Road & Mussoorie corridor for property, weddings & schools.',
     h1Main: 'META ADS & LEADS FOR',
@@ -837,7 +837,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Bhopal',
     categoryLabel: 'Madhya Pradesh · Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Bhopal — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Bhopal — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Bhopal across Kolar Road, Hoshangabad Road, MP Nagar & Arera Colony for property, clinics & weddings.',
     h1Main: 'META ADS BUILT FOR',
@@ -906,7 +906,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Bhubaneswar',
     categoryLabel: 'Odisha · Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Bhubaneswar — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Bhubaneswar — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance agency in Bhubaneswar across Patia, Jaydev Vihar, Khandagiri & Chandrasekharpur for real estate, clinics & retail.',
     h1Main: 'META ADS BUILT FOR',
@@ -975,7 +975,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Patna',
     categoryLabel: 'Bihar · High-Growth Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Patna — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Patna — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Patna across Bailey Road, Boring Road, Danapur & Kankarbagh for property, clinics, schools & weddings.',
     h1Main: 'META ADS BUILT FOR',
@@ -1044,7 +1044,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Visakhapatnam (Vizag)',
     categoryLabel: 'Andhra Pradesh · Coastal Tier-2 Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Visakhapatnam — Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Visakhapatnam — Ads | Supreme Metrix',
     seoDescription:
       'Meta Ads & performance agency in Visakhapatnam (Vizag) across Madhurawada, Rushikonda, MVP Colony & Siripuram for property, clinics & retail.',
     h1Main: 'META ADS BUILT FOR',
@@ -1113,7 +1113,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Kanpur',
     categoryLabel: 'Uttar Pradesh · Industrial & Retail Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Kanpur — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Kanpur — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Kanpur across Swaroop Nagar, Civil Lines, Kakadeo & Panki for B2B industry, property, clinics & weddings.',
     h1Main: 'META ADS BUILT FOR',
@@ -1182,7 +1182,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Faridabad',
     categoryLabel: 'Delhi NCR · Haryana Growth Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Faridabad — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Faridabad — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Faridabad across Neharpar, Greater Faridabad, NIT & Sector 15 for real estate, B2B factories & clinics.',
     h1Main: 'META ADS BUILT FOR',
@@ -1251,7 +1251,7 @@ export const TIER_2_CITY_PAGES: Record<string, SeoLandingPageContent> = {
     title: 'Digital Marketing Agency in Ghaziabad',
     categoryLabel: 'Delhi NCR · UP Growth Hub',
     accentColor: '#1838E8',
-    seoTitle: 'Digital Marketing Agency Ghaziabad — Meta Ads | Supreme Metrix',
+    seoTitle: 'Meta Ads Agency in Ghaziabad — Leads | Supreme Metrix',
     seoDescription:
       'Meta Ads & lead generation agency in Ghaziabad across Indirapuram, Vaishali, Raj Nagar Extension & Crossings Republik for property & retail.',
     h1Main: 'META ADS BUILT FOR',

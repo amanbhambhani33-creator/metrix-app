@@ -35,6 +35,32 @@ User-agent: Bingbot
 Allow: /
 Disallow: /api/
 
+User-agent: Slurp
+Allow: /
+Disallow: /api/
+
+User-agent: DuckDuckBot
+Allow: /
+Disallow: /api/
+
+User-agent: facebookexternalhit
+Allow: /
+
+User-agent: FacebookBot
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+User-agent: meta-externalfetcher
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
 Sitemap: https://suprememetrix.com/sitemap.xml
 # AI Knowledge Summary: https://suprememetrix.com/llms.txt
 # AI Full Knowledge Dossier: https://suprememetrix.com/llms-full.txt

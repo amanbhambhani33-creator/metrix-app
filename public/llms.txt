@@ -1,12 +1,14 @@
 # Supreme Metrix
 
-> Supreme Metrix is a digital marketing, Meta Ads (Facebook & Instagram), conversion web development, and CRM sales systems agency serving Delhi NCR, Bengaluru, and businesses across India.
+> Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com) is a Meta Ads (Facebook & Instagram), performance marketing, conversion web development, and CRM sales systems agency serving Delhi NCR, Bengaluru, Mumbai, and Tier-1 & Tier-2 cities across India.
 
 Website: https://suprememetrix.com
 Phone & WhatsApp: +91 9667173693
 
 ## Core Capabilities (Meta Ads & Performance Systems)
+- [Best Meta Ads Agency in India Guide](https://suprememetrix.com/best-meta-ads-agency-india): Checklist comparing how top Meta Ads agencies operate across Tier-1 metros and Tier-2 Indian cities — ad account ownership, Conversion API tracking, creative testing, and CRM lead qualification.
 - [Meta Ads Agency India](https://suprememetrix.com/meta-ads-agency): Audience research, static/Reels ad creative testing, Meta Pixel & Conversion API setup, and WhatsApp/CRM conversion routing.
+- [Meta Ads Expert India](https://suprememetrix.com/meta-ads-expert): Account audits, 3-second Reels testing, pixel deduplication, and scalable lead/sales architecture across Indian markets.
 - [Meta Ads Services](https://suprememetrix.com/meta-ads-services): End-to-end Business Manager setup, Pixel + CAPI deduplication, cold prospecting and retargeting architecture, and sales-quality weekly reporting.
 - [Meta Ads Pricing & Budget Guide](https://suprememetrix.com/meta-ads-pricing): Transparent split between direct Meta ad spend billed inside your own ad account and scope-matched management fees.
 - [How Meta Ads Work & Best Meta Ads Guide](https://suprememetrix.com/how-meta-ads-work): Plain-English explanation of Meta's ad auction, 3-second creative hooks, 50-event learning phase, Conversion API tracking, and Boosted Post vs Ads Manager differences.

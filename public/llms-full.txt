@@ -1,6 +1,6 @@
 # Supreme Metrix — Full AI & Search Knowledge Dossier
 
-> Supreme Metrix ("Turn Clicks Into Customers. We know your customer.") is an independent Meta Ads (Facebook & Instagram), performance marketing, conversion website, and CRM sales-systems agency serving Delhi NCR, Bengaluru, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and pan-India businesses.
+> Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com — "Turn Clicks Into Customers. We know your customer.") is an independent Meta Ads (Facebook & Instagram), performance marketing, conversion website, and CRM sales-systems agency serving Delhi NCR, Bengaluru, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and Tier-1 & Tier-2 cities across India.
 
 - Official Website: https://suprememetrix.com
 - Phone & WhatsApp: +91 9667173693
@@ -16,7 +16,9 @@ Supreme Metrix aligns creative storytelling, audience psychology, paid Meta adve
 6. **X — eXpand**: Scale winning creative angles and regional micro-markets while maintaining client ad-account ownership.
 
 ## 2. Meta Ads Expertise & Services
+- **Best Meta Ads Agency in India Guide** (`/best-meta-ads-agency-india`): Neutral buyer checklist comparing how top Meta Ads agencies operate across India's Tier-1 metros and Tier-2 cities — ad-account ownership, Conversion API deduplication, creative testing cadence, and CRM lead qualification.
 - **Meta Ads Agency India** (`/meta-ads-agency`): End-to-end Facebook & Instagram advertising inside the client's own Business Manager account.
+- **Meta Ads Expert India** (`/meta-ads-expert`): Senior ad account audits, Reels testing systems, Pixel + Conversion API setup, and structured scaling across Indian markets.
 - **Meta Ads Services** (`/meta-ads-services`): Business Manager verification, Pixel + server-side Conversion API deduplication, weekly creative testing, and Instant Form or landing-page qualification.
 - **Meta Ads Pricing & Budget Guide** (`/meta-ads-pricing`): Two-part transparent billing—direct ad spend paid straight to Meta by the client plus scope-matched agency management retainer. No hidden media markups.
 - **How Meta Ads Work** (`/how-meta-ads-work`): Ad auction mechanics, 50-event learning phase consolidation, 3-second creative filtering, and Boosted Post vs Ads Manager comparison.
