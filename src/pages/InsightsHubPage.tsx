@@ -173,6 +173,50 @@ export default function InsightsHubPage() {
               </Link>
             ))}
           </div>
+
+          {/* Additive Meta Ads Updates & 8 Topic Collections Strip */}
+          <div className="mt-10 rounded-2xl border border-[#C7D6FF] bg-[#F4F7FF] p-6">
+            <div className="flex flex-col justify-between gap-4 sm:flex-row sm:items-center">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8]">
+                  Live Editorial Tracker · 8 Curated Collections
+                </p>
+                <h3 className="mt-1 font-heading text-xl font-extrabold text-[#202431]">
+                  Meta Ads Updates &amp; Policy Intelligence
+                </h3>
+                <p className="mt-1 text-sm text-[#596579]">
+                  Verified Meta Ads Manager, Advantage+, WhatsApp, CAPI, and Indian ASCI updates—reviewed before publishing.
+                </p>
+              </div>
+              <Link
+                to="/meta-ads-updates"
+                className="inline-flex min-h-[44px] shrink-0 items-center justify-center gap-2 rounded-full bg-[#1838E8] px-6 text-xs font-bold uppercase tracking-wide text-white hover:bg-[#101D35]"
+              >
+                <span>Open Updates Centre</span>
+                <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-5 flex flex-wrap gap-2 border-t border-[#D9E4FF] pt-4 text-xs font-bold">
+              {[
+                ['Meta Ads Intelligence', '/insights/meta-ads'],
+                ['Lead Gen Economics', '/insights/lead-generation'],
+                ['TOFU, MOFU & BOFU', '/insights/meta-ads/full-funnel-meta-ads-tofu-mofu-bofu-india'],
+                ['Influencer Marketing', '/insights/business-growth/influencer-marketing-guide-india'],
+                ['Real Estate Growth', '/insights/industry-growth-playbooks/real-estate'],
+                ['Agency–Client Partnership', '/insights/founder-insights/agency-client-responsibility-matrix-and-operating-framework'],
+                ['Supreme Metrix Perspective', '/insights/supreme-metrix-perspective'],
+                ['Meta Ads Updates', '/meta-ads-updates'],
+              ].map(([label, href]) => (
+                <Link
+                  key={label}
+                  to={href}
+                  className="rounded-full border border-[#C7D6FF] bg-white px-3.5 py-1.5 text-[#101D35] transition-colors hover:border-[#1838E8] hover:text-[#1838E8]"
+                >
+                  {label}
+                </Link>
+              ))}
+            </div>
+          </div>
         </div>
       </RevealSection>
 

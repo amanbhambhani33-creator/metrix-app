@@ -754,5 +754,33 @@
   "/insights/founder-insights/agency-client-responsibility-matrix-and-operating-framework": {
     "title": "Agency vs Client Responsibilities | Supreme Metrix",
     "description": "An honest matrix separating what a Meta Ads agency controls from what the client controls, plus the 11-step Supreme Metrix operating framework and INR unit economics."
+  },
+  "/meta-ads-updates": {
+    "title": "Meta Ads Updates & Intelligence | Supreme Metrix",
+    "description": "Verified Meta Ads Manager, Business Suite, Advantage+, Lead Ads, WhatsApp, CAPI, and Indian ASCI advertising policy updates explained for Indian businesses."
+  },
+  "/meta-ads-updates/detailed-targeting-exclusions-removed": {
+    "title": "Meta Removes Detailed Targeting Exclusions | Supreme Metrix",
+    "description": "Meta deprecated Detailed Targeting Exclusions inside ad sets. Learn what changed and how Indian advertisers use Custom Audience Exclusions and creative anchoring."
+  },
+  "/meta-ads-updates/advantage-plus-audience-controls-vs-suggestions": {
+    "title": "Advantage+ Audience Controls vs Suggestions | Supreme Metrix",
+    "description": "Understand hard Audience Controls vs flexible AI Suggestions under Meta Advantage+ Audience—plus practical city and language protection for India."
+  },
+  "/meta-ads-updates/meta-ads-insights-api-1-day-view-attribution": {
+    "title": "Meta 1-Day View Attribution API Update | Supreme Metrix",
+    "description": "Meta removed 7-day and 28-day view-through windows from the Ads Insights API. Learn how this impacts reporting, Partnership Ads, and Indian CRM tracking."
+  },
+  "/meta-ads-updates/meta-learning-phase-significant-edits-rules": {
+    "title": "Meta Learning Phase Significant Edits Rules | Supreme Metrix",
+    "description": "Which edits always reset Meta’s learning phase, why ~50 weekly events matter, and how to manage festive peaks in India without resetting delivery."
+  },
+  "/meta-ads-updates/special-ad-categories-financial-services-whatsapp-status": {
+    "title": "Special Ad Categories & WhatsApp Status | Supreme Metrix",
+    "description": "Meta expanded Credit to Financial Products & Services and clarified WhatsApp Status SAC eligibility outside US/Canada—plus NRI cross-border tips."
+  },
+  "/meta-ads-updates/asci-india-influencer-disclosure-material-connection-reminder": {
+    "title": "ASCI India Influencer Disclosure Reminder | Supreme Metrix",
+    "description": "Key ASCI influencer disclosure obligations in India covering material connections, barter, AI personas, credential checks, joint liability, and CCPA risk."
   }
 }

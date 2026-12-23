@@ -87,6 +87,7 @@ Phone & WhatsApp: +91 9667173693
 
 ## Growth Intelligence & Business Growth Tools
 - [Growth Intelligence Hub](https://suprememetrix.com/insights): Beyond Ads. Beyond Clicks. Beyond Marketing Myths. 58 original educational guides across 6 pillars covering practical Indian marketing economics.
+- [Meta Ads Updates & Policy Intelligence](https://suprememetrix.com/meta-ads-updates): Verified Meta Ads Manager, Advantage+, WhatsApp, CAPI, attribution, and Indian ASCI advertising policy updates monitored from official RSS/Atom feeds with mandatory human review before publishing.
 - [Business Growth Tools & Calculators](https://suprememetrix.com/insights/tools): Interactive INR calculators for Meta Ads performance (CPL, CPQL, CAC), agency fee value breakdown, lead budget planning, and customer LTV economics (estimates only).
 - [Meta Ads Intelligence](https://suprememetrix.com/insights/meta-ads): How Meta auctions, learning phase, placements, Advantage+, Pixel, Conversion API, ODAX objectives, TOFU/MOFU/BOFU funnels, Dec 2026 platform rules, Special Ad Categories, and App Promotion actually work.
   - [All 6 Meta ODAX Campaign Objectives](https://suprememetrix.com/insights/meta-ads/meta-odax-campaign-objectives-guide)

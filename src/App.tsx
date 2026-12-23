@@ -73,6 +73,8 @@ const PrivacyPolicyPage = lazyWithRetry(() => import('./pages/PrivacyPolicyPage'
 const TermsPage = lazyWithRetry(() => import('./pages/TermsPage'));
 const CookiePolicyPage = lazyWithRetry(() => import('./pages/CookiePolicyPage'));
 const SeoHealthDashboardPage = lazyWithRetry(() => import('./pages/SeoHealthDashboardPage'));
+const MetaAdsUpdatesPage = lazyWithRetry(() => import('./pages/MetaAdsUpdatesPage'));
+const MetaAdsUpdateDetailPage = lazyWithRetry(() => import('./pages/MetaAdsUpdateDetailPage'));
 const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage'));
 
 function RouteLoadingShell() {
@@ -181,6 +183,10 @@ export default function App() {
 
                 {/* Private Noindex SEO Health Dashboard */}
                 <Route path="/seo-dashboard" element={<SeoHealthDashboardPage />} />
+
+                {/* Meta Ads News, Updates & Policy Intelligence */}
+                <Route path="/meta-ads-updates" element={<MetaAdsUpdatesPage />} />
+                <Route path="/meta-ads-updates/:slug" element={<MetaAdsUpdateDetailPage />} />
 
                 {/* Search-Intent SEO / AEO / GEO Landing Pages & 404 */}
                 <Route path="/:seoSlug" element={<SeoRouteResolver />} />

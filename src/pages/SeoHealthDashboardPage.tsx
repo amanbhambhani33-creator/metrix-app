@@ -8,6 +8,7 @@ import {
   Send,
   ShieldCheck,
 } from 'lucide-react';
+import MetaUpdatesAdminPanel from '../components/MetaUpdatesAdminPanel';
 
 type AuthMode = 'loading' | 'unclaimed' | 'claimed' | 'env_configured';
 
@@ -100,6 +101,7 @@ export default function SeoHealthDashboardPage() {
   const [reportError, setReportError] = useState<string | null>(null);
   const [pushMessage, setPushMessage] = useState<string | null>(null);
   const [pushBusy, setPushBusy] = useState(false);
+  const [activeTab, setActiveTab] = useState<'seo' | 'updates'>('seo');
 
   // Enforce strict noindex meta on client side for the private dashboard
   useEffect(() => {
@@ -431,7 +433,39 @@ export default function SeoHealthDashboardPage() {
           </div>
         )}
 
-        {report && (
+        {/* Dashboard View Switch */}
+        <div className="mt-5 flex flex-wrap gap-2">
+          <button
+            type="button"
+            onClick={() => setActiveTab('seo')}
+            className={`min-h-[40px] rounded-full border px-5 text-xs font-bold uppercase tracking-wide transition-colors ${
+              activeTab === 'seo'
+                ? 'border-[#101D35] bg-[#101D35] text-white'
+                : 'border-[#E5EAF2] bg-white text-[#596579] hover:border-[#101D35]'
+            }`}
+          >
+            SEO Health &amp; Sitemap
+          </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab('updates')}
+            className={`min-h-[40px] rounded-full border px-5 text-xs font-bold uppercase tracking-wide transition-colors ${
+              activeTab === 'updates'
+                ? 'border-[#1838E8] bg-[#1838E8] text-white'
+                : 'border-[#E5EAF2] bg-white text-[#596579] hover:border-[#1838E8]'
+            }`}
+          >
+            Meta Updates Monitor
+          </button>
+        </div>
+
+        {activeTab === 'updates' && sessionToken && (
+          <div className="mt-6">
+            <MetaUpdatesAdminPanel sessionToken={sessionToken} />
+          </div>
+        )}
+
+        {activeTab === 'seo' && report && (
           <div className="mt-6 space-y-6">
             {/* KPI Summary Grid */}
             <div className="grid grid-cols-2 gap-4 md:grid-cols-4 lg:grid-cols-5">
