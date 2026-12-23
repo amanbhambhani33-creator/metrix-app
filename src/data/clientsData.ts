@@ -199,6 +199,24 @@ export const ACTUAL_CLIENTS: ClientPortfolioItem[] = [
       'Seamless artist curation, stage orchestration, and high-energy event execution for celebratory audiences.',
     marketContext: 'Live Events, Stage Production & Entertainment Curation',
   },
+  {
+    id: 'safaid-sufi',
+    indexNumber: '10',
+    name: 'Safaid Sufi',
+    monogram: 'SS',
+    industryLabel: 'Sufi Music, Weddings & Live Entertainment',
+    filterCategories: ['Weddings & Luxury Events', 'Entertainment & Artist Management'],
+    instagramUrl: 'https://www.instagram.com/safaidsufiofficial/',
+    accentColor: '#8657E8',
+    surfaceTint: '#F6F2FE',
+    image: IMAGES.weddingVenue,
+    imageAlt: 'Live Sufi music and evening wedding celebration ambience representing Safaid Sufi',
+    positioningSummary:
+      'Live Sufi music, Bollywood melodies, and shayari performance act led by vocalist Akshat Rawal for weddings, private celebrations, and corporate events.',
+    brandFocus:
+      'Niche-targeted lead generation capturing qualified enquiries from wedding families, planners, and corporate event hosts across multiple countries.',
+    marketContext: 'Niche Sufi & Wedding Bookings — Multi-Country Lead Generation',
+  },
 ];
 
 export interface RealEstateDeveloperItem {

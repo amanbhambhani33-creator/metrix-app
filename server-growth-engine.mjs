@@ -255,7 +255,7 @@ async function fetchGoogleIndiaSuggestions(seed) {
  * @param {() => string} getLastModDate
  */
 export function attachGrowthEngine(app, routeMeta, getLastModDate) {
-  const indexNowKeyRaw = (process.env.INDEXNOW_KEY || '').trim();
+  const indexNowKeyRaw = (process.env.INDEXNOW_KEY || process.env.INDEXNOW_KEY1 || '').trim();
   const indexNowKey = isValidIndexNowKey(indexNowKeyRaw) ? indexNowKeyRaw : '';
   const canonicalHost = 'suprememetrix.com';
   const canonicalBase = `https://${canonicalHost}`;

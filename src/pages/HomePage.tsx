@@ -689,18 +689,19 @@ export default function HomePage() {
   return (
     <>
       <PageSEO
-        title="Supreme Metrix | Meta Ads | Lead Generation | Real Estate Leads | Leads | Business Growth"
-        description="Specialist Meta Ads agency in India & Delhi NCR. Facebook & Instagram advertising, lead generation, high-converting websites, and CRM sales systems."
+        title="Lead Generation & Meta Ads Company India | Supreme Metrix"
+        description="Supreme Metrix is a lead generation company in India built for assured, pre-qualified Meta Ads enquiries across Tier-1 and Tier-2 cities with CRM tracking."
         path="/"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'WebPage',
-              name: 'Supreme Metrix | Meta Ads | Lead Generation | Real Estate Leads | Leads | Business Growth',
+              name: 'Lead Generation & Meta Ads Company India | Supreme Metrix',
               url: `${SITE_URL}/`,
+              inLanguage: 'en-IN',
               description:
-                'Meta Ads agency in India and Delhi NCR offering Facebook & Instagram ads management, affordable lead generation, real estate marketing, websites, and CRM sales systems.',
+                'Supreme Metrix is a lead generation company in India built for assured, pre-qualified Meta Ads enquiries across Tier-1 and Tier-2 cities with CRM tracking.',
             },
             {
               '@type': 'FAQPage',
@@ -721,6 +722,14 @@ export default function HomePage() {
                     text: 'Yes. We run specialized Meta Ads campaigns across Delhi NCR, Bengaluru, Mumbai, and pan-India for real estate developers, D2C consumer brands, weddings, live entertainment, private theatres, and B2B companies.',
                   },
                 },
+                {
+                  '@type': 'Question',
+                  name: 'How does Supreme Metrix deliver assurance of leads for Indian businesses?',
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: 'Our lead-assurance process combines India-only city and pin-code targeting, pre-qualifying Instant Forms or landing-page screening questions, Meta Pixel and Conversion API deduplication, instant WhatsApp delivery, CRM stage tracking, and weekly optimization that cuts off-profile enquiries so ad spend stays focused on serious buyers.',
+                  },
+                },
               ],
             },
           ],
@@ -734,7 +743,7 @@ export default function HomePage() {
             {/* Left Bold Typographic Stack (Unchanged Copy & Visual Direction) */}
             <div className="relative z-10 lg:col-span-6">
               <h1 className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8] sm:text-sm">
-                Meta Ads &amp; Performance Marketing Agency in India
+                We Are a Lead Generation Company — With Assurance of Qualified Leads.
               </h1>
 
               <p className="type-hero mt-4 text-[#202431]">
@@ -775,9 +784,10 @@ export default function HomePage() {
               </p>
 
               <p className="type-body mt-4 max-w-xl text-[#596579]">
-                We bring creative thinking, Meta Ads (Facebook &amp; Instagram), audience
-                understanding, and conversion systems together to help businesses attract the
-                right customers.
+                We are a dedicated lead generation company in India built to give businesses
+                dependable assurance of qualified leads—combining India-first Meta Ads (Facebook
+                &amp; Instagram), audience pre-screening, landing pages, and CRM follow-up
+                systems.
               </p>
 
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">

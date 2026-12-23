@@ -2150,7 +2150,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     h1Main: 'LIVE ARTISTS, SINGERS &',
     h1Highlight: 'EVENT ENTERTAINMENT BOOKINGS.',
     heroIntro:
-      'Whether you manage live singers, Sufi & musical phera vocalists, celebrity performers, or complete concert production—families and corporate event heads book artists they can see, hear, and trust within seconds. Working closely with brands like Live Artists Club, Spiritual Melodies by Ankit, Dazzling Screens, and Swastik Entertainments, we build high-converting artist booking pipelines.',
+      'Whether you manage live singers, Sufi & musical phera vocalists, celebrity performers, or complete concert production—families and corporate event heads book artists they can see, hear, and trust within seconds. Working closely with brands like Live Artists Club, Spiritual Melodies by Ankit, Safaid Sufi (niche, multi-country booking leads), Dazzling Screens, and Swastik Entertainments, we build high-converting artist booking pipelines.',
     aeoSummaryHeading: 'How do live singers and artist management agencies get more event bookings?',
     aeoSummaryAnswer:
       'Singers and artist management agencies win direct event bookings by turning raw stage-performance clips into 15-to-30-second Instagram Reels ads segmented by occasion (sangeet night, musical pheras, sufi mehfil, corporate gala) and routing planner/client enquiries straight to WhatsApp with date and city checks.',

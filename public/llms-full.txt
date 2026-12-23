@@ -1,6 +1,6 @@
 # Supreme Metrix — Full AI & Search Knowledge Dossier
 
-> Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com — "Turn Clicks Into Customers. We know your customer.") is an independent Meta Ads (Facebook & Instagram), performance marketing, conversion website, and CRM sales-systems agency serving Delhi NCR, Bengaluru, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and Tier-1 & Tier-2 cities across India.
+> Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com — "Turn Clicks Into Customers. We know your customer.") is an independent Indian lead generation and Meta Ads (Facebook & Instagram) company built for process-backed assurance of pre-qualified leads through India-first pin-code targeting, screening forms, Conversion API tracking, landing pages, and CRM sales systems across Delhi NCR, Bengaluru, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and Tier-1 & Tier-2 cities in India.
 
 - Official Website: https://suprememetrix.com
 - Phone & WhatsApp: +91 9667173693
@@ -92,6 +92,7 @@ Real client examples featured on the portfolio board (without fabricated ROAS/CP
 - **SRT Wellbeing** — Health, Wellness & FMCG
 - **WSH Mouth** — Oral Care & Personal Care
 - **Swastik Entertainments** — Events & Entertainment
+- **Safaid Sufi** (`@safaidsufiofficial`) — Sufi Music, Weddings & Live Entertainment (niche-targeted, multi-country lead generation)
 
 ## 6. Standards & Honesty Policy
 - Supreme Metrix never guarantees fixed Cost Per Lead (CPL), exact lead counts, or fixed #1 search/AI rankings.
