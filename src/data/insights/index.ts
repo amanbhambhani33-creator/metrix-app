@@ -2,6 +2,7 @@ import { INSIGHT_CATEGORIES, INSIGHT_CATEGORY_MAP } from './categories';
 import { PRICING_AND_META_ARTICLES } from './articlesPricingAndMeta';
 import { LEADS_AND_CREATIVE_ARTICLES } from './articlesLeadsAndCreative';
 import { ECONOMICS_AND_FOUNDER_ARTICLES } from './articlesEconomicsAndFounder';
+import { KNOWLEDGE_SYSTEM_ARTICLES } from './articlesKnowledgeSystem';
 import type { InsightArticle, InsightCategory, InsightCategorySlug } from './types';
 
 export * from './types';
@@ -11,6 +12,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
   ...PRICING_AND_META_ARTICLES,
   ...LEADS_AND_CREATIVE_ARTICLES,
   ...ECONOMICS_AND_FOUNDER_ARTICLES,
+  ...KNOWLEDGE_SYSTEM_ARTICLES,
 ];
 
 export const EXISTING_COMPARISON_GUIDE = {
