@@ -83,13 +83,8 @@ export default function MetaAdsUpdateDetailPage() {
         dateModified: item.verifiedAt || item.publishedAt,
         inLanguage: 'en-IN',
         mainEntityOfPage: `${SITE_URL}${canonicalPath}`,
-        author: { '@type': 'Organization', name: 'Supreme Metrix', url: SITE_URL },
-        publisher: {
-          '@type': 'Organization',
-          name: 'Supreme Metrix',
-          url: SITE_URL,
-          logo: { '@type': 'ImageObject', url: `${SITE_URL}/favicon.svg` },
-        },
+        author: { '@id': `${SITE_URL}/#organization` },
+        publisher: { '@id': `${SITE_URL}/#organization` },
       },
       {
         '@type': 'BreadcrumbList',
@@ -102,11 +97,16 @@ export default function MetaAdsUpdateDetailPage() {
     ],
   };
 
+  const shortTitle =
+    item.headline.length > 43
+      ? item.headline.slice(0, 43).replace(/\s+\S*$/, '').trim()
+      : item.headline;
+
   return (
     <>
       <PageSEO
-        title={`${item.headline.slice(0, 44).trim()} | Supreme Metrix`}
-        description={item.whatChanged.slice(0, 155)}
+        title={`${shortTitle} | Supreme Metrix`}
+        description={item.whatChanged.slice(0, 155).replace(/\s+\S*$/, '').trim()}
         path={canonicalPath}
         schema={schema}
       />

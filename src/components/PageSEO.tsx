@@ -27,7 +27,7 @@ export default function PageSEO({ title, description, path, schema }: PageSEOPro
         ? window.location.origin
         : SITE_URL;
     const canonicalUrl = `${runtimeOrigin}${cleanPath}`;
-    const defaultOgImage = `${runtimeOrigin}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`;
+    const defaultOgImage = `${runtimeOrigin}/assets/og-supreme-metrix.jpg`;
 
     document.title = title;
     upsertMeta('meta[name="description"]', 'name', 'description', description);

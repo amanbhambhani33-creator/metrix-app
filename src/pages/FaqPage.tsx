@@ -433,6 +433,24 @@ export default function FaqPage() {
               );
             })}
           </div>
+
+          <div className="mt-5 flex flex-wrap items-center gap-3 text-xs font-semibold">
+            <span className="text-[#596579]">Looking for deeper search-intent answers?</span>
+            <Link
+              to="/questions"
+              className="inline-flex items-center gap-1 text-[#1838E8] hover:underline"
+            >
+              <span>Explore the 10-Category Marketing Questions Hub</span>
+              <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+            </Link>
+            <span className="text-[#CBD5E1]" aria-hidden="true">·</span>
+            <Link
+              to="/meta-ads-updates"
+              className="text-[#202431] hover:text-[#1838E8] hover:underline"
+            >
+              Meta Ads Updates &amp; Policy News
+            </Link>
+          </div>
         </div>
       </section>
 

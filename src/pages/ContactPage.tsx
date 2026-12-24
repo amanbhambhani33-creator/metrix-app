@@ -16,7 +16,7 @@ export default function ContactPage() {
     <>
       <PageSEO
         title="Contact Supreme Metrix — Let's Talk Growth"
-        description="Get in touch with Supreme Metrix via our enquiry form or WhatsApp (+91 9667173693) to discuss Meta Ads, lead generation, website development, and CRM sales systems."
+        description="Contact Supreme Metrix on WhatsApp (+91 9667173693) or our enquiry form to discuss Meta Ads, lead generation, conversion websites, and CRM sales systems."
         path="/contact"
         schema={{
           '@context': 'https://schema.org',

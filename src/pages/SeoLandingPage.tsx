@@ -23,19 +23,18 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
     '@graph': [
       {
         '@type': 'WebPage',
+        '@id': `${SITE_URL}${page.path}#webpage`,
         name: page.seoTitle,
         description: page.seoDescription,
         url: `${SITE_URL}${page.path}`,
+        isPartOf: { '@id': `${SITE_URL}/#website` },
       },
       {
         '@type': 'Service',
         name: page.title,
         serviceType: page.title,
         provider: {
-          '@type': 'Organization',
-          name: 'Supreme Metrix',
-          url: SITE_URL,
-          telephone: '+91-9667173693',
+          '@id': `${SITE_URL}/#organization`,
         },
         areaServed: page.path.startsWith('/digital-marketing-agency-')
           ? [

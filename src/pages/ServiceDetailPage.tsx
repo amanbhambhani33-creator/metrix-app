@@ -38,11 +38,9 @@ export default function ServiceDetailPage() {
         '@type': 'Service',
         name: service.title,
         provider: {
-          '@type': 'Organization',
-          name: 'Supreme Metrix',
-          url: SITE_URL,
+          '@id': `${SITE_URL}/#organization`,
         },
-        areaServed: 'India',
+        areaServed: { '@type': 'Country', name: 'India' },
         description: service.seoDescription,
         url: `${SITE_URL}${service.path}`,
       },

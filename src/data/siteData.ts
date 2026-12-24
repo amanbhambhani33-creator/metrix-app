@@ -305,13 +305,17 @@ export const FOOTER_GROUPS = [
     ],
   },
   {
-    heading: 'Weddings, Artists & Matchmaking',
+    heading: 'Weddings, Events & Multi-Business',
     links: [
       { label: 'Wedding Planners & Big Fat Weddings', path: '/wedding-planner-marketing' },
       { label: 'Destination Weddings', path: '/destination-wedding-marketing' },
+      { label: 'Wedding Singers & Sufi Bands', path: '/wedding-singer-sufi-band-leads' },
       { label: 'Singers & Event Artists', path: '/artist-booking-event-marketing' },
+      { label: 'Birthday & Private Party Events', path: '/birthday-party-event-marketing' },
+      { label: 'Corporate Events & Gala Parties', path: '/corporate-event-party-lead-generation' },
       { label: 'Wedding Decorators', path: '/wedding-decorator-marketing' },
       { label: 'Marriage Bureaus', path: '/marriage-bureau-marketing' },
+      { label: 'Multi-Business Owner Marketing', path: '/multi-business-growth-marketing-agency' },
       { label: 'Fashion & D2C E-commerce', path: '/ecommerce-marketing' },
     ],
   },
@@ -320,7 +324,9 @@ export const FOOTER_GROUPS = [
     links: [
       { label: 'Clients Showcase', path: '/clients' },
       { label: 'Selected Work', path: '/work' },
+      { label: 'Marketing Questions Hub', path: '/questions' },
       { label: 'FAQs', path: '/faqs' },
+      { label: 'Meta Ads Updates & News', path: '/meta-ads-updates' },
       { label: 'About Supreme Metrix', path: '/about' },
       { label: 'Contact Us', path: '/contact' },
       { label: 'Growth Intelligence', path: '/insights' },

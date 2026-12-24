@@ -37,29 +37,24 @@ Disallow: /seo-dashboard
 
 # OpenAI model training crawler (managed independently from OAI-SearchBot)
 User-agent: GPTBot
-Allow: /
-Disallow: /api/
-Disallow: /seo-dashboard
+Disallow: /
 
+# Google Gemini/Vertex training crawler (separate from Googlebot Search & AI Overviews)
 User-agent: Google-Extended
-Allow: /
-Disallow: /api/
-Disallow: /seo-dashboard
+Disallow: /
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /api/
 Disallow: /seo-dashboard
 
+# Anthropic training crawler (separate from user-initiated search)
 User-agent: ClaudeBot
-Allow: /
-Disallow: /api/
-Disallow: /seo-dashboard
+Disallow: /
 
+# Apple AI training crawler (separate from Applebot Search)
 User-agent: Applebot-Extended
-Allow: /
-Disallow: /api/
-Disallow: /seo-dashboard
+Disallow: /
 
 User-agent: LinkedInBot
 Allow: /

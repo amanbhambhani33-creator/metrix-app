@@ -17,8 +17,11 @@ export default function AboutPage() {
         schema={{
           '@context': 'https://schema.org',
           '@type': 'AboutPage',
+          '@id': `${SITE_URL}/about#webpage`,
           name: 'About Supreme Metrix',
           url: `${SITE_URL}/about`,
+          isPartOf: { '@id': `${SITE_URL}/#website` },
+          mainEntity: { '@id': `${SITE_URL}/#organization` },
           description:
             'Supreme Metrix helps businesses understand their audience, create effective campaigns, generate quality enquiries, and manage the sales process.',
         }}

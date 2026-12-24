@@ -359,13 +359,17 @@ export default function IndustriesPage() {
                 <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
               </Link>
             </div>
-            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-5">
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
               {[
                 { label: 'Wedding Planners', path: '/wedding-planner-marketing' },
                 { label: 'Destination Weddings', path: '/destination-wedding-marketing' },
+                { label: 'Wedding Singers & Sufi Bands', path: '/wedding-singer-sufi-band-leads' },
                 { label: 'Singers & Event Artists', path: '/artist-booking-event-marketing' },
+                { label: 'Birthday & Private Parties', path: '/birthday-party-event-marketing' },
+                { label: 'Corporate Events & Galas', path: '/corporate-event-party-lead-generation' },
                 { label: 'Wedding Decorators', path: '/wedding-decorator-marketing' },
                 { label: 'Marriage Bureaus', path: '/marriage-bureau-marketing' },
+                { label: 'Multi-Business Owners', path: '/multi-business-growth-marketing-agency' },
               ].map((hub) => (
                 <Link
                   key={hub.path}

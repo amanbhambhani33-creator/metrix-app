@@ -69,6 +69,7 @@ const PerspectiveArticlePage = lazyWithRetry(() => import('./pages/PerspectiveAr
 const ClientsPage = lazyWithRetry(() => import('./pages/ClientsPage'));
 const SeoRouteResolver = lazyWithRetry(() => import('./pages/SeoRouteResolver'));
 const FaqPage = lazyWithRetry(() => import('./pages/FaqPage'));
+const QuestionsHubPage = lazyWithRetry(() => import('./pages/QuestionsHubPage'));
 const PrivacyPolicyPage = lazyWithRetry(() => import('./pages/PrivacyPolicyPage'));
 const TermsPage = lazyWithRetry(() => import('./pages/TermsPage'));
 const CookiePolicyPage = lazyWithRetry(() => import('./pages/CookiePolicyPage'));
@@ -174,6 +175,7 @@ export default function App() {
                 <Route path="/work" element={<WorkPage />} />
                 <Route path="/industries" element={<IndustriesPage />} />
                 <Route path="/faqs" element={<FaqPage />} />
+                <Route path="/questions" element={<QuestionsHubPage />} />
                 <Route path="/contact" element={<ContactPage />} />
 
                 {/* DPDP & Legal Pages */}

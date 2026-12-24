@@ -230,6 +230,8 @@ function getRoutePriority(routePath) {
     routePath === '/insights' ||
     routePath === '/insights/tools' ||
     routePath.startsWith('/insights/') ||
+    routePath === '/questions' ||
+    routePath === '/meta-ads-updates' ||
     routePath === '/services' ||
     routePath === '/work' ||
     routePath === '/contact'
@@ -388,6 +390,8 @@ export function renderMarkdownForRoute(reqPath, routeMeta, siteBase) {
         `- [Clients Showcase](${siteBase}/clients)`,
         `- [Contact & Consultation](${siteBase}/contact)`,
         `- [FAQs](${siteBase}/faqs)`,
+        `- [Marketing Questions Answered](${siteBase}/questions)`,
+        `- [Meta Ads Updates & Policy Intelligence](${siteBase}/meta-ads-updates)`,
         `- [Privacy Policy](${siteBase}/privacy-policy)`,
         `- [Terms & Conditions](${siteBase}/terms-and-conditions)`,
         `- [AI Summary (llms.txt)](${siteBase}/llms.txt)`,
@@ -462,7 +466,7 @@ export function maybeServeMarkdown(req, res, routeMeta) {
 export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
   const cleanPath = reqPath === '/' ? '/' : reqPath.replace(/\/+$/, '');
   const meta = routeMeta[cleanPath];
-  const ogImageUrl = `${siteBase}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`;
+  const ogImageUrl = `${siteBase}/assets/og-supreme-metrix.jpg`;
 
   if (NOINDEX_ROUTES.has(cleanPath)) {
     const noindexDashboard = html
@@ -496,17 +500,6 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
           .pop()
           ?.replace(/-/g, ' ')
           .replace(/\b\w/g, (c) => c.toUpperCase()) || 'Page';
-
-  const envSameAs = (process.env.ORG_SAME_AS || '')
-    .split(',')
-    .map((s) => s.trim())
-    .filter(Boolean);
-  const sameAsList = Array.from(
-    new Set(['https://github.com/amanbhambhani33-creator/metrix-app', ...envSameAs])
-  );
-
-  const streetAddress = process.env.ORG_STREET_ADDRESS?.trim();
-  const postalCode = process.env.ORG_POSTAL_CODE?.trim();
 
   const segmentToLabel = (seg) =>
     seg.replace(/-/g, ' ').replace(/\b\w/g, (c) => c.toUpperCase());
@@ -606,17 +599,8 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       mainEntityOfPage: canonicalUrl,
       inLanguage: 'en-IN',
       ...(isArticle ? { image: ogImageUrl } : {}),
-      author: {
-        '@type': 'Organization',
-        name: 'Supreme Metrix',
-        url: siteBase,
-      },
-      publisher: {
-        '@type': 'Organization',
-        '@id': `${siteBase}/#organization`,
-        name: 'Supreme Metrix',
-        url: siteBase,
-      },
+      author: { '@id': `${siteBase}/#organization` },
+      publisher: { '@id': `${siteBase}/#organization` },
     });
   } else if (!NON_SERVICE_ROUTES.has(cleanPath)) {
     graphNodes.push({
@@ -624,24 +608,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       name: meta.title.split('—')[0].split('|')[0].trim(),
       description: meta.description,
       url: canonicalUrl,
-      provider: {
-        '@type': 'Organization',
-        '@id': `${siteBase}/#organization`,
-        name: 'Supreme Metrix',
-        alternateName: ['SupremeMetrix', 'Supreme Metrix Agency', 'Supreme Metrix India', 'suprememetrix.com'],
-        disambiguatingDescription: 'Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com) is an Indian Meta Ads, performance marketing, lead generation, and CRM sales systems agency serving Tier-1 metros and Tier-2 cities across India.',
-        url: siteBase,
-        telephone: '+91-9667173693',
-        sameAs: sameAsList,
-        address: {
-          '@type': 'PostalAddress',
-          ...(streetAddress ? { streetAddress } : {}),
-          addressLocality: cityGeo ? cityGeo.city : 'Delhi NCR',
-          addressRegion: cityGeo ? cityGeo.state : 'Delhi',
-          ...(postalCode ? { postalCode } : {}),
-          addressCountry: 'IN',
-        },
-      },
+      provider: { '@id': `${siteBase}/#organization` },
       areaServed: serviceAreaServed,
     });
   }
@@ -653,9 +620,9 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
 
   const gscCode = process.env.GOOGLE_SITE_VERIFICATION?.trim();
   const extraHeadTags = [
-    '<meta property="og:image:type" content="image/png" />',
-    '<meta property="og:image:width" content="1254" />',
-    '<meta property="og:image:height" content="1254" />',
+    '<meta property="og:image:type" content="image/jpeg" />',
+    '<meta property="og:image:width" content="1200" />',
+    '<meta property="og:image:height" content="630" />',
     '<meta name="author" content="Supreme Metrix" />',
     ...(gscCode
       ? [`<meta name="google-site-verification" content="${escapeHtmlAttr(gscCode)}" />`]
@@ -735,6 +702,33 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     enriched = enriched.replace(/https:\/\/suprememetrix\.com/g, siteBase);
   }
   enriched = enriched.replace(/https:\/\/supremefinal\.vercel\.app/g, siteBase);
+  const ssrHeading =
+    cleanPath === '/'
+      ? 'We Are a Lead Generation Company — With Assurance of Qualified Leads.'
+      : meta.title.split('|')[0].trim();
+  const ssrBreadcrumbs = breadcrumbItems
+    .map((b) => `<a href="${escapeHtmlAttr(b.item.replace(siteBase, '') || '/')}">${escapeHtmlAttr(b.name)}</a>`)
+    .join(' / ');
+  const ssrLinks = [
+    ['/services', 'Services'],
+    ['/meta-ads-agency', 'Meta Ads Agency'],
+    ['/best-meta-ads-agency-india', 'Best Meta Ads Agency Guide'],
+    ['/real-estate-leads', 'Real Estate Leads'],
+    ['/wedding-singer-sufi-band-leads', 'Wedding Singer & Sufi Band Leads'],
+    ['/birthday-party-event-marketing', 'Birthday Party Event Marketing'],
+    ['/corporate-event-party-lead-generation', 'Corporate Event Leads'],
+    ['/multi-business-growth-marketing-agency', 'Multi-Business Marketing'],
+    ['/questions', 'Marketing Questions Answered'],
+    ['/meta-ads-updates', 'Meta Ads Updates'],
+    ['/insights', 'Growth Intelligence'],
+    ['/clients', 'Clients'],
+    ['/contact', 'Contact'],
+  ]
+    .map(([href, text]) => `<a href="${href}">${escapeHtmlAttr(text)}</a>`)
+    .join(' · ');
+  const ssrBodyHtml = `<div id="root"><main style="max-width:960px;margin:0 auto;padding:24px;font-family:Inter,system-ui,sans-serif;color:#101D35;"><nav aria-label="Breadcrumb">${ssrBreadcrumbs}</nav><h1>${escapeHtmlAttr(ssrHeading)}</h1><p>${safeDesc}</p><p>Supreme Metrix — Turn Clicks Into Customers. We Know Your Customer. Process-backed Meta Ads, Conversion API tracking, landing pages, and CRM sales follow-up across India (+91 9667173693).</p><nav aria-label="Site Index">${ssrLinks}</nav></main></div>`;
+
+  enriched = enriched.replace('<div id="root"></div>', ssrBodyHtml);
   enriched = enriched.replace('</head>', `    ${extraHeadTags}\n  </head>`);
   return { html: enriched, isKnownRoute: true, isNoindex: false };
 }
@@ -916,24 +910,23 @@ export function applyBackendSeoMiddleware(app, rootDir) {
       '',
       '# OpenAI model training crawler (managed independently from OAI-SearchBot)',
       'User-agent: GPTBot',
-      'Allow: /',
-      ...privateDisallows,
+      'Disallow: /',
       '',
+      '# Google Gemini/Vertex training crawler (separate from Googlebot Search & AI Overviews)',
       'User-agent: Google-Extended',
-      'Allow: /',
-      ...privateDisallows,
+      'Disallow: /',
       '',
       'User-agent: PerplexityBot',
       'Allow: /',
       ...privateDisallows,
       '',
+      '# Anthropic training crawler (separate from user-initiated search)',
       'User-agent: ClaudeBot',
-      'Allow: /',
-      ...privateDisallows,
+      'Disallow: /',
       '',
+      '# Apple AI training crawler (separate from Applebot Search)',
       'User-agent: Applebot-Extended',
-      'Allow: /',
-      ...privateDisallows,
+      'Disallow: /',
       '',
       'User-agent: LinkedInBot',
       'Allow: /',
@@ -976,13 +969,17 @@ export function applyBackendSeoMiddleware(app, rootDir) {
   // Dynamic XML Sitemap built cleanly from canonical indexable routes (excludes noindex routes)
   app.get('/sitemap.xml', (req, res) => {
     const siteBase = getSiteBase(req);
-    const lastMod = getLastModDate();
+    const defaultLastMod = getLastModDate();
     const urls = Object.keys(routeMeta)
       .filter((routePath) => !NOINDEX_ROUTES.has(routePath))
-      .map(
-        (routePath) =>
-          `  <url><loc>${escapeXml(`${siteBase}${routePath}`)}</loc><lastmod>${lastMod}</lastmod><priority>${getRoutePriority(routePath)}</priority></url>`
-      )
+      .map((routePath) => {
+        const entry = routeMeta[routePath];
+        const routeLastMod =
+          entry && typeof entry.lastmod === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(entry.lastmod)
+            ? entry.lastmod
+            : defaultLastMod;
+        return `  <url><loc>${escapeXml(`${siteBase}${routePath}`)}</loc><lastmod>${routeLastMod}</lastmod><priority>${getRoutePriority(routePath)}</priority></url>`;
+      })
       .join('\n');
     const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls}\n</urlset>\n`;
     res.setHeader('Cache-Control', 'no-cache, max-age=0, must-revalidate');

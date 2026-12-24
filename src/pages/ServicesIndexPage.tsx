@@ -34,8 +34,8 @@ export default function ServicesIndexPage() {
   return (
     <>
       <PageSEO
-        title="Services — Meta Ads, Lead Generation, Websites & CRM | Supreme Metrix"
-        description="Explore all 14 performance marketing, industry lead generation, website development, social media, and CRM sales automation services offered by Supreme Metrix across India."
+        title="Services: Meta Ads, Leads & CRM | Supreme Metrix"
+        description="Explore all 14 performance marketing, industry lead generation, website development, social media, and CRM sales automation services offered by Supreme Metrix."
         path="/services"
         schema={{
           '@context': 'https://schema.org',
@@ -140,6 +140,40 @@ export default function ServicesIndexPage() {
                 </Link>
               );
             })}
+          </div>
+
+          <div
+            data-reveal
+            className="mt-10 rounded-2xl border border-[#E5EAF2] bg-white p-6 sm:p-7"
+          >
+            <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8]">
+                  Specialized Growth Programs &amp; Resources
+                </p>
+                <p className="mt-1 text-sm text-[#596579]">
+                  Explore niche booking systems, multi-business management, and live Meta updates.
+                </p>
+              </div>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { label: 'Multi-Business Owners', path: '/multi-business-growth-marketing-agency' },
+                  { label: 'Wedding Singers & Sufi Bands', path: '/wedding-singer-sufi-band-leads' },
+                  { label: 'Birthday Party Events', path: '/birthday-party-event-marketing' },
+                  { label: 'Corporate Events & Galas', path: '/corporate-event-party-lead-generation' },
+                  { label: 'Marketing Questions Hub', path: '/questions' },
+                  { label: 'Meta Ads Updates', path: '/meta-ads-updates' },
+                ].map((item) => (
+                  <Link
+                    key={item.path}
+                    to={item.path}
+                    className="inline-flex min-h-[38px] items-center rounded-full border border-[#E5EAF2] bg-[#F5F8FC] px-3.5 py-1.5 text-xs font-semibold text-[#101D35] transition-colors hover:border-[#1838E8] hover:text-[#1838E8]"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </RevealSection>
