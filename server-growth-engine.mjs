@@ -57,6 +57,36 @@ const KEYWORD_SEEDS = [
     seed: 'wedding planner marketing india',
     targetPath: '/wedding-planner-marketing',
   },
+  {
+    cluster: 'Wedding Singer & Sufi Band Leads',
+    seed: 'wedding singer sufi band marketing india',
+    targetPath: '/wedding-singer-sufi-band-leads',
+  },
+  {
+    cluster: 'Sangeet Singer Booking Ads',
+    seed: 'sangeet night singer booking ads india',
+    targetPath: '/wedding-singer-sufi-band-leads',
+  },
+  {
+    cluster: 'Birthday Party Event Marketing',
+    seed: 'birthday party event marketing india',
+    targetPath: '/birthday-party-event-marketing',
+  },
+  {
+    cluster: 'Kids Birthday Party Venue Ads',
+    seed: 'kids birthday party venue ads india',
+    targetPath: '/birthday-party-event-marketing',
+  },
+  {
+    cluster: 'Multi-Business Owner Marketing',
+    seed: 'marketing agency for multi business owners india',
+    targetPath: '/multi-business-growth-marketing-agency',
+  },
+  {
+    cluster: 'Corporate Event & Party Leads',
+    seed: 'corporate event lead generation india',
+    targetPath: '/corporate-event-party-lead-generation',
+  },
 ];
 
 const DAILY_CONTENT_ANGLES = [

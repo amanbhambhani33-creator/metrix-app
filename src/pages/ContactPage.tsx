@@ -1,8 +1,14 @@
-import { MessageCircle, Check, Clock, ShieldCheck, Phone } from 'lucide-react';
+import { MessageCircle, Check, Clock, ShieldCheck, Phone, Instagram } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import ContactForm from '../components/ContactForm';
 import TypewriterText from '../components/TypewriterText';
-import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
+import {
+  INSTAGRAM_HANDLE,
+  INSTAGRAM_URL,
+  SITE_URL,
+  WHATSAPP_NUMBER_DISPLAY,
+  buildWhatsAppUrl,
+} from '../data/siteData';
 import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
 
 export default function ContactPage() {
@@ -62,7 +68,7 @@ export default function ContactPage() {
                   Prefer chatting directly? Message us on WhatsApp or call us to tell us about your
                   business and target customers.
                 </p>
-                <div className="mt-5 flex flex-col gap-2.5 sm:flex-row">
+                <div className="mt-5 flex flex-col gap-2.5 sm:flex-row sm:flex-wrap">
                   <a
                     href={buildWhatsAppUrl()}
                     target="_blank"
@@ -82,6 +88,15 @@ export default function ContactPage() {
                     <span>Call Desk</span>
                   </a>
                 </div>
+                <a
+                  href={INSTAGRAM_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2.5 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-xs font-bold uppercase tracking-wide text-white transition-colors hover:border-[#FF6548] hover:bg-[#FF6548]"
+                >
+                  <Instagram className="h-4 w-4" aria-hidden="true" />
+                  <span>Follow on Instagram ({INSTAGRAM_HANDLE})</span>
+                </a>
               </div>
 
               <div className="mt-8 space-y-4 rounded-2xl border border-[#E5EAF2] bg-[#F5F8FC] p-6">

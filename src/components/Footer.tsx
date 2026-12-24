@@ -1,8 +1,9 @@
 import { Link } from 'react-router-dom';
-import { MessageCircle, ArrowUpRight, Phone } from 'lucide-react';
+import { MessageCircle, ArrowUpRight, Phone, Instagram } from 'lucide-react';
 import {
   FOOTER_GROUPS,
   INDIAN_CITIES,
+  INSTAGRAM_URL,
   TIER_2_CITIES,
   WHATSAPP_NUMBER_DISPLAY,
   buildWhatsAppUrl,
@@ -45,6 +46,16 @@ export default function Footer() {
             >
               <MessageCircle className="h-4 w-4" aria-hidden="true" />
               <span>WhatsApp {WHATSAPP_NUMBER_DISPLAY}</span>
+            </a>
+            <a
+              href={INSTAGRAM_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Follow Supreme Metrix on Instagram"
+              className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-[#FF6548] hover:bg-[#FF6548] whitespace-nowrap"
+            >
+              <Instagram className="h-4 w-4" aria-hidden="true" />
+              <span>Instagram</span>
             </a>
             <Link
               to="/contact"

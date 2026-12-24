@@ -3453,6 +3453,322 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
       { label: 'Tier-2 India Growth Hub', path: '/digital-marketing-agency-tier-2-india' },
     ],
   },
+  'wedding-singer-sufi-band-leads': {
+    slug: 'wedding-singer-sufi-band-leads',
+    path: '/wedding-singer-sufi-band-leads',
+    title: 'Wedding Singer & Sufi Band Lead Generation',
+    categoryLabel: 'Weddings · Singers & Live Music',
+    accentColor: '#7C3AED',
+    seoTitle: 'Wedding Singer & Sufi Band Leads India | Supreme Metrix',
+    seoDescription:
+      'Get direct wedding singer, Sufi band, sangeet night, and musical phera booking enquiries across India and NRI destination markets via Meta Ads & CRM.',
+    h1Main: 'DIRECT BOOKING LEADS FOR',
+    h1Highlight: 'WEDDING SINGERS & SUFI BANDS.',
+    heroIntro:
+      'Families and wedding planners do not book live singers from static posters—they book the voice, stage energy, and crowd vibe they experience in Reels. We turn your live clips into direct wedding, sangeet, cocktail, and multi-country Sufi night enquiries.',
+    aeoSummaryHeading: 'How do wedding singers and Sufi bands get more direct bookings online?',
+    aeoSummaryAnswer:
+      'Wedding singers and Sufi bands generate direct bookings by pairing 15–30 second live performance Reels (crowd sing-alongs, Sufi evenings, musical pheras, sangeet highs) with Meta Ads targeting wedding-planning families, planners, and NRI markets, routed into qualification forms asking event date, city, function type, and venue before connecting on WhatsApp.',
+    customerRealityHeading: 'Stop losing peak wedding dates to unscreened calls and commission chains',
+    customerRealityCopy:
+      'Relying only on word of mouth or aggregator listings leaves prime muhurat dates under-booked or eaten up by broker commissions. Supreme Metrix (suprememetrix.com) structures performance ads around real stage footage and event-date screening—building direct relationships with families and planners across Delhi NCR, Mumbai, Jaipur, Udaipur, Chandigarh, and international NRI destinations.',
+    indianMarketNuance:
+      'Peak shaadi booking windows open 3–7 months ahead of November–February and April–May dates, with strong demand from Indian metros and NRI families in the UAE, UK, USA, Canada, and Europe searching for authentic Sufi nights, qawwali, and musical pheras.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Live Stage Reels & Hook Editing Strategy',
+        detail:
+          'Cutting authentic crowd reactions, Sufi drops, and intimate musical phera clips into thumb-stopping Meta Reels that filter serious families from casual viewers.',
+      },
+      {
+        step: '02',
+        heading: 'India & Multi-Country NRI Audience Splits',
+        detail:
+          'Separate campaign budgets for local metro shaadis, destination hubs like Jaipur, Udaipur, and Goa, and diaspora hubs in Dubai, London, Toronto, and US metros.',
+      },
+      {
+        step: '03',
+        heading: 'Event-Date & Budget Pre-Qualification',
+        detail:
+          'Instant Forms and mobile landing pages ask wedding date, city/country, function type (Sufi night, sangeet, cocktail, phera), and sound setup requirements before WhatsApp handoff.',
+      },
+      {
+        step: '04',
+        heading: 'Direct WhatsApp & Planner Retargeting',
+        detail:
+          'Warm retargeting keeps your full setlist, rider clarity, and testimonials in front of families and wedding planners comparing live acts during peak decision weeks.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can Meta Ads generate international and NRI wedding singer enquiries?',
+        answer:
+          'Yes. By separating ad sets by country and city corridors (such as UAE, UK, Canada, USA, and Indian destination hubs) with timezone-aware WhatsApp response flows, live acts and Sufi bands reach both domestic families and overseas destination weddings.',
+      },
+      {
+        question: 'What information should a wedding singer enquiry form collect?',
+        answer:
+          'Ask for the event date, city or country, function type (Sufi evening, sangeet, cocktail, musical phera, reception), approximate guest count, and contact preference. This saves hours answering unavailable dates or low-fit requests.',
+      },
+      {
+        question: 'Do you work with solo vocalists, Sufi acts, and multi-artist rosters?',
+        answer:
+          'Yes. Our entertainment portfolio includes live music and wedding acts such as Safaid Sufi (niche Sufi and wedding bookings with multi-country lead generation), Spiritual Melodies by Ankit, and Live Artists Club.',
+      },
+      {
+        question: 'Can you guarantee a fixed number of confirmed wedding bookings?',
+        answer:
+          'No agency can honestly guarantee confirmed bookings. Bookings depend on performance footage quality, date availability, pricing fit, sound production, and fast WhatsApp/call follow-up alongside structured Meta Ads targeting.',
+      },
+    ],
+    image: IMAGES.weddingVenue,
+    imageAlt: 'Live wedding singer and Sufi band stage setup for sangeet and musical phera bookings',
+    formDefaultService: 'Wedding Singer & Event Artist Marketing',
+    relatedLinks: [
+      { label: 'Event Artist & Singer Marketing', path: '/artist-booking-event-marketing' },
+      { label: 'Wedding Planner Marketing', path: '/wedding-planner-marketing' },
+      { label: 'Destination Wedding Marketing', path: '/destination-wedding-marketing' },
+      { label: 'Client Portfolio', path: '/clients' },
+    ],
+  },
+  'birthday-party-event-marketing': {
+    slug: 'birthday-party-event-marketing',
+    path: '/birthday-party-event-marketing',
+    title: 'Birthday Party & Private Celebration Marketing',
+    categoryLabel: 'Events · Birthdays & Private Parties',
+    accentColor: '#DB2777',
+    seoTitle: 'Birthday Party Event Marketing India | Supreme Metrix',
+    seoDescription:
+      'Generate local bookings for birthday party planners, kids play zones, private theatre surprises, anniversaries, and farmhouse parties via Meta Ads.',
+    h1Main: 'LOCAL BOOKING DEMAND FOR',
+    h1Highlight: 'BIRTHDAY & PRIVATE PARTY EVENTS.',
+    heroIntro:
+      'From kids’ first birthdays and themed play-zone packages to private theatre surprises, milestone 25th/50th celebrations, and farmhouse birthday nights—we help local event brands capture high-intent weekend enquiries within their exact delivery radius.',
+    aeoSummaryHeading: 'How do birthday party planners and celebration venues get consistent weekend bookings?',
+    aeoSummaryAnswer:
+      'Birthday party planners, kids’ activity venues, and private celebration spaces fill weekday and weekend slots using geo-targeted Instagram and Facebook Reels showcasing real decor setups, room walkthroughs, and transparent starting package tiers routed straight to WhatsApp with event-date screening.',
+    customerRealityHeading: 'Generic boosted posts reach people outside your city and budget',
+    customerRealityCopy:
+      'Parents and couples searching for a birthday venue, balloon/theme decorator, or private screening surprise usually book within 3–21 days and within a tight driving radius. Supreme Metrix (suprememetrix.com) pairs tight pin-code targeting, fast room/theme walkthrough creatives, and clear WhatsApp slot-check flows so you stop wasting spend on distant clicks.',
+    indianMarketNuance:
+      'Birthday and celebration demand clusters strongly around Friday–Sunday evenings, school holidays, and hyper-local neighbourhoods across Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, Chandigarh, Jaipur, and Tier-2 metros—where fast WhatsApp responses and transparent starting packages convert far better than vague "DM for price" posts.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Tight Pin-Code & Radius Geo-Targeting',
+        detail:
+          'Ad delivery focused only on neighbourhoods within practical travel or setup distance—separating kids’ party parents from couples booking private surprises.',
+      },
+      {
+        step: '02',
+        heading: 'Real Setup Walkthrough & Theme Reels',
+        detail:
+          'Fast visual clips covering kids’ play areas, themed balloon walls, private theatre screens, cake reveals, and farmhouse lighting setups.',
+      },
+      {
+        step: '03',
+        heading: 'Package Clarity & Slot-Check WhatsApp Flows',
+        detail:
+          'Qualification prompts capture preferred date, guest count, celebration type (kids birthday, adult party, anniversary, surprise), and starting package comfort.',
+      },
+      {
+        step: '04',
+        heading: 'Weekday Off-Peak & Milestone Retargeting',
+        detail:
+          'Dedicated retargeting offers and reminder creatives help convert profile visitors into weekday celebrations and advance milestone bookings.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Which birthday and celebration businesses benefit most from Meta Ads?',
+        answer:
+          'Kids’ birthday play zones, themed birthday party planners, balloon and backdrop decorators, private theatre celebration lounges, banquet halls, boutique cafes hosting parties, and farmhouse event venues all convert strongly when ads show real venues within a tight local radius.',
+      },
+      {
+        question: 'Why show starting package pricing or tiers in birthday party ads?',
+        answer:
+          'Sharing honest starting price cues (or guest-capacity tiers) filters out bargain-only clicks and increases the share of WhatsApp enquiries ready to confirm a date and advance deposit.',
+      },
+      {
+        question: 'Do you have experience marketing kids’ experiences and private celebration venues?',
+        answer:
+          'Yes. Our featured client portfolio includes ZigZagZoh (kids’ entertainment and family experiences) and Dazzling Screens (private screening and celebration spaces).',
+      },
+      {
+        question: 'How far in advance should birthday venues run Meta Ads?',
+        answer:
+          'Run always-on radius campaigns for rolling 1–3 week bookings, with seasonal creative refreshes ahead of school vacations, Diwali/New Year weekends, and Valentine’s or anniversary peaks.',
+      },
+    ],
+    image: IMAGES.privateTheatre,
+    imageAlt: 'Private celebration lounge and themed birthday party event venue setup',
+    formDefaultService: 'Event & Birthday Party Marketing',
+    relatedLinks: [
+      { label: 'Event Marketing Services', path: '/event-marketing' },
+      { label: 'Wedding Decorator Marketing', path: '/wedding-decorator-marketing' },
+      { label: 'Wedding Marketing', path: '/wedding-marketing' },
+      { label: 'Client Portfolio', path: '/clients' },
+    ],
+  },
+  'multi-business-growth-marketing-agency': {
+    slug: 'multi-business-growth-marketing-agency',
+    path: '/multi-business-growth-marketing-agency',
+    title: 'Growth Marketing for Multi-Business Owners & Groups',
+    categoryLabel: 'Multi-Business · Founders & SME Groups',
+    accentColor: '#1838E8',
+    seoTitle: 'Multi-Business Marketing Agency India | Supreme Metrix',
+    seoDescription:
+      'One Meta Ads & CRM partner for multi-business owners, entrepreneurs, and family business groups in India. Isolated accounts, clean tracking & clear reporting.',
+    h1Main: 'ONE GROWTH PARTNER FOR',
+    h1Highlight: 'MULTI-BUSINESS OWNERS.',
+    heroIntro:
+      'Running two, three, or more ventures across real estate, retail, events, D2C, or B2B means coordinating separate agencies wastes founder time and blurs accountability. We manage isolated ad accounts, brand-specific creatives, and unified executive reporting under one strategic roof.',
+    aeoSummaryHeading: 'How should multi-business owners manage Meta Ads across different companies?',
+    aeoSummaryAnswer:
+      'Multi-business owners should keep every venture in its own dedicated Meta ad account, Pixel/Conversion API setup, landing page, and CRM pipeline—while consolidating strategy reviews, creative standards, and weekly leadership reporting under a single trusted performance partner so founder time stays protected.',
+    customerRealityHeading: 'Juggling separate agencies per venture multiplies confusion and leaks budget',
+    customerRealityCopy:
+      'Founders and family-business groups often hire one freelancer for retail, another agency for real estate, and a third vendor for events—getting conflicting reports and overlapping pixel setups. Supreme Metrix (suprememetrix.com) assigns clean per-brand account hygiene, distinct audience funnels, and honest executive summaries focused on qualified enquiries and real sales feedback.',
+    indianMarketNuance:
+      'Indian business families and serial entrepreneurs frequently diversify across real estate, hospitality, weddings/banquets, manufacturing, clinics, and D2C brands across Tier-1 and Tier-2 cities—each requiring distinct city targeting, ticket-size qualification, and WhatsApp or CRM routing.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Clean Per-Venture Account & Data Separation',
+        detail:
+          'Every business retains 100% ownership of its own Meta Business Manager, ad account, Pixel, Conversion API, and audience history—zero cross-contamination.',
+      },
+      {
+        step: '02',
+        heading: 'Industry-Tailored Creative & Buyer Funnels',
+        detail:
+          'Real estate gets RERA-clear corridor funnels; weddings get date/budget filters; D2C gets product/offer testing; B2B gets decision-maker forms.',
+      },
+      {
+        step: '03',
+        heading: 'CRM Lead Routing by Sales Team',
+        detail:
+          'Enquiries route automatically to the right brand’s WhatsApp desk or sales manager with source tags so follow-up speed and lead feedback stay accountable.',
+      },
+      {
+        step: '04',
+        heading: 'Single Founder-Friendly Weekly Review',
+        detail:
+          'One concise executive brief across all active ventures comparing spend, qualified lead ratios, creative fatigue, and next week’s priority actions.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can one agency handle multiple businesses in different industries?',
+        answer:
+          'Yes—provided each business uses its own isolated ad account, tracking setup, creative direction, and sales routing. At Supreme Metrix, we apply our M-E-T-R-I-X framework across verticals including real estate, weddings, events, D2C fashion, wellness, and local experiences.',
+      },
+      {
+        question: 'Will my brands share the same Meta Pixel or audience data?',
+        answer:
+          'No. Mixing unrelated businesses into one Pixel confuses Meta’s optimization algorithm. Every venture receives dedicated Pixel, Conversion API, and Custom Audience architecture inside your Business Manager.',
+      },
+      {
+        question: 'How does Supreme Metrix report performance for multi-business groups?',
+        answer:
+          'Founders receive brand-by-brand breakdowns covering direct Meta spend, qualified vs unqualified enquiry ratios, creative tests, and CRM sales-stage feedback—without vanity metrics or blended guesswork.',
+      },
+      {
+        question: 'Do you promise guaranteed sales or fixed ROAS across every venture?',
+        answer:
+          'No. Each business operates with different margins, pricing, competition, and sales speed. We commit to disciplined strategy, clean tracking, honest diagnostics, and transparent ownership—never overnight guarantees.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Supreme Metrix multi-business growth marketing and Meta Ads strategy team in India',
+    formDefaultService: 'Multi-Business Performance Marketing',
+    relatedLinks: [
+      { label: 'Best Meta Ads Agency India', path: '/best-meta-ads-agency-india' },
+      { label: 'CRM & Sales Automation', path: '/services/crm-sales-automation' },
+      { label: 'Performance Marketing', path: '/performance-marketing' },
+      { label: 'Agency vs Client Responsibilities', path: '/insights/founder-insights/agency-client-responsibility-matrix-and-operating-framework' },
+    ],
+  },
+  'corporate-event-party-lead-generation': {
+    slug: 'corporate-event-party-lead-generation',
+    path: '/corporate-event-party-lead-generation',
+    title: 'Corporate Event & Private Party Lead Generation',
+    categoryLabel: 'Events · Corporate Galas & Parties',
+    accentColor: '#0F766E',
+    seoTitle: 'Corporate Event & Party Leads India | Supreme Metrix',
+    seoDescription:
+      'Generate B2B corporate event, gala night, cocktail party, conference, and annual day enquiries in India via Meta Ads, landing pages, and CRM lead qualification.',
+    h1Main: 'HIGH-INTENT LEADS FOR',
+    h1Highlight: 'CORPORATE EVENTS & GALA PARTIES.',
+    heroIntro:
+      'Event management companies, live entertainment agencies, LED/AV production houses, and luxury cocktail venues win bigger retainers when HR leads, founders, and brand managers see past stage scale clearly—before requesting a proposal.',
+    aeoSummaryHeading: 'How do corporate event agencies and gala venues generate B2B enquiries on Meta Ads?',
+    aeoSummaryAnswer:
+      'Corporate event companies generate qualified B2B enquiries by turning real event aftermovies, stage/LED production shots, and gala highlights into targeted Meta Ads reaching founders, HR/admin teams, and marketing leads across business hubs—qualified with company name, guest count, city, and event timeline before CRM follow-up.',
+    customerRealityHeading: 'Reach decision-makers planning offsites, launches, and annual galas',
+    customerRealityCopy:
+      'High-ticket corporate nights, product launches, dealer meets, and private cocktail parties are visually driven decisions—stakeholders need proof of lighting, sound, artist coordination, and crowd handling. Supreme Metrix (suprememetrix.com) pairs fast event-production showreels with B2B screening forms and rapid proposal handoffs so sales teams speak to genuine organizers.',
+    indianMarketNuance:
+      'Corporate event demand spikes heavily in Gurugram, Noida, Delhi, Mumbai, Bengaluru, Hyderabad, Pune, and Chennai around Q3–Q4 festive galas, annual days, dealer conferences, and startup offsites—where fast deck delivery via WhatsApp or email decides who gets shortlisted.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Business-Hub & Decision-Maker Targeting',
+        detail:
+          'Geo-focused campaigns around commercial hubs like Cyber City, BKC, Whitefield, HITEC City, and Baner paired with broad creative signals that attract corporate organizers.',
+      },
+      {
+        step: '02',
+        heading: 'Aftermovie, LED & Production Proof Creatives',
+        detail:
+          'Concise reels highlighting stage fabrication, crowd energy, artist management, and seamless corporate execution rather than generic stock graphics.',
+      },
+      {
+        step: '03',
+        heading: 'B2B Proposal-Ready Qualification Forms',
+        detail:
+          'Screening fields verify company name, event type (gala, conference, launch, cocktail party, offsite), approximate headcount, city, and tentative month.',
+      },
+      {
+        step: '04',
+        heading: 'WhatsApp & CRM Proposal Follow-Up Hygiene',
+        detail:
+          'Instant routing equips your sales team to send tailored capability decks quickly while tracking which ad angles lead to booked events.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can Facebook and Instagram Ads really generate corporate B2B event leads?',
+        answer:
+          'Yes. Corporate founders, HR heads, brand managers, and procurement teams actively consume video reels on Instagram and Facebook. When creative clearly frames corporate galas, conferences, or dealer meets—and forms ask for company details and guest count—Meta Ads capture strong B2B intent.',
+      },
+      {
+        question: 'What types of event companies can use this system?',
+        answer:
+          'Corporate event planners, artist management agencies, LED screen & AV production vendors, banquet & lounge venues, experiential activation firms, and private party curators.',
+      },
+      {
+        question: 'What makes a corporate event lead form convert better?',
+        answer:
+          'Keep it short yet decisive: name, work email or WhatsApp, company name, event type, expected guest count, city, and target month—followed immediately by a downloadable profile or quick callback promise.',
+      },
+      {
+        question: 'Does Supreme Metrix work with event and entertainment brands?',
+        answer:
+          'Yes. Our featured portfolio includes Swastik Entertainments, Live Artists Club, Dazzling Screens, Spiritual Melodies by Ankit, and Safaid Sufi.',
+      },
+    ],
+    image: IMAGES.weddingVenue,
+    imageAlt: 'Corporate gala night, stage lighting, and private party event production showcase',
+    formDefaultService: 'Corporate Event & Party Lead Generation',
+    relatedLinks: [
+      { label: 'Event Marketing Services', path: '/event-marketing' },
+      { label: 'Event Artist & Singer Marketing', path: '/artist-booking-event-marketing' },
+      { label: 'Birthday & Private Party Marketing', path: '/birthday-party-event-marketing' },
+      { label: 'Client Portfolio', path: '/clients' },
+    ],
+  },
   ...TIER_2_CITY_PAGES,
 };
 
