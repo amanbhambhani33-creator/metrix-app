@@ -1,4 +1,5 @@
 import express, { Request, Response } from 'express';
+import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -31,6 +32,13 @@ const VALID_SERVICES = new Set([
   'Lead Generation',
   'Real Estate Marketing',
   'Event & Wedding Marketing',
+  'Wedding Singer & Event Artist Marketing',
+  'Event & Birthday Party Marketing',
+  'Corporate Event & Party Lead Generation',
+  'Multi-Business Performance Marketing',
+  'Education & School Admission Marketing',
+  'Gym & Fitness Lead Generation',
+  'Clinic & Healthcare Marketing',
   'Private Theatre Marketing',
   'B2B & B2C Marketing',
   'D2C & E-commerce Growth',
@@ -43,7 +51,16 @@ const VALID_SERVICES = new Set([
 ]);
 
 // Bounded in-memory log of recent enquiries for runtime continuity without leaking PII
-const recentEnquiries: Array<{ id: string; receivedAt: string; service: string; city: string }> = [];
+const recentEnquiries: Array<{
+  id: string;
+  receivedAt: string;
+  service: string;
+  city: string;
+  sourcePagePath?: string;
+  landingPagePath?: string;
+  utmSource?: string;
+  eventId?: string;
+}> = [];
 
 function sanitizeString(value: unknown, maxLength: number): string {
   if (typeof value !== 'string') return '';
@@ -114,12 +131,25 @@ async function startServer() {
       message,
     };
 
+    const rawAttr =
+      body.attribution && typeof body.attribution === 'object'
+        ? (body.attribution as Record<string, unknown>)
+        : {};
+    const eventId = sanitizeString(body.eventId, 80);
+    const sourcePagePath = sanitizeString(rawAttr.source_page_path, 200);
+    const landingPagePath = sanitizeString(rawAttr.landing_page_path, 200);
+    const utmSource = sanitizeString(rawAttr.utm_source, 100);
+
     const referenceId = `SA-${Date.now().toString(36).toUpperCase()}`;
     recentEnquiries.unshift({
       id: referenceId,
       receivedAt: new Date().toISOString(),
       service: enquiry.service,
       city: enquiry.city,
+      sourcePagePath,
+      landingPagePath,
+      utmSource,
+      eventId,
     });
     if (recentEnquiries.length > 100) {
       recentEnquiries.pop();
@@ -128,6 +158,46 @@ async function startServer() {
     const whatsappSummary = encodeURIComponent(
       `Hello Supreme Metrix, I just submitted an enquiry (${referenceId}).\nName: ${enquiry.name}\nBusiness: ${enquiry.businessName}\nCity: ${enquiry.city}\nFocus: ${enquiry.service}${enquiry.monthlyBudget ? `\nMonthly Ad Spend: ${enquiry.monthlyBudget}` : ''}`
     );
+
+    const capiPixelId = process.env.META_PIXEL_ID?.trim();
+    const capiToken = process.env.META_CAPI_ACCESS_TOKEN?.trim();
+    if (capiPixelId && capiToken && eventId) {
+      const normalizedDigits = enquiry.phone.replace(/[^\d]/g, '');
+      const e164Phone = normalizedDigits.length === 10 ? `91${normalizedDigits}` : normalizedDigits;
+      const hashedPhone = crypto.createHash('sha256').update(e164Phone).digest('hex');
+      const hashedCity = crypto.createHash('sha256').update(enquiry.city.trim().toLowerCase()).digest('hex');
+      const eventSourceUrl = sourcePagePath
+        ? `${getSiteBase(req)}${sourcePagePath.startsWith('/') ? sourcePagePath : `/${sourcePagePath}`}`
+        : `${getSiteBase(req)}/contact`;
+      void fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(capiPixelId)}/events`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          data: [
+            {
+              event_name: 'Lead',
+              event_time: Math.floor(Date.now() / 1000),
+              event_id: eventId,
+              action_source: 'website',
+              event_source_url: eventSourceUrl,
+              user_data: {
+                ph: [hashedPhone],
+                ct: [hashedCity],
+                client_ip_address: req.ip || undefined,
+                client_user_agent: req.get('user-agent') || undefined,
+              },
+              custom_data: {
+                content_name: enquiry.service,
+                currency: 'INR',
+              },
+            },
+          ],
+          access_token: capiToken,
+        }),
+      }).catch(() => {
+        // Non-blocking: never delay or fail enquiry response if Meta Graph API is unreachable
+      });
+    }
 
     res.status(201).json({
       ok: true,
@@ -140,6 +210,25 @@ async function startServer() {
   const routeMeta = applyBackendSeoMiddleware(app, __dirname);
 
   if (!isProduction) {
+    app.use((req: Request, res: Response, next) => {
+      if (
+        req.path.startsWith('/node_modules/.vite/') ||
+        req.path.startsWith('/src/') ||
+        req.path.startsWith('/@vite/') ||
+        req.path.startsWith('/@id/')
+      ) {
+        const origSetHeader = res.setHeader.bind(res);
+        res.setHeader = function patchedSetHeader(name: string, value: number | string | readonly string[]) {
+          if (name.toLowerCase() === 'cache-control') {
+            return origSetHeader('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+          }
+          return origSetHeader(name, value);
+        };
+        origSetHeader('Cache-Control', 'no-store, no-cache, must-revalidate, max-age=0');
+      }
+      next();
+    });
+
     const { createServer: createViteServer } = await import('vite');
     const vite = await createViteServer({
       server: { middlewareMode: true },

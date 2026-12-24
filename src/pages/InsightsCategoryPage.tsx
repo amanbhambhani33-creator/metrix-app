@@ -28,11 +28,7 @@ export default function InsightsCategoryPage() {
         name: `${category.name} — Growth Intelligence`,
         url: `${SITE_URL}${category.path}`,
         description: category.seoDescription,
-        publisher: {
-          '@type': 'Organization',
-          name: 'Supreme Metrix',
-          url: SITE_URL,
-        },
+        publisher: { '@id': `${SITE_URL}/#organization` },
       },
       {
         '@type': 'BreadcrumbList',

@@ -61,8 +61,8 @@ export const INSIGHT_CATEGORIES: InsightCategory[] = [
     bannerQuote: 'Original Editorial Creative Breakdowns',
     bannerSubtext:
       'Each breakdown illustrates strategy principles using original hypothetical campaign examples—never third-party private ad accounts.',
-    relatedServicePath: '/meta-ads-services',
-    relatedServiceLabel: 'Explore Meta Ads Execution',
+    relatedServicePath: '/services/meta-ads',
+    relatedServiceLabel: 'Explore Meta Ads Services',
   },
   {
     slug: 'business-growth',

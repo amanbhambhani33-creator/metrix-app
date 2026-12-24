@@ -27,6 +27,11 @@ import {
   buildWhatsAppUrl,
   type WorkCategory,
 } from '../data/siteData';
+import {
+  trackConsultationRequest,
+  trackCtaClick,
+  trackWhatsAppClick,
+} from '../lib/analytics';
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -790,9 +795,16 @@ export default function HomePage() {
                 systems.
               </p>
 
+              <p className="mt-3 max-w-xl border-l-2 border-[#1838E8]/35 pl-3 text-xs leading-relaxed text-[#596579]">
+                <strong className="font-semibold text-[#101D35]">What assurance means:</strong> a
+                verified qualification process (city filtering, intent screening, Pixel/CAPI
+                tracking, and CRM routing)—never a promise of guaranteed sales, CPL, or ROAS.
+              </p>
+
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center sm:gap-3.5">
                 <Link
                   to="/contact"
+                  onClick={() => trackConsultationRequest('homepage_hero', 'Complete Growth System')}
                   className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2.5 rounded-full bg-[#1838E8] px-7 py-3.5 text-sm font-bold uppercase tracking-wide text-white transition-colors duration-150 hover:bg-[#101D35] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1838E8]"
                 >
                   <span>LET&apos;S TALK GROWTH</span>
@@ -801,11 +813,31 @@ export default function HomePage() {
 
                 <Link
                   to="/work"
+                  onClick={() => trackCtaClick('EXPLORE OUR WORK', '/work', 'homepage_hero')}
                   className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-[#202431] bg-white px-6 py-3.5 text-sm font-bold uppercase tracking-wide text-[#202431] transition-colors duration-150 hover:border-[#FF6548] hover:bg-[#FF6548] hover:text-white"
                 >
                   <span>EXPLORE OUR WORK</span>
                   <ArrowUpRight className="h-4 w-4" aria-hidden="true" />
                 </Link>
+              </div>
+
+              <div className="mt-7 grid max-w-xl grid-cols-1 gap-3 border-t border-[#E5EAF2] pt-5 sm:grid-cols-2">
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#1838E8]">
+                    What We Control
+                  </p>
+                  <p className="mt-1 text-xs leading-relaxed text-[#596579]">
+                    Targeting, creative testing, Pixel + CAPI accuracy, pre-qualification forms, and CRM handoff.
+                  </p>
+                </div>
+                <div>
+                  <p className="text-[11px] font-bold uppercase tracking-[0.12em] text-[#101D35]">
+                    What Your Team Controls
+                  </p>
+                  <p className="mt-1 text-xs leading-relaxed text-[#596579]">
+                    Pricing, offer fit, speed of follow-up after handoff, sales closing rate, and fulfilment.
+                  </p>
+                </div>
               </div>
             </div>
 
@@ -948,14 +980,19 @@ export default function HomePage() {
                     : 'min-h-[200px] sm:min-h-[240px] lg:min-h-[260px]'
                 }`}
               >
-                <img
-                  src={ind.image}
-                  alt={ind.imageAlt}
-                  referrerPolicy="no-referrer"
-                  loading="lazy"
-                  decoding="async"
-                  className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
-                />
+                <picture>
+                  {ind.image.endsWith('.jpg') && (
+                    <source srcSet={ind.image.replace(/\.jpg$/, '.webp')} type="image/webp" />
+                  )}
+                  <img
+                    src={ind.image}
+                    alt={ind.imageAlt}
+                    referrerPolicy="no-referrer"
+                    loading="lazy"
+                    decoding="async"
+                    className="absolute inset-0 h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
+                  />
+                </picture>
                 {/* Measured Scrim for WCAG AA Contrast */}
                 <div className="absolute inset-0 bg-gradient-to-t from-[#101D35]/95 via-[#101D35]/45 to-transparent" />
 
@@ -2012,6 +2049,7 @@ export default function HomePage() {
               <div className="flex flex-col gap-3 sm:flex-row lg:col-span-5 lg:justify-end">
                 <Link
                   to="/contact"
+                  onClick={() => trackConsultationRequest('homepage_closing_cta', 'Complete Growth System')}
                   className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2 rounded-full bg-[#A5E65A] px-8 py-3.5 text-sm font-extrabold uppercase tracking-wide text-[#101D35] transition-colors hover:bg-[#95d64a] whitespace-nowrap"
                 >
                   <span>LET&apos;S TALK</span>
@@ -2021,6 +2059,7 @@ export default function HomePage() {
                   href={buildWhatsAppUrl()}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick('homepage_closing_cta')}
                   className="inline-flex min-h-[52px] w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-white/25 bg-white/10 px-6 py-3.5 text-sm font-semibold text-white backdrop-blur-sm transition-colors hover:bg-white/20 whitespace-nowrap"
                 >
                   <MessageCircle className="h-4 w-4 text-[#A5E65A]" aria-hidden="true" />

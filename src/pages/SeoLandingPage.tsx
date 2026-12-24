@@ -9,7 +9,7 @@ import ContactForm from '../components/ContactForm';
 import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import type { SeoLandingPageContent } from '../data/seoLandingPages';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
-import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
+import { trackConsultationRequest, trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
 
 interface SeoLandingPageProps {
   page: SeoLandingPageContent;
@@ -148,6 +148,7 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                 <a
                   href="#consultation-form"
+                  onClick={() => trackConsultationRequest(`seo_${page.slug}`, page.title)}
                   className="inline-flex min-h-[50px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3 text-xs font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-90"
                   style={{ backgroundColor: page.accentColor }}
                 >
@@ -286,6 +287,40 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           </div>
         </div>
       </RevealSection>
+
+      {page.localContextSections && page.localContextSections.length > 0 && (
+        <RevealSection className="border-t border-[#E5EAF2] bg-white py-14 sm:py-16">
+          <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+            <div className="max-w-3xl" data-reveal>
+              <p
+                className="text-xs font-bold uppercase tracking-[0.14em] sm:text-sm"
+                style={{ color: page.accentColor }}
+              >
+                Practical Context &amp; Execution Notes
+              </p>
+              <h2 className="type-h2 mt-3 text-[#202431]">
+                What shapes performance for{' '}
+                <span className="highlight-lime inline-block text-[#101D35]">{page.title}.</span>
+              </h2>
+            </div>
+
+            <div className="mt-8 grid grid-cols-1 gap-6 lg:grid-cols-3">
+              {page.localContextSections.map((section) => (
+                <div
+                  key={section.heading}
+                  data-reveal
+                  className="rounded-2xl border border-[#E5EAF2] bg-[#F5F8FC]/65 p-7"
+                >
+                  <h3 className="font-heading text-lg font-bold leading-snug text-[#202431]">
+                    {section.heading}
+                  </h3>
+                  <p className="mt-3 text-[15px] leading-relaxed text-[#596579]">{section.copy}</p>
+                </div>
+              ))}
+            </div>
+          </div>
+        </RevealSection>
+      )}
 
       {/* AEO Questions & Internal Cross-Links */}
       <RevealSection className="bg-[#F5F8FC] py-16 sm:py-20">

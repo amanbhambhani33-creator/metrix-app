@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
-import { ArrowRight, Check, ChevronDown, MessageCircle } from 'lucide-react';
+import { ArrowRight, Check, ChevronDown, Clock, MessageCircle, X } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
@@ -8,6 +8,7 @@ import ContactForm from '../components/ContactForm';
 import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
 import { SERVICE_PAGES } from '../data/servicePages';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
+import { trackConsultationRequest, trackWhatsAppClick } from '../lib/analytics';
 
 const CATEGORY_ACCENT: Record<string, string> = {
   'Performance Advertising': '#1838E8',
@@ -106,6 +107,7 @@ export default function ServiceDetailPage() {
               <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap sm:items-center">
                 <Link
                   to="/contact"
+                  onClick={() => trackConsultationRequest(`service_hero_${service.slug}`, service.title)}
                   className="inline-flex min-h-[50px] w-full sm:w-auto items-center justify-center gap-2 rounded-full px-7 py-3 text-sm font-bold uppercase tracking-wide text-white transition-opacity hover:opacity-90"
                   style={{ backgroundColor: accent }}
                 >
@@ -118,6 +120,7 @@ export default function ServiceDetailPage() {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
+                  onClick={() => trackWhatsAppClick(`service_hero_${service.slug}`)}
                   className="inline-flex min-h-[50px] w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-[#202431] bg-white px-5 py-3 text-sm font-bold text-[#202431] hover:bg-[#F5F8FC]"
                 >
                   <MessageCircle className="h-4 w-4 text-[#1838E8]" aria-hidden="true" />
@@ -186,6 +189,64 @@ export default function ServiceDetailPage() {
                   </li>
                 ))}
               </ul>
+            </div>
+          </div>
+
+          <div className="mt-6 grid grid-cols-1 gap-6 lg:grid-cols-12" data-reveal>
+            <div className="rounded-2xl border border-[#E5EAF2] bg-white p-6 sm:p-8 lg:col-span-6">
+              <p className="text-xs font-bold uppercase tracking-wider text-[#FF6548]">
+                Honest Fit Check
+              </p>
+              <h3 className="mt-2 font-heading text-lg font-bold text-[#202431]">
+                Who this service is not for
+              </h3>
+              <ul className="mt-4 space-y-2.5 text-sm leading-relaxed text-[#596579]">
+                <li className="flex items-start gap-2.5">
+                  <X className="mt-0.5 h-4 w-4 shrink-0 text-[#FF6548]" aria-hidden="true" />
+                  <span>Businesses expecting guaranteed overnight sales, fixed CPL, or instant ROAS promises.</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <X className="mt-0.5 h-4 w-4 shrink-0 text-[#FF6548]" aria-hidden="true" />
+                  <span>Teams without a dedicated person or WhatsApp workflow to follow up on enquiries promptly.</span>
+                </li>
+                <li className="flex items-start gap-2.5">
+                  <X className="mt-0.5 h-4 w-4 shrink-0 text-[#FF6548]" aria-hidden="true" />
+                  <span>One-week experiments with insufficient testing budget to let ad platforms gather clean signals.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="rounded-2xl border border-[#E5EAF2] bg-white p-6 sm:p-8 lg:col-span-6">
+              <p
+                className="flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider"
+                style={{ color: accent }}
+              >
+                <Clock className="h-3.5 w-3.5" aria-hidden="true" />
+                <span>Realistic Expectations</span>
+              </p>
+              <h3 className="mt-2 font-heading text-lg font-bold text-[#202431]">
+                How the first 90 days typically unfold
+              </h3>
+              <dl className="mt-4 grid grid-cols-1 gap-3 text-sm sm:grid-cols-3">
+                <div className="rounded-xl bg-[#F5F8FC] p-3.5">
+                  <dt className="font-bold text-[#101D35]">Weeks 1–2</dt>
+                  <dd className="mt-1 text-xs leading-relaxed text-[#596579]">
+                    Tracking setup, Pixel/CAPI hygiene, offer framing, and launch tests.
+                  </dd>
+                </div>
+                <div className="rounded-xl bg-[#F5F8FC] p-3.5">
+                  <dt className="font-bold text-[#101D35]">Weeks 3–4</dt>
+                  <dd className="mt-1 text-xs leading-relaxed text-[#596579]">
+                    Lead-quality review, creative pruning, and audience signal tuning.
+                  </dd>
+                </div>
+                <div className="rounded-xl bg-[#F5F8FC] p-3.5">
+                  <dt className="font-bold text-[#101D35]">Months 2–3</dt>
+                  <dd className="mt-1 text-xs leading-relaxed text-[#596579]">
+                    Scaling winning angles aligned with real CRM sales feedback.
+                  </dd>
+                </div>
+              </dl>
             </div>
           </div>
         </div>

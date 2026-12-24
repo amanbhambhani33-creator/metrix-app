@@ -1,8 +1,11 @@
 import fs from 'fs';
 import path from 'path';
 import zlib from 'zlib';
+import { fileURLToPath } from 'url';
 import { attachGrowthEngine } from './server-growth-engine.mjs';
 import { attachSeoDashboardApi } from './server-seo-dashboard.mjs';
+
+const MODULE_DIR = path.dirname(fileURLToPath(import.meta.url));
 
 const NOINDEX_ROUTES = new Set(['/seo-dashboard']);
 const COMPRESSIBLE_CT_RE = /^(?:text\/|application\/(?:json|xml|rss\+xml|javascript))/i;
@@ -152,12 +155,56 @@ export function loadRouteMeta(rootDir) {
   return {};
 }
 
+let cachedSsrContent = null;
+let cachedSsrContentRoot = '';
+
+function loadSsrContent(rootDir) {
+  const resolved = rootDir || MODULE_DIR;
+  if (cachedSsrContent && cachedSsrContentRoot === resolved) return cachedSsrContent;
+  const publicPath = path.resolve(resolved, 'public', 'ssr-content.json');
+  const distPath = path.resolve(resolved, 'dist', 'ssr-content.json');
+  try {
+    const active = fs.existsSync(publicPath) ? publicPath : distPath;
+    if (fs.existsSync(active)) {
+      cachedSsrContent = JSON.parse(fs.readFileSync(active, 'utf8'));
+      cachedSsrContentRoot = resolved;
+      return cachedSsrContent;
+    }
+  } catch {
+    // Graceful fallback to lightweight summary shell
+  }
+  return {};
+}
+
+function isPreviewOrLocalHost(value) {
+  if (!value) return true;
+  const h = value.toLowerCase();
+  return (
+    h.includes('localhost') ||
+    h.includes('127.0.0.1') ||
+    h.includes('0.0.0.0') ||
+    h.includes('supremefinal.vercel.app') ||
+    h.includes('.run.app')
+  );
+}
+
 /**
  * @param {import('express').Request} [req]
  * @returns {string}
  */
 export function getSiteBase(req) {
+  const isProd = process.env.NODE_ENV === 'production';
   const configured = process.env.APP_URL?.trim();
+
+  if (configured && !isPreviewOrLocalHost(configured)) {
+    return configured.replace(/\/+$/, '');
+  }
+
+  if (isProd) {
+    // Never emit staging/preview canonicals in production
+    return 'https://suprememetrix.com';
+  }
+
   if (req) {
     const rawHost = (req.get('x-forwarded-host') || req.get('host') || '').split(',')[0].trim();
     if (
@@ -702,14 +749,17 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     enriched = enriched.replace(/https:\/\/suprememetrix\.com/g, siteBase);
   }
   enriched = enriched.replace(/https:\/\/supremefinal\.vercel\.app/g, siteBase);
+  const ssrContentMap = loadSsrContent(MODULE_DIR);
+  const richSsr = ssrContentMap[cleanPath];
   const ssrHeading =
-    cleanPath === '/'
+    richSsr?.h1 ||
+    (cleanPath === '/'
       ? 'We Are a Lead Generation Company — With Assurance of Qualified Leads.'
-      : meta.title.split('|')[0].trim();
+      : meta.title.split('|')[0].trim());
   const ssrBreadcrumbs = breadcrumbItems
     .map((b) => `<a href="${escapeHtmlAttr(b.item.replace(siteBase, '') || '/')}">${escapeHtmlAttr(b.name)}</a>`)
     .join(' / ');
-  const ssrLinks = [
+  const fallbackLinks = [
     ['/services', 'Services'],
     ['/meta-ads-agency', 'Meta Ads Agency'],
     ['/best-meta-ads-agency-india', 'Best Meta Ads Agency Guide'],
@@ -723,10 +773,47 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     ['/insights', 'Growth Intelligence'],
     ['/clients', 'Clients'],
     ['/contact', 'Contact'],
-  ]
-    .map(([href, text]) => `<a href="${href}">${escapeHtmlAttr(text)}</a>`)
+  ];
+  const ssrLinks = (
+    richSsr?.links && richSsr.links.length > 0
+      ? richSsr.links.map((l) => [l.href, l.label])
+      : fallbackLinks
+  )
+    .map(([href, text]) => `<a href="${escapeHtmlAttr(href)}">${escapeHtmlAttr(text)}</a>`)
     .join(' · ');
-  const ssrBodyHtml = `<div id="root"><main style="max-width:960px;margin:0 auto;padding:24px;font-family:Inter,system-ui,sans-serif;color:#101D35;"><nav aria-label="Breadcrumb">${ssrBreadcrumbs}</nav><h1>${escapeHtmlAttr(ssrHeading)}</h1><p>${safeDesc}</p><p>Supreme Metrix — Turn Clicks Into Customers. We Know Your Customer. Process-backed Meta Ads, Conversion API tracking, landing pages, and CRM sales follow-up across India (+91 9667173693).</p><nav aria-label="Site Index">${ssrLinks}</nav></main></div>`;
+
+  let richBodyHtml = '';
+  if (richSsr) {
+    const kickerHtml = richSsr.kicker
+      ? `<p><strong>${escapeHtmlAttr(richSsr.kicker)}</strong></p>`
+      : '';
+    const sectionsHtml = (richSsr.sections || [])
+      .map((sec) => {
+        const paras = (sec.paragraphs || [])
+          .map((p) => `<p>${escapeHtmlAttr(p)}</p>`)
+          .join('');
+        const bullets =
+          sec.bullets && sec.bullets.length > 0
+            ? `<ul>${sec.bullets.map((b) => `<li>${escapeHtmlAttr(b)}</li>`).join('')}</ul>`
+            : '';
+        return `<section><h2>${escapeHtmlAttr(sec.heading)}</h2>${paras}${bullets}</section>`;
+      })
+      .join('');
+    const faqsHtml =
+      richSsr.faqs && richSsr.faqs.length > 0
+        ? `<section><h2>Frequently Asked Questions</h2><dl>${richSsr.faqs
+            .map(
+              (f) =>
+                `<dt><strong>${escapeHtmlAttr(f.question)}</strong></dt><dd>${escapeHtmlAttr(f.answer)}</dd>`
+            )
+            .join('')}</dl></section>`
+        : '';
+    richBodyHtml = `${kickerHtml}<p>${escapeHtmlAttr(richSsr.lead)}</p>${sectionsHtml}${faqsHtml}`;
+  } else {
+    richBodyHtml = `<p>${safeDesc}</p><p>Supreme Metrix — Turn Clicks Into Customers. We Know Your Customer. Process-backed Meta Ads, Conversion API tracking, landing pages, and CRM sales follow-up across India (+91 9667173693).</p>`;
+  }
+
+  const ssrBodyHtml = `<div id="root"><main style="max-width:960px;margin:0 auto;padding:24px;font-family:Inter,system-ui,sans-serif;color:#101D35;"><nav aria-label="Breadcrumb">${ssrBreadcrumbs}</nav><h1>${escapeHtmlAttr(ssrHeading)}</h1>${richBodyHtml}<nav aria-label="Related Pages">${ssrLinks}</nav></main></div>`;
 
   enriched = enriched.replace('<div id="root"></div>', ssrBodyHtml);
   enriched = enriched.replace('</head>', `    ${extraHeadTags}\n  </head>`);

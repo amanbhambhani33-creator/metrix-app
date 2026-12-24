@@ -84,6 +84,9 @@ Supreme Metrix builds exclusive, first-party property enquiry pipelines outside 
 - **Multi-Business Owners & SME Groups** (`/multi-business-growth-marketing-agency`): One Meta Ads & CRM partner managing isolated per-brand ad accounts, clean Pixel/Conversion API separation, sales-team routing, and executive founder reporting across multiple ventures.
 - **Wedding Decorators & Stage Production** (`/wedding-decorator-marketing`): Function-wise (Haldi, Sangeet, Mandap, Reception) portfolio showcases filtering luxury set production from small party requests.
 - **Marriage Bureaus & Matchmaking** (`/marriage-bureau-marketing`): Dignified, privacy-respecting family & self-registered professional lead pipelines with discreet qualification and counselor CRM scheduling.
+- **Schools & Coaching Admissions** (`/school-admission-lead-generation`): Seasonal K-12, preschool, and coaching institute admission funnels using 3–8 km bus-route/catchment targeting, grade/session screening, campus-tour bookings, and WhatsApp counsellor reminders.
+- **Gyms, Pilates & Fitness Studios** (`/gym-fitness-lead-generation`): Hyper-local 3–5 km pin-drop Meta Ads, real floor/trainer Reels, trial-pass qualification, and automated WhatsApp no-show reduction (policy-safe, no body-shaming or unrealistic before/after claims).
+- **Clinics & Healthcare Practices** (`/clinic-healthcare-marketing`): Meta Personal Health & ASCI-compliant awareness and appointment funnels for dental, dermatology, physiotherapy, and wellness clinics with privacy-mindful tracking hygiene.
 
 ## 5. Featured Client Portfolio (`/clients`)
 Real client examples featured on the portfolio board (without fabricated ROAS/CPL stats):

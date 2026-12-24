@@ -130,11 +130,7 @@ export default function MetaAdsUpdatesPage() {
         inLanguage: 'en-IN',
         description:
           'Verified Meta Ads Manager, Business Suite, Advantage+, Lead Ads, WhatsApp, CAPI, and Indian ASCI advertising policy updates explained for Indian businesses.',
-        publisher: {
-          '@type': 'Organization',
-          name: 'Supreme Metrix',
-          url: SITE_URL,
-        },
+        publisher: { '@id': `${SITE_URL}/#organization` },
       },
       {
         '@type': 'BreadcrumbList',

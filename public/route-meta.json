@@ -1,159 +1,75 @@
 {
   "/": {
     "title": "Lead Generation & Meta Ads Company India | Supreme Metrix",
-    "description": "Supreme Metrix is a lead generation company in India built for assured, pre-qualified Meta Ads enquiries across Tier-1 and Tier-2 cities with CRM tracking."
+    "description": "Supreme Metrix is a Meta Ads & lead generation agency in India built on process-backed lead screening, tracking, and CRM systems across Tier-1 & Tier-2 cities."
   },
-  "/clients": {
-    "title": "Clients & Industries Showcase | Supreme Metrix",
-    "description": "Explore brands Supreme Metrix partners with across Fashion, Weddings, Entertainment, Kids Experiences, Wellness, and D2C—plus our Real Estate market showcase."
-  },
-  "/real-estate-leads": {
-    "title": "Real Estate Leads India | Supreme Metrix",
-    "description": "Skip shared portals. Get exclusive new-project homebuyer leads across Delhi NCR, Mumbai, Bengaluru & Pune with Meta Ads, RERA-clear pages & CRM sync."
-  },
-  "/bangalore-real-estate-leads": {
-    "title": "Bangalore Real Estate Leads | Supreme Metrix",
-    "description": "Turn ad clicks into Bengaluru site visits. Exclusive property leads across Whitefield, Sarjapur Road, ORR & North Bangalore with Meta Ads & CRM."
-  },
-  "/delhi-ncr-real-estate-leads": {
-    "title": "Delhi NCR Real Estate Leads | Supreme Metrix",
-    "description": "Stop chasing junk NCR calls. Exclusive buyer leads across Golf Course Road, Dwarka Expressway, Noida & South Delhi with Meta Ads & WhatsApp CRM."
-  },
-  "/mumbai-real-estate-leads": {
-    "title": "Mumbai Real Estate Leads | Supreme Metrix",
-    "description": "Exclusive homebuyer enquiries for Mumbai, Thane & Navi Mumbai launches and redevelopment projects—MahaRERA-clear Meta Ads & instant CRM routing."
-  },
-  "/hyderabad-real-estate-leads": {
-    "title": "Hyderabad Real Estate Leads | Supreme Metrix",
-    "description": "Exclusive villa & high-rise buyer leads across Kokapet, Financial District, Gachibowli, Tellapur & ORR with targeted Meta Ads & CRM follow-ups."
-  },
-  "/pune-real-estate-leads": {
-    "title": "Pune Real Estate Leads | Supreme Metrix",
-    "description": "Exclusive residential buyer leads across Hinjewadi, Baner-Balewadi, Kharadi & Wakad. Pre-qualified Meta Ads & WhatsApp CRM built for site visits."
-  },
-  "/chennai-real-estate-leads": {
-    "title": "Chennai Real Estate Leads | Supreme Metrix",
-    "description": "Qualified Chennai property leads for CMDA/TNRERA apartments & villa plots across OMR, ECR, Porur & Anna Nagar via exclusive Meta Ads & CRM."
-  },
-  "/kolkata-real-estate-leads": {
-    "title": "Kolkata Real Estate Leads | Supreme Metrix",
-    "description": "Exclusive residential buyer leads across New Town Rajarhat, EM Bypass, Salt Lake & South Kolkata with corridor-specific Meta Ads & CRM routing."
+  "/about": {
+    "title": "About Supreme Metrix — M-E-T-R-I-X Growth System",
+    "description": "Meet Supreme Metrix: how our Market, Engage, Target, Retain, Influence, and eXpand framework helps Indian businesses turn ad clicks into loyal customers."
   },
   "/ahmedabad-real-estate-leads": {
     "title": "Ahmedabad Real Estate Leads | Supreme Metrix",
     "description": "Exclusive Ahmedabad property enquiries across SG Highway, Sindhu Bhavan Road, Bopal & GIFT City with budget-screened Meta Ads & CRM sync."
   },
-  "/digital-marketing-agency-delhi-ncr": {
-    "title": "Meta Ads & Digital Agency Delhi NCR | Supreme Metrix",
-    "description": "Best Meta Ads & digital marketing agency serving Delhi, Gurugram, Noida & Greater Noida for real estate, weddings, events, B2B, and D2C leads."
+  "/artist-booking-event-marketing": {
+    "title": "Live Show & Event Promoter Ads India | Supreme Metrix",
+    "description": "Sell concert tickets and fill live event venues across India with targeted Meta Ads for event organisers, promoters, and show production teams."
   },
-  "/digital-marketing-agency-delhi": {
-    "title": "Meta Ads Agency in Delhi — Leads & Growth | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Delhi serving South, West, North & Central Delhi for retail, weddings, real estate, clinics & D2C brands."
+  "/bangalore-real-estate-leads": {
+    "title": "Bangalore Real Estate Leads | Supreme Metrix",
+    "description": "Turn ad clicks into Bengaluru site visits. Exclusive property leads across Whitefield, Sarjapur Road, ORR & North Bangalore with Meta Ads & CRM."
   },
-  "/digital-marketing-agency-noida": {
-    "title": "Meta Ads Agency in Noida — Leads & Growth | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Noida & Greater Noida across Sector 18, 62, 132 & Expressway for towers, SaaS, clinics & D2C growth."
+  "/best-meta-ads-agency-india": {
+    "title": "How to Choose a Meta Ads Agency India | Supreme Metrix",
+    "description": "Buyer checklist for choosing a Meta Ads agency in India across metros & Tier-2 cities: ad ownership, CAPI tracking, creative testing & CRM reporting."
   },
-  "/digital-marketing-agency-gurugram": {
-    "title": "Meta Ads Agency in Gurugram — Growth | Supreme Metrix",
-    "description": "Meta Ads & performance agency in Gurugram across Golf Course Road, Cyber City, SPR & Dwarka Expressway for real estate, B2B & luxury brands."
+  "/birthday-party-event-marketing": {
+    "title": "Birthday Party Event Marketing India | Supreme Metrix",
+    "description": "Generate local bookings for birthday party planners, kids play zones, private theatre surprises, anniversaries, and farmhouse parties via Meta Ads."
   },
-  "/digital-marketing-agency-punjab": {
-    "title": "Meta Ads Agency in Punjab — Multi-City | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency across Punjab: Chandigarh, Mohali, Ludhiana, Jalandhar & Amritsar for weddings, B2B & property leads."
+  "/chennai-real-estate-leads": {
+    "title": "Chennai Real Estate Leads | Supreme Metrix",
+    "description": "Qualified Chennai property leads for CMDA/TNRERA apartments & villa plots across OMR, ECR, Porur & Anna Nagar via exclusive Meta Ads & CRM."
   },
-  "/digital-marketing-agency-chandigarh": {
-    "title": "Meta Ads Agency in Chandigarh & Tricity | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency for Chandigarh, Mohali & Tricity serving Zirakpur real estate, marriage bureaus, bridal retail & B2B."
+  "/choosing-a-real-estate-marketing-agency": {
+    "title": "Choose a Real Estate Agency India | Supreme Metrix",
+    "description": "Checklist for Indian builders comparing real estate marketing agencies: lead ownership, Meta Ads setup, CRM sync, and transparent ad billing."
   },
-  "/digital-marketing-agency-ludhiana": {
-    "title": "Meta Ads Agency in Ludhiana — Growth | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Ludhiana for Sarabha Nagar showrooms, knitwear/textile B2B, big fat weddings & real estate leads."
+  "/clients": {
+    "title": "Clients & Industries Showcase | Supreme Metrix",
+    "description": "Explore brands Supreme Metrix partners with across Fashion, Weddings, Entertainment, Kids Experiences, Wellness, and D2C—plus our Real Estate market showcase."
   },
-  "/digital-marketing-agency-jalandhar": {
-    "title": "Meta Ads Agency in Jalandhar — Growth | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Jalandhar for Model Town retail, sports/surgical B2B, marriage bureaus, weddings & real estate leads."
+  "/contact": {
+    "title": "Contact Supreme Metrix — Let's Talk Growth",
+    "description": "Contact Supreme Metrix on WhatsApp (+91 9667173693) or our enquiry form to discuss Meta Ads, lead generation, conversion websites, and CRM sales systems."
   },
-  "/digital-marketing-agency-amritsar": {
-    "title": "Meta Ads Agency in Amritsar — Growth | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Amritsar serving Ranjit Avenue & Mall Road for heritage weddings, hospitality, jewellery & property."
+  "/cookie-policy": {
+    "title": "Cookie Policy | Supreme Metrix",
+    "description": "Understand how Supreme Metrix uses essential, analytics, and advertising measurement cookies, and how you can manage cookie settings in your browser."
   },
-  "/digital-marketing-agency-mumbai": {
-    "title": "Meta Ads Agency in Mumbai — Leads & D2C | Supreme Metrix",
-    "description": "Best Meta Ads & digital marketing agency in Mumbai, Thane & Navi Mumbai for D2C brands, real estate launches, weddings, and B2B leads."
+  "/corporate-event-party-lead-generation": {
+    "title": "Corporate Event & Party Leads India | Supreme Metrix",
+    "description": "Generate B2B corporate event, gala night, cocktail party, conference, and annual day enquiries in India via Meta Ads, landing pages, and CRM lead qualification."
   },
-  "/digital-marketing-agency-bangalore": {
-    "title": "Meta Ads Agency in Bengaluru — Growth | Supreme Metrix",
-    "description": "Best Meta Ads & digital marketing agency for Bengaluru SaaS, D2C, real estate & lifestyle brands across Indiranagar, Koramangala & Whitefield."
+  "/delhi-ncr-real-estate-leads": {
+    "title": "Delhi NCR Real Estate Leads | Supreme Metrix",
+    "description": "Stop chasing junk NCR calls. Exclusive buyer leads across Golf Course Road, Dwarka Expressway, Noida & South Delhi with Meta Ads & WhatsApp CRM."
   },
-  "/digital-marketing-agency-hyderabad": {
-    "title": "Meta Ads Agency in Hyderabad — Growth | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Hyderabad serving Jubilee Hills, Gachibowli, HITEC City & Kokapet for real estate, clinics & D2C."
-  },
-  "/digital-marketing-agency-pune": {
-    "title": "Meta Ads Agency in Pune — Leads & Growth | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Pune across Baner, Koregaon Park, Kharadi & Hinjewadi for real estate, B2B, D2C & education leads."
-  },
-  "/digital-marketing-agency-chennai": {
-    "title": "Meta Ads Agency in Chennai — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Chennai serving Anna Nagar, T. Nagar, OMR & Guindy for B2B, showrooms, real estate & healthcare."
-  },
-  "/digital-marketing-agency-kolkata": {
-    "title": "Meta Ads Agency in Kolkata — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Kolkata across Park Street, Salt Lake Sector V, New Town & Alipore for weddings, retail & property."
+  "/destination-wedding-marketing": {
+    "title": "Destination Wedding Marketing India | Supreme Metrix",
+    "description": "Attract affluent families and NRI couples planning destination weddings in Udaipur, Jaipur, Goa, Jim Corbett, and Delhi NCR using Meta Ads and CRM funnels."
   },
   "/digital-marketing-agency-ahmedabad": {
     "title": "Meta Ads Agency in Ahmedabad — Growth | Supreme Metrix",
     "description": "Meta Ads & digital marketing agency in Ahmedabad across SG Highway, Sindhu Bhavan Road & GIFT City for B2B, D2C, real estate & weddings."
   },
-  "/digital-marketing-agency-tier-2-india": {
-    "title": "Meta Ads Agency for Tier-2 Cities India | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency for Tier-2 cities in India: Jaipur, Lucknow, Indore, Surat, Kochi, Coimbatore, Dehradun, Nagpur & Patna."
+  "/digital-marketing-agency-amritsar": {
+    "title": "Meta Ads Agency in Amritsar — Growth | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Amritsar serving Ranjit Avenue & Mall Road for heritage weddings, hospitality, jewellery & property."
   },
-  "/digital-marketing-agency-jaipur": {
-    "title": "Meta Ads Agency in Jaipur — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Jaipur across Vaishali Nagar, Malviya Nagar, Mansarovar & C-Scheme for weddings, jewellery & property."
-  },
-  "/digital-marketing-agency-udaipur": {
-    "title": "Meta Ads Agency in Udaipur — Weddings | Supreme Metrix",
-    "description": "Meta Ads & performance agency in Udaipur for palace wedding venues, planners, boutique hotels, real estate & heritage hospitality bookings."
-  },
-  "/digital-marketing-agency-lucknow": {
-    "title": "Meta Ads Agency in Lucknow — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Lucknow across Gomti Nagar, Hazratganj, Shaheed Path & Aliganj for real estate, weddings & clinics."
-  },
-  "/digital-marketing-agency-indore": {
-    "title": "Meta Ads Agency in Indore — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Indore across Vijay Nagar, Super Corridor, AB Road & Palasia for real estate, D2C, B2B & clinics."
-  },
-  "/digital-marketing-agency-surat": {
-    "title": "Meta Ads Agency in Surat — D2C & Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Surat across Vesu, Adajan, Piplod & Varachha for textile/saree D2C, property, jewellery & B2B."
-  },
-  "/digital-marketing-agency-vadodara": {
-    "title": "Meta Ads Agency in Vadodara — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Vadodara across Alkapuri, Gotri, Bhayli & Waghodia Road for real estate, B2B, clinics & weddings."
-  },
-  "/digital-marketing-agency-rajkot": {
-    "title": "Meta Ads Agency in Rajkot — B2B & Leads | Supreme Metrix",
-    "description": "Meta Ads & B2B digital agency in Rajkot for engineering manufacturers, jewellery, Kalawad Road real estate, D2C & Saurashtra showrooms."
-  },
-  "/digital-marketing-agency-nagpur": {
-    "title": "Meta Ads Agency in Nagpur — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Nagpur across Dharampeth, MIHAN, Wardha Road & Sitabuldi for real estate, clinics & weddings."
-  },
-  "/digital-marketing-agency-kochi": {
-    "title": "Meta Ads Agency in Kochi — Leads & D2C | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Kochi across Kakkanad, Infopark, Edappally & Panampilly Nagar for property, clinics, weddings & D2C."
-  },
-  "/digital-marketing-agency-coimbatore": {
-    "title": "Meta Ads Agency in Coimbatore — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Coimbatore across Avinashi Road, Saravanampatti & RS Puram for B2B, property, D2C & clinics."
-  },
-  "/digital-marketing-agency-dehradun": {
-    "title": "Meta Ads Agency in Dehradun — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Dehradun across Rajpur Road, Sahastradhara Road & Mussoorie corridor for property, weddings & schools."
+  "/digital-marketing-agency-bangalore": {
+    "title": "Meta Ads Agency in Bengaluru — Growth | Supreme Metrix",
+    "description": "Best Meta Ads & digital marketing agency for Bengaluru SaaS, D2C, real estate & lifestyle brands across Indiranagar, Koramangala & Whitefield."
   },
   "/digital-marketing-agency-bhopal": {
     "title": "Meta Ads Agency in Bhopal — Leads | Supreme Metrix",
@@ -163,17 +79,29 @@
     "title": "Meta Ads Agency in Bhubaneswar — Leads | Supreme Metrix",
     "description": "Meta Ads & digital marketing agency in Bhubaneswar across Patia, Jaydev Vihar, Khandagiri & Chandrasekharpur for real estate & retail."
   },
-  "/digital-marketing-agency-patna": {
-    "title": "Meta Ads Agency in Patna — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Patna across Bailey Road, Boring Road, Danapur & Kankarbagh for property, clinics, schools & weddings."
+  "/digital-marketing-agency-chandigarh": {
+    "title": "Meta Ads Agency in Chandigarh & Tricity | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency for Chandigarh, Mohali & Tricity serving Zirakpur real estate, marriage bureaus, bridal retail & B2B."
   },
-  "/digital-marketing-agency-visakhapatnam": {
-    "title": "Meta Ads Agency in Visakhapatnam — Ads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Visakhapatnam (Vizag) across Madhurawada, Rushikonda, MVP Colony & Siripuram for property & clinics."
+  "/digital-marketing-agency-chennai": {
+    "title": "Meta Ads Agency in Chennai — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Chennai serving Anna Nagar, T. Nagar, OMR & Guindy for B2B, showrooms, real estate & healthcare."
   },
-  "/digital-marketing-agency-kanpur": {
-    "title": "Meta Ads Agency in Kanpur — Leads | Supreme Metrix",
-    "description": "Meta Ads & digital marketing agency in Kanpur across Swaroop Nagar, Civil Lines, Kakadeo & Panki for B2B, property, clinics & weddings."
+  "/digital-marketing-agency-coimbatore": {
+    "title": "Meta Ads Agency in Coimbatore — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Coimbatore across Avinashi Road, Saravanampatti & RS Puram for B2B, property, D2C & clinics."
+  },
+  "/digital-marketing-agency-dehradun": {
+    "title": "Meta Ads Agency in Dehradun — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Dehradun across Rajpur Road, Sahastradhara Road & Mussoorie corridor for property, weddings & schools."
+  },
+  "/digital-marketing-agency-delhi": {
+    "title": "Meta Ads Agency in Delhi — Leads & Growth | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Delhi serving South, West, North & Central Delhi for retail, weddings, real estate, clinics & D2C brands."
+  },
+  "/digital-marketing-agency-delhi-ncr": {
+    "title": "Meta Ads & Digital Agency Delhi NCR | Supreme Metrix",
+    "description": "Best Meta Ads & digital marketing agency serving Delhi, Gurugram, Noida & Greater Noida for real estate, weddings, events, B2B, and D2C leads."
   },
   "/digital-marketing-agency-faridabad": {
     "title": "Meta Ads Agency in Faridabad — Leads | Supreme Metrix",
@@ -183,341 +111,133 @@
     "title": "Meta Ads Agency in Ghaziabad — Leads | Supreme Metrix",
     "description": "Meta Ads & digital marketing agency in Ghaziabad across Indirapuram, Vaishali, Raj Nagar Extension & Crossings Republik for property & retail."
   },
-  "/how-meta-ads-work": {
-    "title": "How Meta Ads Work in India — Complete Guide | Supreme Metrix",
-    "description": "Learn how Meta Ads work in India on Facebook & Instagram: ad auction, learning phase, 3-second Reels hooks, Pixel + CAPI tracking, and scaling tips."
+  "/digital-marketing-agency-gurugram": {
+    "title": "Meta Ads Agency in Gurugram — Growth | Supreme Metrix",
+    "description": "Meta Ads & performance agency in Gurugram across Golf Course Road, Cyber City, SPR & Dwarka Expressway for real estate, B2B & luxury brands."
   },
-  "/choosing-a-real-estate-marketing-agency": {
-    "title": "Choose a Real Estate Agency India | Supreme Metrix",
-    "description": "Checklist for Indian builders comparing real estate marketing agencies: lead ownership, Meta Ads setup, CRM sync, and transparent ad billing."
+  "/digital-marketing-agency-hyderabad": {
+    "title": "Meta Ads Agency in Hyderabad — Growth | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Hyderabad serving Jubilee Hills, Gachibowli, HITEC City & Kokapet for real estate, clinics & D2C."
   },
-  "/best-meta-ads-agency-india": {
-    "title": "Best Meta Ads Agency in India — City Guide | Supreme Metrix",
-    "description": "Compare how the best Meta Ads agencies in India work across Tier-1 metros & Tier-2 cities: ad ownership, CAPI tracking, creative testing & CRM leads."
+  "/digital-marketing-agency-indore": {
+    "title": "Meta Ads Agency in Indore — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Indore across Vijay Nagar, Super Corridor, AB Road & Palasia for real estate, D2C, B2B & clinics."
   },
-  "/meta-ads-agency": {
-    "title": "Best Meta Ads Agency in India — FB & IG Ads | Supreme Metrix",
-    "description": "Supreme Metrix is a Meta Ads agency helping Indian businesses grow across Tier-1 & Tier-2 cities with Facebook & Instagram ads, tracking, and CRM leads."
+  "/digital-marketing-agency-jaipur": {
+    "title": "Meta Ads Agency in Jaipur — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Jaipur across Vaishali Nagar, Malviya Nagar, Mansarovar & C-Scheme for weddings, jewellery & property."
   },
-  "/meta-ads-services": {
-    "title": "Meta Ads Services India | Supreme Metrix",
-    "description": "End-to-end Meta Ads services in India: audience strategy, Reels & static creative testing, Pixel + Conversion API setup, and WhatsApp CRM lead funnels."
+  "/digital-marketing-agency-jalandhar": {
+    "title": "Meta Ads Agency in Jalandhar — Growth | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Jalandhar for Model Town retail, sports/surgical B2B, marriage bureaus, weddings & real estate leads."
   },
-  "/meta-ads-pricing": {
-    "title": "Meta Ads Pricing & Budget India | Supreme Metrix",
-    "description": "Transparent breakdown of Meta Ads agency pricing and recommended Facebook & Instagram ad budgets in India for local businesses, D2C stores, and real estate."
+  "/digital-marketing-agency-kanpur": {
+    "title": "Meta Ads Agency in Kanpur — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Kanpur across Swaroop Nagar, Civil Lines, Kakadeo & Panki for B2B, property, clinics & weddings."
   },
-  "/meta-ads-vs-google-ads": {
-    "title": "Meta Ads vs Google Ads in India (2026) | Supreme Metrix",
-    "description": "Practical comparison of Meta Ads (Facebook & Instagram) vs Google Search Ads for Indian real estate, D2C brands, weddings, and service businesses."
+  "/digital-marketing-agency-kochi": {
+    "title": "Meta Ads Agency in Kochi — Leads & D2C | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Kochi across Kakkanad, Infopark, Edappally & Panampilly Nagar for property, clinics, weddings & D2C."
   },
-  "/meta-ads-expert": {
-    "title": "Meta Ads Expert in India — Audit & Scaling | Supreme Metrix",
-    "description": "Work with Supreme Metrix Meta Ads experts in India for ad account audits, Reels creative testing, Pixel + Conversion API setup, and qualified leads."
+  "/digital-marketing-agency-kolkata": {
+    "title": "Meta Ads Agency in Kolkata — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Kolkata across Park Street, Salt Lake Sector V, New Town & Alipore for weddings, retail & property."
   },
-  "/facebook-ads-agency": {
-    "title": "Facebook Ads Agency India — Lead & Sales | Supreme Metrix",
-    "description": "Facebook Ads agency in India building affordable, targeted lead generation, WhatsApp enquiry, and retail campaigns for growing businesses."
+  "/digital-marketing-agency-lucknow": {
+    "title": "Meta Ads Agency in Lucknow — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Lucknow across Gomti Nagar, Hazratganj, Shaheed Path & Aliganj for real estate, weddings & clinics."
   },
-  "/instagram-ads-agency": {
-    "title": "Instagram Ads Agency India — Reels & D2C | Supreme Metrix",
-    "description": "Instagram Ads agency specializing in Reels storytelling, Story conversion ads, and D2C, wedding, fashion, and experience bookings across India."
+  "/digital-marketing-agency-ludhiana": {
+    "title": "Meta Ads Agency in Ludhiana — Growth | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Ludhiana for Sarabha Nagar showrooms, knitwear/textile B2B, big fat weddings & real estate leads."
   },
-  "/performance-marketing": {
-    "title": "Performance Marketing Agency India | Supreme Metrix",
-    "description": "Full-funnel performance marketing across Meta Ads, creative testing, landing pages & CRM sales tracking—built around real unit economics for Indian businesses."
+  "/digital-marketing-agency-mumbai": {
+    "title": "Meta Ads Agency in Mumbai — Leads & D2C | Supreme Metrix",
+    "description": "Best Meta Ads & digital marketing agency in Mumbai, Thane & Navi Mumbai for D2C brands, real estate launches, weddings, and B2B leads."
   },
-  "/lead-generation": {
-    "title": "Lead Generation Agency India | Supreme Metrix",
-    "description": "Lead generation agency in India helping B2B, real estate, wedding, and service businesses capture higher-intent customer enquiries with CRM-ready qualification."
+  "/digital-marketing-agency-nagpur": {
+    "title": "Meta Ads Agency in Nagpur — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Nagpur across Dharampeth, MIHAN, Wardha Road & Sitabuldi for real estate, clinics & weddings."
   },
-  "/meta-ads-management": {
-    "title": "Meta Ads Management Agency India | Supreme Metrix",
-    "description": "End-to-end Meta Ads management for Indian brands: campaign planning, creative testing, frequency control, Pixel hygiene, and weekly optimization reporting."
+  "/digital-marketing-agency-noida": {
+    "title": "Meta Ads Agency in Noida — Leads & Growth | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Noida & Greater Noida across Sector 18, 62, 132 & Expressway for towers, SaaS, clinics & D2C growth."
   },
-  "/real-estate-marketing": {
-    "title": "Real Estate Digital Marketing Agency India | Supreme Metrix",
-    "description": "Real estate marketing agency helping builders, developers, and channel partners across Delhi NCR & India generate qualified property enquiries and site visits."
+  "/digital-marketing-agency-patna": {
+    "title": "Meta Ads Agency in Patna — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Patna across Bailey Road, Boring Road, Danapur & Kankarbagh for property, clinics, schools & weddings."
   },
-  "/real-estate-meta-ads": {
-    "title": "Real Estate Meta Ads India | Supreme Metrix",
-    "description": "Stop sharing portal leads. Run exclusive Facebook & Instagram property ads that pre-qualify budget & drive weekend site visits across India."
+  "/digital-marketing-agency-pune": {
+    "title": "Meta Ads Agency in Pune — Leads & Growth | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Pune across Baner, Koregaon Park, Kharadi & Hinjewadi for real estate, B2B, D2C & education leads."
   },
-  "/wedding-marketing": {
-    "title": "Wedding Marketing Agency India | Supreme Metrix",
-    "description": "Wedding marketing agency for luxury planners, destination venues, musicians, and hospitality brands across India. Capture qualified seasonal family enquiries."
+  "/digital-marketing-agency-punjab": {
+    "title": "Meta Ads Agency in Punjab — Multi-City | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency across Punjab: Chandigarh, Mohali, Ludhiana, Jalandhar & Amritsar for weddings, B2B & property leads."
   },
-  "/wedding-planner-marketing": {
-    "title": "Wedding Planner Marketing India | Supreme Metrix",
-    "description": "Generate high-budget wedding planner enquiries for big fat Indian weddings and luxury celebrations. Meta Ads, Reels storytelling, and family CRM follow-ups."
+  "/digital-marketing-agency-rajkot": {
+    "title": "Meta Ads Agency in Rajkot — B2B & Leads | Supreme Metrix",
+    "description": "Meta Ads & B2B digital agency in Rajkot for engineering manufacturers, jewellery, Kalawad Road real estate, D2C & Saurashtra showrooms."
   },
-  "/destination-wedding-marketing": {
-    "title": "Destination Wedding Marketing India | Supreme Metrix",
-    "description": "Attract affluent families and NRI couples planning destination weddings in Udaipur, Jaipur, Goa, Jim Corbett, and Delhi NCR using Meta Ads and CRM funnels."
+  "/digital-marketing-agency-surat": {
+    "title": "Meta Ads Agency in Surat — D2C & Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Surat across Vesu, Adajan, Piplod & Varachha for textile/saree D2C, property, jewellery & B2B."
   },
-  "/artist-booking-event-marketing": {
-    "title": "Event Artist & Singer Ads India | Supreme Metrix",
-    "description": "Generate direct bookings for live singers, sufi vocalists, bands, DJs, and artist management companies for sangeet nights, weddings, and corporate events."
+  "/digital-marketing-agency-tier-2-india": {
+    "title": "Meta Ads Agency for Tier-2 Cities India | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency for Tier-2 cities in India: Jaipur, Lucknow, Indore, Surat, Kochi, Coimbatore, Dehradun, Nagpur & Patna."
   },
-  "/wedding-decorator-marketing": {
-    "title": "Wedding Decorator Marketing India | Supreme Metrix",
-    "description": "Generate qualified leads for wedding decorators, floral designers, luxury mandap creators, and LED stage production houses across Delhi NCR & pan-India."
+  "/digital-marketing-agency-udaipur": {
+    "title": "Meta Ads Agency in Udaipur — Weddings | Supreme Metrix",
+    "description": "Meta Ads & performance agency in Udaipur for palace wedding venues, planners, boutique hotels, real estate & heritage hospitality bookings."
   },
-  "/marriage-bureau-marketing": {
-    "title": "Marriage Bureau Marketing India | Supreme Metrix",
-    "description": "Generate verified, discreet family & NRI enquiries for marriage bureaus and personalized matchmaking agencies in India with Meta Ads and CRM systems."
+  "/digital-marketing-agency-vadodara": {
+    "title": "Meta Ads Agency in Vadodara — Leads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Vadodara across Alkapuri, Gotri, Bhayli & Waghodia Road for real estate, B2B, clinics & weddings."
   },
-  "/event-marketing": {
-    "title": "Event Marketing Agency India — Bookings | Supreme Metrix",
-    "description": "Event marketing agency driving bookings, live event turnout, artist enquiries, and ticket registrations for venues and shows across India."
-  },
-  "/fashion-marketing": {
-    "title": "Fashion Marketing Agency India — Apparel | Supreme Metrix",
-    "description": "Fashion and apparel marketing agency helping Indian clothing, footwear, and lifestyle brands grow sales via Instagram Reels and catalog Meta Ads."
+  "/digital-marketing-agency-visakhapatnam": {
+    "title": "Meta Ads Agency in Visakhapatnam — Ads | Supreme Metrix",
+    "description": "Meta Ads & digital marketing agency in Visakhapatnam (Vizag) across Madhurawada, Rushikonda, MVP Colony & Siripuram for property & clinics."
   },
   "/ecommerce-marketing": {
     "title": "Ecommerce Marketing Agency India — D2C Ads | Supreme Metrix",
     "description": "Scale online store sales with Meta Catalog ads, creative testing, Conversion API tracking & margin-aware funnels for Indian D2C and ecommerce brands."
   },
-  "/insights/property-portals-vs-facebook-instagram-ads": {
-    "title": "Property Portals vs Meta Ads in India | Supreme Metrix",
-    "description": "Neutral guide comparing shared property portals (99acres, Magicbricks) vs exclusive Facebook & Instagram ads for Indian builders and real estate brokers."
+  "/event-marketing": {
+    "title": "Event Marketing Agency India — Bookings | Supreme Metrix",
+    "description": "Event marketing agency driving bookings, live event turnout, artist enquiries, and ticket registrations for venues and shows across India."
+  },
+  "/facebook-ads-agency": {
+    "title": "Facebook Ads Agency India — Lead & Sales | Supreme Metrix",
+    "description": "Facebook Ads agency in India building affordable, targeted lead generation, WhatsApp enquiry, and retail campaigns for growing businesses."
   },
   "/faqs": {
     "title": "FAQs — Meta Ads, Lead Generation & Pricing | Supreme Metrix",
     "description": "Straight answers about Meta Ads, Facebook & Instagram campaigns, real estate buyer leads, D2C e-commerce, pricing structure, and reporting at Supreme Metrix."
   },
-  "/services": {
-    "title": "Services: Meta Ads, Leads & CRM | Supreme Metrix",
-    "description": "Explore all 14 performance marketing, industry lead generation, website development, social media, and CRM sales automation services offered by Supreme Metrix."
+  "/fashion-marketing": {
+    "title": "Fashion Marketing Agency India — Apparel | Supreme Metrix",
+    "description": "Fashion and apparel marketing agency helping Indian clothing, footwear, and lifestyle brands grow sales via Instagram Reels and catalog Meta Ads."
   },
-  "/services/meta-ads": {
-    "title": "Meta Ads Agency India — Facebook & IG Ads | Supreme Metrix",
-    "description": "Facebook and Instagram advertising agency in India. Structured Meta Ads management, creative testing, and CAPI tracking built for sales."
+  "/how-meta-ads-work": {
+    "title": "How Meta Ads Work in India — Complete Guide | Supreme Metrix",
+    "description": "Learn how Meta Ads work in India on Facebook & Instagram: ad auction, learning phase, 3-second Reels hooks, Pixel + CAPI tracking, and scaling tips."
   },
-  "/services/lead-generation": {
-    "title": "Lead Generation Services India — Enquiries | Supreme Metrix",
-    "description": "Facebook and Instagram lead generation services for Indian businesses. Capture qualified buyer enquiries with CRM follow-up automation."
-  },
-  "/services/real-estate-marketing": {
-    "title": "Real Estate Lead Generation Agency India | Supreme Metrix",
-    "description": "Property lead generation for builders, developers, and channel partners. Qualified residential and commercial real estate leads via Meta Ads."
-  },
-  "/services/event-marketing": {
-    "title": "Event Marketing & Booking Agency India | Supreme Metrix",
-    "description": "Event marketing agency helping expos, concerts, live shows, and corporate events drive registrations, ticket sales, and sponsor enquiries."
-  },
-  "/services/wedding-lead-generation": {
-    "title": "Wedding Venue & Planner Marketing India | Supreme Metrix",
-    "description": "Dedicated wedding marketing agency for banquet halls, resorts, planners, and bridal brands. Capture qualified wedding booking enquiries across India."
-  },
-  "/services/private-theatre-marketing": {
-    "title": "Private Theatre Marketing Agency India | Supreme Metrix",
-    "description": "Increase weekday and weekend slot occupancy for private theatre and celebration lounge brands across India with hyper-local Meta Ads and booking funnels."
-  },
-  "/services/b2b-marketing": {
-    "title": "B2B Lead Generation Agency India | Supreme Metrix",
-    "description": "B2B lead generation agency for Indian manufacturers, OEMs, SaaS, and corporate service firms using targeted ads and CRM pipelines."
-  },
-  "/services/b2c-marketing": {
-    "title": "Retail & Showroom Lead Generation India | Supreme Metrix",
-    "description": "Reach Indian consumer buyers with high-intent Meta Ads, mobile-first landing pages, and fast WhatsApp enquiry flows across metros and Tier-2 growth cities."
-  },
-  "/services/d2c-ecommerce": {
-    "title": "D2C & Ecommerce Meta Ads India | Supreme Metrix",
-    "description": "D2C marketing agency scaling Indian online stores with ecommerce Meta Ads, creative testing, mobile CRO, and repeat-purchase CRM flows."
-  },
-  "/services/product-launch": {
-    "title": "Product Launch Marketing Agency India | Supreme Metrix",
-    "description": "Launch new products, collections, and services across India with structured pre-launch demand, launch-week Meta Ads, and conversion landing pages."
-  },
-  "/services/social-media-management": {
-    "title": "Social Media Management Agency India | Supreme Metrix",
-    "description": "Consistent, business-focused social media management for Indian brands. Build customer trust on Instagram, Facebook, and LinkedIn without fluff."
-  },
-  "/services/crm-sales-automation": {
-    "title": "CRM & Lead Follow-Up Automation India | Supreme Metrix",
-    "description": "CRM, sales pipeline management, and marketing automation for Indian businesses connecting Meta Ads and WhatsApp into structured follow-ups."
-  },
-  "/services/lead-management": {
-    "title": "Lead Management & Sales Routing India | Supreme Metrix",
-    "description": "Structured lead management services to organize enquiries, accelerate first response, improve sales follow-ups, and convert leads into customers across India."
-  },
-  "/services/website-development": {
-    "title": "Website & Landing Pages India | Supreme Metrix",
-    "description": "Fast, conversion-focused websites and mobile landing pages engineered for Meta Ads tracking, clear trust signals, WhatsApp routing & Core Web Vitals."
+  "/hyderabad-real-estate-leads": {
+    "title": "Hyderabad Real Estate Leads | Supreme Metrix",
+    "description": "Exclusive villa & high-rise buyer leads across Kokapet, Financial District, Gachibowli, Tellapur & ORR with targeted Meta Ads & CRM follow-ups."
   },
   "/industries": {
     "title": "Industries & Indian Markets We Serve — Supreme Metrix",
     "description": "Industry-specific Meta Ads, lead generation, and CRM strategies for Real Estate, Weddings, Events, Private Theatres, B2B, and D2C in India."
   },
-  "/work": {
-    "title": "Selected Work & Case Studies — Supreme Metrix",
-    "description": "Explore illustrative campaign architectures across Real Estate, Weddings, Private Theatres, D2C Skincare, and B2B Industrial pipelines."
-  },
-  "/about": {
-    "title": "About Supreme Metrix — M-E-T-R-I-X Growth System",
-    "description": "Meet Supreme Metrix: how our Market, Engage, Target, Retain, Influence, and eXpand framework helps Indian businesses turn ad clicks into loyal customers."
-  },
-  "/contact": {
-    "title": "Contact Supreme Metrix — Let's Talk Growth",
-    "description": "Contact Supreme Metrix on WhatsApp (+91 9667173693) or our enquiry form to discuss Meta Ads, lead generation, conversion websites, and CRM sales systems."
-  },
-  "/privacy-policy": {
-    "title": "Privacy Policy (DPDP Act Compliant) | Supreme Metrix",
-    "description": "Learn how Supreme Metrix collects, uses, protects, and deletes personal data submitted via enquiry forms and analytics tools in line with India's DPDP Act."
-  },
-  "/terms-and-conditions": {
-    "title": "Terms & Conditions | Supreme Metrix",
-    "description": "Read the website Terms & Conditions for Supreme Metrix covering service engagement terms, ad disclaimers, IP rights, and portfolio transparency."
-  },
-  "/cookie-policy": {
-    "title": "Cookie Policy | Supreme Metrix",
-    "description": "Understand how Supreme Metrix uses essential, analytics, and advertising measurement cookies, and how you can manage cookie settings in your browser."
-  },
   "/insights": {
     "title": "Growth Intelligence — Meta Ads & Economics | Supreme Metrix",
     "description": "Beyond Ads. Beyond Clicks. Beyond Marketing Myths. Explore practical Meta Ads guides, agency pricing economics, creative breakdowns, and growth calculators."
   },
-  "/insights/tools": {
-    "title": "Meta Ads & Growth Calculators India | Supreme Metrix",
-    "description": "Free interactive calculators for CPL, CPQL, CAC, Meta Ads budget planning, agency fee value breakdowns, and customer LTV economics in INR."
-  },
-  "/insights/meta-ads": {
-    "title": "Meta Ads Intelligence & Guides | Supreme Metrix",
-    "description": "Practical Meta Ads guides covering Facebook and Instagram auctions, learning phase, Conversion API, Advantage+ targeting, and campaign diagnostics in India."
-  },
-  "/insights/agency-pricing": {
-    "title": "Agency Pricing & Economics Guides | Supreme Metrix",
-    "description": "Honest breakdown of Meta Ads agency fees in India, freelancer vs agency trade-offs, retainers, deliverables, and ad spend versus management costs."
-  },
-  "/insights/lead-generation": {
-    "title": "Lead Generation & CPL Guides India | Supreme Metrix",
-    "description": "Learn CPL, CPQL, and CAC formulas, why cheap leads waste sales time, landing pages vs instant forms, and real estate lead qualification across India."
-  },
   "/insights/ad-creative": {
     "title": "Ad Creative Strategy & Breakdowns | Supreme Metrix",
     "description": "Explore original Meta Ads Creative Breakdowns, 3-second hook structures, Reels vs static testing plans, and practical ad fatigue solutions."
-  },
-  "/insights/business-growth": {
-    "title": "Customer Economics & Growth Guides | Supreme Metrix",
-    "description": "Understand contribution margin vs ROAS, customer lifetime value, CAC payback periods, retention, and building lasting brand trust beyond ads."
-  },
-  "/insights/founder-insights": {
-    "title": "Founder Insights & Agency Reality | Supreme Metrix",
-    "description": "Honest perspectives for Indian founders on hiring marketing agencies, questioning retainers, ad account ownership, and evaluating execution teams."
-  },
-  "/insights/agency-pricing/why-agencies-charge-5000-vs-25000": {
-    "title": "₹5,000 vs ₹25,000 Agency Fees Explained | Supreme Metrix",
-    "description": "See why Meta Ads agency fees in India range from ₹5,000 to ₹25,000+ per month—and compare hours, deliverables, creative depth, and tracking scope."
-  },
-  "/insights/agency-pricing/is-a-cheap-marketing-agency-saving-money": {
-    "title": "Is a Cheap Marketing Agency Saving Money? | Supreme Metrix",
-    "description": "Look at the hidden cost of under-serviced ad accounts: wasted ad spend, slow testing, weak leads, and how to measure true total marketing investment."
-  },
-  "/insights/agency-pricing/freelancer-vs-agency-real-difference": {
-    "title": "Freelancer vs Marketing Agency in India | Supreme Metrix",
-    "description": "An unbiased comparison of hiring a Meta Ads freelancer versus a structured marketing agency across cost, skills, backup, speed, and accountability."
-  },
-  "/insights/agency-pricing/what-professional-meta-ads-management-includes": {
-    "title": "What Meta Ads Management Should Include | Supreme Metrix",
-    "description": "A clear checklist of deliverables professional Meta Ads management covers in India—from tracking and creative briefs to qualification and reporting."
-  },
-  "/insights/agency-pricing/ad-spend-vs-agency-fee-india": {
-    "title": "Ad Spend vs Agency Fee Explained | Supreme Metrix",
-    "description": "Learn why Meta ad media spend should always be billed directly from your own ad account while agency fees cover execution and creative work."
-  },
-  "/insights/agency-pricing/red-flags-in-agency-pricing-proposals": {
-    "title": "6 Red Flags in Agency Pricing Proposals | Supreme Metrix",
-    "description": "Review six practical warning signs in Meta Ads and digital marketing proposals in India before committing budget or long lock-in contracts."
-  },
-  "/insights/agency-pricing/percentage-of-spend-vs-fixed-retainer": {
-    "title": "Percentage of Spend vs Fixed Retainer | Supreme Metrix",
-    "description": "Compare fixed monthly retainers, percentage-of-spend pricing, and hybrid agency models to choose the right incentive structure for your business."
-  },
-  "/insights/agency-pricing/how-much-meta-ads-management-costs-india": {
-    "title": "Meta Ads Management Cost in India Guide | Supreme Metrix",
-    "description": "An honest framework for understanding Meta Ads management costs in India across solo freelancers, boutique teams, and full-service performance agencies."
-  },
-  "/insights/meta-ads/how-meta-ads-actually-work-for-businesses": {
-    "title": "How Meta Ads Work for Indian Businesses | Supreme Metrix",
-    "description": "Plain-English guide to how the Meta Ads auction, targeting signals, 3-second creative hooks, learning phase, and Conversion API actually work for businesses."
-  },
-  "/insights/meta-ads/why-meta-ads-arent-generating-sales": {
-    "title": "Why Meta Ads Get Clicks But No Sales | Supreme Metrix",
-    "description": "Diagnose why Facebook and Instagram ads fail to convert into revenue: offer gaps, weak creative filtering, landing page friction, and slow sales follow-up."
-  },
-  "/insights/meta-ads/boosting-posts-vs-ads-manager": {
-    "title": "Boosted Posts vs Meta Ads Manager | Supreme Metrix",
-    "description": "Compare the Instagram Boost button against full Meta Ads Manager across objectives, tracking, lead qualification, creative testing, and budget control."
-  },
-  "/insights/meta-ads/understanding-cpm-ctr-cpc-cpl-cac": {
-    "title": "CPM, CTR, CPC, CPL & CAC Explained | Supreme Metrix",
-    "description": "A clear glossary explaining CPM, CTR, CPC, CPL, and CAC on Meta Ads—showing which metrics are diagnostic clues and which govern real business profit."
-  },
-  "/insights/meta-ads/meta-ads-learning-phase-explained": {
-    "title": "Meta Ads Learning Phase Explained | Supreme Metrix",
-    "description": "Learn how Meta Ads exits the learning phase, what counts as a significant edit, and why resetting campaigns daily inflates Indian acquisition costs."
-  },
-  "/insights/meta-ads/advantage-plus-vs-manual-targeting": {
-    "title": "Advantage+ vs Manual Meta Targeting | Supreme Metrix",
-    "description": "Understand when Meta Advantage+ broad delivery works well for Indian businesses and when tighter geographic or manual targeting protects lead quality."
-  },
-  "/insights/meta-ads/why-roas-dropped-after-scaling": {
-    "title": "Why Meta Ads Drop After Scaling Budget | Supreme Metrix",
-    "description": "Understand why doubling ad spend often raises CPL or lowers ROAS—and how gradual scaling, fresh creative volume, and audience expansion keep performance steady."
-  },
-  "/insights/meta-ads/facebook-vs-instagram-placements-india": {
-    "title": "Facebook vs Instagram Placements India | Supreme Metrix",
-    "description": "Compare how Indian buyers behave across Instagram Reels, Stories, Facebook Feeds, and Audience Network so your creative format fits each placement."
-  },
-  "/insights/meta-ads/meta-pixel-and-conversion-api-basics": {
-    "title": "Meta Pixel & Conversion API Guide | Supreme Metrix",
-    "description": "Plain-English explanation of Meta Pixel, server-side Conversion API, event deduplication, and why clean tracking directly affects ad efficiency."
-  },
-  "/insights/meta-ads/how-long-meta-ads-take-to-stabilize": {
-    "title": "How Long Meta Ads Take to Stabilize | Supreme Metrix",
-    "description": "Set realistic timelines for Meta Ads testing, signal learning, creative iteration, and sales feedback across local, D2C, and real estate campaigns."
-  },
-  "/insights/lead-generation/what-is-cpl-and-how-to-calculate-it": {
-    "title": "What Is CPL & How to Calculate It | Supreme Metrix",
-    "description": "Learn the exact Cost Per Lead (CPL) formula with illustrative Indian rupee examples, plus why ad-spend-only CPL differs from fully loaded CPL."
-  },
-  "/insights/lead-generation/why-cheap-leads-are-expensive": {
-    "title": "Why Cheap Leads Are Often Expensive | Supreme Metrix",
-    "description": "Compare two illustrative Meta Ads lead scenarios showing how a lower CPL can still produce a much higher Cost Per Customer (CAC) and waste sales capacity."
-  },
-  "/insights/lead-generation/cpl-vs-cpql-vs-cac": {
-    "title": "CPL vs CPQL vs CAC Formulas Explained | Supreme Metrix",
-    "description": "Master the difference between Cost Per Lead (CPL), Cost Per Qualified Lead (CPQL), and Customer Acquisition Cost (CAC) with simple INR formulas."
-  },
-  "/insights/lead-generation/instant-forms-vs-landing-pages-india": {
-    "title": "Meta Instant Forms vs Landing Pages | Supreme Metrix",
-    "description": "Compare Meta Lead Ads Instant Forms against mobile landing pages across speed, CPL, buyer education, Pixel signals, and Indian lead quality."
-  },
-  "/insights/lead-generation/click-to-whatsapp-lead-quality-guide": {
-    "title": "Click-to-WhatsApp Meta Ads Guide India | Supreme Metrix",
-    "description": "Learn how Indian businesses run Click-to-WhatsApp Meta Ads cleanly with pre-filled qualification prompts, quick replies, and structured CRM tagging."
-  },
-  "/insights/lead-generation/how-qualification-questions-filter-junk-leads": {
-    "title": "Lead Form Qualification Questions Guide | Supreme Metrix",
-    "description": "Practical framework for adding budget, timeline, and location qualifying questions inside Meta Lead Forms without losing genuine high-intent buyers."
-  },
-  "/insights/lead-generation/speed-to-lead-sales-follow-up-reality": {
-    "title": "Speed to Lead & Follow-Up Guide | Supreme Metrix",
-    "description": "See why delayed callbacks turn warm Instagram and Facebook leads cold—and build a practical follow-up rhythm linking Meta Ads directly to WhatsApp and CRM."
-  },
-  "/insights/lead-generation/meta-ads-for-real-estate-lead-quality": {
-    "title": "Meta Ads for Real Estate Lead Quality | Supreme Metrix",
-    "description": "Learn how Indian developers and channel partners improve Meta Ads real estate lead quality with micro-market hooks, budget bands, and CRM site-visit tracking."
-  },
-  "/insights/lead-generation/why-leads-stop-picking-up-the-phone": {
-    "title": "Why Meta Leads Dont Pick Up Calls | Supreme Metrix",
-    "description": "Common reasons Indian prospects ignore calls after submitting Facebook or Instagram forms—and practical steps to boost pickup and conversation rates."
-  },
-  "/insights/ad-creative/creative-breakdown-real-estate-site-visit-ad": {
-    "title": "Real Estate Meta Ad Creative Breakdown | Supreme Metrix",
-    "description": "Original Creative Breakdown analyzing target audience, hook, problem, offer, hierarchy, copy, CTA, and testing ideas for an Indian residential project ad."
   },
   "/insights/ad-creative/creative-breakdown-d2c-skincare-problem-solution": {
     "title": "D2C Problem-Solution Ad Breakdown | Supreme Metrix",
@@ -527,245 +247,430 @@
     "title": "Local Business Ad Creative Breakdown | Supreme Metrix",
     "description": "Original Creative Breakdown for a local Indian healthcare clinic or specialist studio ad—focusing on proximity, clarity, trust signals, and appointment intent."
   },
+  "/insights/ad-creative/creative-breakdown-real-estate-site-visit-ad": {
+    "title": "Real Estate Meta Ad Creative Breakdown | Supreme Metrix",
+    "description": "Original Creative Breakdown analyzing target audience, hook, problem, offer, hierarchy, copy, CTA, and testing ideas for an Indian residential project ad."
+  },
   "/insights/ad-creative/creative-breakdown-wedding-venue-enquiry-ad": {
     "title": "Wedding Venue Meta Ad Breakdown | Supreme Metrix",
     "description": "Original Creative Breakdown for an Indian wedding venue or planner ad balancing couple aesthetics with parent-level guest capacity and date clarity."
-  },
-  "/insights/ad-creative/why-creative-is-the-new-targeting-on-meta": {
-    "title": "Why Ad Creative Drives Meta Targeting | Supreme Metrix",
-    "description": "Learn how modern Meta Ads use visual hooks, headlines, and offer wording—not just interest lists—to attract qualified Indian buyers and filter noise."
   },
   "/insights/ad-creative/first-three-seconds-hook-framework": {
     "title": "Meta Ads 3-Second Hook Framework | Supreme Metrix",
     "description": "Explore four practical ad hook frameworks—problem recognition, visual contrast, specific callout, and misconception correction—for Reels and static ads."
   },
-  "/insights/ad-creative/static-vs-carousel-vs-reels-ad-formats": {
-    "title": "Static vs Carousel vs Reels Ads | Supreme Metrix",
-    "description": "Understand when simple static graphics, multi-card carousels, and vertical Reels each perform best inside Meta Ads campaigns across India."
-  },
   "/insights/ad-creative/how-to-build-a-structured-creative-testing-plan": {
     "title": "Structured Meta Creative Testing Plan | Supreme Metrix",
     "description": "A disciplined weekly creative testing framework that isolates buyer angles, hooks, and formats so your ad account learns cleanly without wasting budget."
-  },
-  "/insights/ad-creative/recognizing-and-fixing-ad-fatigue": {
-    "title": "How to Fix Meta Ads Fatigue | Supreme Metrix",
-    "description": "Spot early signs of creative fatigue—rising frequency, dipping CTR, and climbing CPL—and refresh winning angles smartly without resetting everything."
-  },
-  "/insights/business-growth/3x-roas-not-profitable": {
-    "title": "Why 3x ROAS Can Still Lose Money | Supreme Metrix",
-    "description": "See the real contribution margin math behind a 3x ROAS campaign (₹1L spend to ₹3L revenue) and why revenue alone never measures advertising profitability."
-  },
-  "/insights/business-growth/customer-lifetime-value-vs-one-time-revenue": {
-    "title": "Customer Lifetime Value vs First Sale | Supreme Metrix",
-    "description": "Understand the illustrative ₹1,000 CAC to ₹10,000 LTV example across 4 repeat purchases—and why LTV revenue must be weighed against margin and risk."
-  },
-  "/insights/business-growth/why-legacy-businesses-get-more-customers": {
-    "title": "Building 20 Years of Brand Trust Today | Supreme Metrix",
-    "description": "Why established legacy businesses convert customers more easily than newcomers—and how newer brands steadily build credibility through consistency and ads."
-  },
-  "/insights/business-growth/customer-acquisition-is-only-the-beginning": {
-    "title": "Customer Acquisition Is Only the Beginning | Supreme Metrix",
-    "description": "Why winning the first click or order is only step one—covering onboarding, service consistency, WhatsApp follow-up, referrals, and retention economics."
-  },
-  "/insights/business-growth/cac-payback-period-explained-for-founders": {
-    "title": "CAC Payback Period Explained | Supreme Metrix",
-    "description": "Learn how to calculate how many months it takes to earn back your Customer Acquisition Cost (CAC)—and why payback speed governs safe ad scaling."
-  },
-  "/insights/business-growth/why-discounts-erode-ad-profitability": {
-    "title": "Why Discounts Erode Ad Profitability | Supreme Metrix",
-    "description": "See why cutting prices by 20% to chase cheaper ad conversions can wipe out contribution margin—and explore healthier value-based offers instead."
-  },
-  "/insights/founder-insights/before-hiring-marketing-agency-talk-to-strategist": {
-    "title": "Meet the Strategist Before Hiring Agency | Supreme Metrix",
-    "description": "Five practical questions to ask the person who will actually plan and optimize your Meta Ads campaigns before signing a marketing agency retainer."
-  },
-  "/insights/founder-insights/why-agencies-promise-guaranteed-leads": {
-    "title": "Why Guaranteed Leads Need Scrutiny | Supreme Metrix",
-    "description": "Understand why real Meta Ads performance cannot be guaranteed upfront—and what honest agencies commit to instead across tracking, testing, and reporting."
-  },
-  "/insights/founder-insights/questions-to-ask-before-signing-a-marketing-retainer": {
-    "title": "Checklist Before Signing Agency Retainer | Supreme Metrix",
-    "description": "Verify scope, creative deliverables, ad account ownership, reporting cadence, exit terms, and communication channels before signing a marketing contract."
-  },
-  "/insights/founder-insights/who-should-own-your-meta-ad-account": {
-    "title": "Who Should Own Your Meta Ad Account | Supreme Metrix",
-    "description": "Understand why your company—never your agency—should hold primary Admin ownership of your Meta Business Manager, ad account, Pixel, and billing."
-  },
-  "/insights/founder-insights/marketing-cant-fix-a-broken-offer-or-sales-process": {
-    "title": "What Paid Ads Cannot Fix Alone | Supreme Metrix",
-    "description": "An honest reality check on business fundamentals paid ads amplify—pricing fit, product quality, trust proof, response speed, and sales handling."
-  },
-  "/insights/founder-insights/reading-a-marketing-report-like-a-business-owner": {
-    "title": "How to Read a Meta Ads Report | Supreme Metrix",
-    "description": "Cut through vanity impressions and slide filler. Focus on five core numbers and two plain-language questions when reviewing any agency marketing report."
-  },
-  "/insights/agency-selection-test": {
-    "title": "Agency Selection Test — 8 Questions | Supreme Metrix",
-    "description": "Take our 8-question educational self-assessment to check strategy, lead qualification, deliverables, and accountability before hiring a marketing agency."
-  },
-  "/insights/first-30-days-with-an-agency": {
-    "title": "First 30 Days With a Marketing Agency | Supreme Metrix",
-    "description": "See week by week what should happen in your first 30 days with a marketing agency—from research and tracking setup to campaign launch and review."
-  },
-  "/insights/cost-of-marketing-mistakes": {
-    "title": "The Cost of Marketing Mistakes | Supreme Metrix",
-    "description": "Explore 10 avoidable Meta Ads and lead generation mistakes with illustrative INR math, warning signs, and practical prevention steps."
-  },
-  "/insights/industry-growth-playbooks": {
-    "title": "Industry Growth Playbooks India | Supreme Metrix",
-    "description": "Explore genuinely industry-specific Meta Ads and lead generation playbooks for Real Estate, Ecommerce & D2C, Retail & Showrooms, and Events."
-  },
-  "/insights/supreme-metrix-perspective": {
-    "title": "The Supreme Metrix Perspective | Editorial Series",
-    "description": "Read 10 direct founder-led viewpoints challenging common marketing myths about lead counts, agency fees, bigger budgets, and sales alignment."
-  },
-  "/insights/cost-of-marketing-mistakes/spending-50000-without-conversion-tracking": {
-    "title": "₹50k Ad Spend Without Tracking Cost | Supreme Metrix",
-    "description": "See the illustrative cost of spending ₹50,000 on Meta Ads without clean Pixel or Conversion API tracking—and how to verify events before launch."
-  },
-  "/insights/cost-of-marketing-mistakes/generating-500-leads-without-follow-up-system": {
-    "title": "500 Leads With No Follow-Up System | Supreme Metrix",
-    "description": "Calculate the illustrative business waste of generating 500 Meta Ads leads without fast WhatsApp routing, CRM stages, or structured callback discipline."
-  },
-  "/insights/cost-of-marketing-mistakes/running-same-ad-creative-for-months": {
-    "title": "Cost of Running Same Ad Creative | Supreme Metrix",
-    "description": "Understand ad fatigue costs when businesses leave one Meta Ads graphic running for months—watching frequency climb, CTR dip, and CPL rise steadily."
-  },
-  "/insights/cost-of-marketing-mistakes/targeting-everyone-instead-of-actual-buyer": {
-    "title": "Cost of Targeting Everyone on Meta | Supreme Metrix",
-    "description": "Learn why vague \"everyone in India\" ads waste budget on non-buyers—with an illustrative INR comparison against focused buyer positioning and geography."
-  },
-  "/insights/cost-of-marketing-mistakes/hiring-agency-only-for-lower-fee": {
-    "title": "Risk of Hiring on Lowest Agency Fee | Supreme Metrix",
-    "description": "Compare total investment (agency fee + ad spend) in an illustrative INR example showing why choosing solely on the cheapest retainer can cost more overall."
-  },
-  "/insights/cost-of-marketing-mistakes/measuring-success-through-leads-instead-of-customers": {
-    "title": "Leads vs Customers Mistake Cost | Supreme Metrix",
-    "description": "See why celebrating 200 leads without tracking closed sales hides expensive campaigns—with illustrative INR math connecting leads to actual revenue."
-  },
-  "/insights/cost-of-marketing-mistakes/increasing-ad-budgets-without-understanding-performance": {
-    "title": "Scaling Ad Budget Too Early Cost | Supreme Metrix",
-    "description": "Learn why jumping monthly Meta Ads spend before validating unit economics, conversion rate, and creative capacity magnifies existing funnel leaks."
-  },
-  "/insights/cost-of-marketing-mistakes/sending-paid-traffic-to-weak-landing-page": {
-    "title": "Cost of a Weak Landing Page | Supreme Metrix",
-    "description": "See the illustrative conversion loss of paying for Meta Ads clicks and landing buyers on slow, cluttered, or confusing mobile pages."
-  },
-  "/insights/cost-of-marketing-mistakes/ignoring-existing-customers-while-acquiring-new-ones": {
-    "title": "Ignoring Existing Customers Cost | Supreme Metrix",
-    "description": "Understand why pouring 100% of marketing energy into cold ads while neglecting past buyers raises blended acquisition cost and caps long-term growth."
-  },
-  "/insights/cost-of-marketing-mistakes/focusing-on-low-cpl-instead-of-cac": {
-    "title": "Low CPL vs CAC Mistake Cost | Supreme Metrix",
-    "description": "See the illustrative math behind chasing ₹100 CPL instead of optimizing Customer Acquisition Cost (CAC)—and why cheap enquiries often hurt real profitability."
-  },
-  "/insights/industry-growth-playbooks/real-estate": {
-    "title": "Real Estate Growth Playbook | Supreme Metrix",
-    "description": "Industry-specific Meta Ads playbook for Indian real estate: buyer positioning, lead qualification, CRM site-visit pipelines, metrics, and common mistakes."
-  },
-  "/insights/industry-growth-playbooks/ecommerce-d2c": {
-    "title": "Ecommerce & D2C Growth Playbook | Supreme Metrix",
-    "description": "Practical Meta Ads playbook for Indian D2C and ecommerce brands covering CAC, add-to-cart drop-off, ROAS vs profit, LTV, positioning, and creative testing."
-  },
-  "/insights/industry-growth-playbooks/retail-showrooms": {
-    "title": "Retail & Showroom Growth Playbook | Supreme Metrix",
-    "description": "Local Meta Ads playbook for Indian retail stores and showrooms: driving qualified store enquiries, physical visits, offer positioning, and offline tracking."
-  },
-  "/insights/industry-growth-playbooks/events-hospitality": {
-    "title": "Events & Hospitality Playbook | Supreme Metrix",
-    "description": "Meta Ads growth playbook for Indian event venues, wedding planners, banquet halls, artists, and private screening lounges: bookings, pacing, and metrics."
-  },
-  "/insights/supreme-metrix-perspective/stop-asking-how-many-leads-ask-how-to-qualify": {
-    "title": "Ask How Leads Will Be Qualified | Supreme Metrix",
-    "description": "Founder perspective: why asking agencies for raw lead counts pushes them toward weak forms—and what qualification questions protect your sales team."
-  },
-  "/insights/supreme-metrix-perspective/your-agency-cannot-fix-your-sales-team": {
-    "title": "Why Agencies Cant Fix Sales Teams | Supreme Metrix",
-    "description": "Direct founder view on the honest boundary between marketing and sales—why fast follow-up, tone, and offer clarity decide whether leads close."
-  },
-  "/insights/supreme-metrix-perspective/if-agency-doesnt-understand-customer": {
-    "title": "Know the Customer Before Running Ads | Supreme Metrix",
-    "description": "Founder essay explaining why knowing buyer motivations, hesitations, and family dynamics matters far more than copying Meta Ads campaign templates."
-  },
-  "/insights/supreme-metrix-perspective/not-every-business-needs-bigger-ad-budget": {
-    "title": "You May Not Need a Bigger Ad Budget | Supreme Metrix",
-    "description": "Why pouring more money into leaky landing pages, weak follow-up, or untested offers wastes capital—and what to fix first before scaling spend."
-  },
-  "/insights/supreme-metrix-perspective/campaign-designed-around-customer-not-agency": {
-    "title": "Customer-First Campaign Design | Supreme Metrix",
-    "description": "Why cookie-cutter agency packages fail real businesses—and how campaign format, funnel, and follow-up should adapt to actual buyer behaviour."
-  },
-  "/insights/supreme-metrix-perspective/marketing-not-judged-only-by-monthly-fee": {
-    "title": "Judge Marketing Beyond Monthly Fee | Supreme Metrix",
-    "description": "Founder view on evaluating agency retainer fees alongside media spend, decision quality, deliverables, and long-term business economics."
-  },
-  "/insights/supreme-metrix-perspective/why-more-leads-do-not-mean-more-business": {
-    "title": "Why More Leads ≠ More Business | Supreme Metrix",
-    "description": "Why doubling enquiry volume with weak intent often lowers closing rate, exhausts sales teams, and raises real Cost Per Customer."
-  },
-  "/insights/supreme-metrix-perspective/before-hiring-meet-person-designing-campaigns": {
-    "title": "Meet Your Campaign Strategist First | Supreme Metrix",
-    "description": "Founder perspective on why speaking with the execution strategist alongside sales helps clarify real thinking before signing any marketing retainer."
-  },
-  "/insights/supreme-metrix-perspective/why-customer-retention-belongs-in-growth-strategy": {
-    "title": "Why Retention Belongs in Growth | Supreme Metrix",
-    "description": "Direct view on why treating ads as a one-time acquisition faucet wastes earned trust—and how post-sale care strengthens long-term growth."
-  },
-  "/insights/supreme-metrix-perspective/why-advertising-should-begin-with-business-understanding": {
-    "title": "Start Ads With Business Clarity | Supreme Metrix",
-    "description": "Why Supreme Metrix starts every engagement by studying business model, margins, buyers, and sales flow before drafting ad creatives."
-  },
-  "/insights/meta-ads/meta-odax-campaign-objectives-guide": {
-    "title": "Meta ODAX Campaign Objectives Guide | Supreme Metrix",
-    "description": "Complete breakdown of Awareness, Traffic, Engagement, Leads, Sales, and App Promotion on Meta Ads—plus Objective vs Conversion Location vs Performance Goal."
-  },
-  "/insights/meta-ads/full-funnel-meta-ads-tofu-mofu-bofu-india": {
-    "title": "TOFU, MOFU & BOFU Meta Ads Guide India | Supreme Metrix",
-    "description": "Understand TOFU, MOFU, and BOFU on Meta Ads with Indian business examples, creative formats, KPIs, and when a consolidated direct-response setup works better."
-  },
-  "/insights/meta-ads/meta-ads-rules-and-platform-changes-2026": {
-    "title": "Meta Ads Rules & Changes 2026 — Verified | Supreme Metrix",
-    "description": "December 2026 Meta Ads rules verified from official docs: Advantage+, targeting exclusions, learning phase, attribution windows & practical India guidance."
-  },
-  "/insights/meta-ads/meta-special-ad-categories-india-guide": {
-    "title": "Meta Special Ad Categories Guide India | Supreme Metrix",
-    "description": "Guide to Meta Special Ad Categories (Housing, Employment, Finance, Politics), Instant Forms, WhatsApp Status rules & India vs US/Canada targeting limits."
-  },
-  "/insights/meta-ads/meta-app-promotion-campaigns-guide-india": {
-    "title": "Meta App Promotion Campaigns Guide | Supreme Metrix",
-    "description": "Learn when Meta App Promotion campaigns make sense for Indian businesses, SDK/MMP setup requirements, Android vs iOS splits, and why CPI alone misleads."
-  },
-  "/insights/lead-generation/india-market-metro-tier2-regional-cod-strategy": {
-    "title": "India Meta Ads: Tier 2/3 & COD | Supreme Metrix",
-    "description": "Indian buyer strategy covering Metro vs Tier 2/3 cities, Hindi & regional creatives, price anchoring, COD vs UPI/RTO economics, WhatsApp trust & festive peaks."
-  },
-  "/insights/business-growth/influencer-marketing-guide-india": {
-    "title": "Influencer Marketing Guide India | Supreme Metrix",
-    "description": "Practical guide to influencer marketing in India: nano to mega tiers, UGC vs creators, fake-follower checks, barter vs paid & Meta Partnership Ads."
-  },
-  "/insights/business-growth/asci-influencer-disclosure-guidelines-india": {
-    "title": "ASCI Influencer Disclosure Rules India | Supreme Metrix",
-    "description": "Plain-English ASCI influencer disclosure checklist in India: material connections, approved labels, Reels/YouTube placement, AI personas & joint liability."
   },
   "/insights/ad-creative/industry-influencer-selection-playbook-india": {
     "title": "Influencer Selection by Industry India | Supreme Metrix",
     "description": "Practical creator selection table for Indian Real Estate, Events, Weddings, Kids businesses, Fashion, Wellness, and D2C—formats, red flags, and tracking."
   },
+  "/insights/ad-creative/recognizing-and-fixing-ad-fatigue": {
+    "title": "How to Fix Meta Ads Fatigue | Supreme Metrix",
+    "description": "Spot early signs of creative fatigue—rising frequency, dipping CTR, and climbing CPL—and refresh winning angles smartly without resetting everything."
+  },
+  "/insights/ad-creative/static-vs-carousel-vs-reels-ad-formats": {
+    "title": "Static vs Carousel vs Reels Ads | Supreme Metrix",
+    "description": "Understand when simple static graphics, multi-card carousels, and vertical Reels each perform best inside Meta Ads campaigns across India."
+  },
+  "/insights/ad-creative/why-creative-is-the-new-targeting-on-meta": {
+    "title": "Why Ad Creative Drives Meta Targeting | Supreme Metrix",
+    "description": "Learn how modern Meta Ads use visual hooks, headlines, and offer wording—not just interest lists—to attract qualified Indian buyers and filter noise."
+  },
+  "/insights/agency-pricing": {
+    "title": "Agency Pricing & Economics Guides | Supreme Metrix",
+    "description": "Honest breakdown of Meta Ads agency fees in India, freelancer vs agency trade-offs, retainers, deliverables, and ad spend versus management costs."
+  },
+  "/insights/agency-pricing/ad-spend-vs-agency-fee-india": {
+    "title": "Ad Spend vs Agency Fee Explained | Supreme Metrix",
+    "description": "Learn why Meta ad media spend should always be billed directly from your own ad account while agency fees cover execution and creative work."
+  },
+  "/insights/agency-pricing/freelancer-vs-agency-real-difference": {
+    "title": "Freelancer vs Marketing Agency in India | Supreme Metrix",
+    "description": "An unbiased comparison of hiring a Meta Ads freelancer versus a structured marketing agency across cost, skills, backup, speed, and accountability."
+  },
+  "/insights/agency-pricing/how-much-meta-ads-management-costs-india": {
+    "title": "Meta Ads Management Cost in India Guide | Supreme Metrix",
+    "description": "An honest framework for understanding Meta Ads management costs in India across solo freelancers, boutique teams, and full-service performance agencies."
+  },
+  "/insights/agency-pricing/is-a-cheap-marketing-agency-saving-money": {
+    "title": "Is a Cheap Marketing Agency Saving Money? | Supreme Metrix",
+    "description": "Look at the hidden cost of under-serviced ad accounts: wasted ad spend, slow testing, weak leads, and how to measure true total marketing investment."
+  },
+  "/insights/agency-pricing/percentage-of-spend-vs-fixed-retainer": {
+    "title": "Percentage of Spend vs Fixed Retainer | Supreme Metrix",
+    "description": "Compare fixed monthly retainers, percentage-of-spend pricing, and hybrid agency models to choose the right incentive structure for your business."
+  },
+  "/insights/agency-pricing/red-flags-in-agency-pricing-proposals": {
+    "title": "6 Red Flags in Agency Pricing Proposals | Supreme Metrix",
+    "description": "Review six practical warning signs in Meta Ads and digital marketing proposals in India before committing budget or long lock-in contracts."
+  },
+  "/insights/agency-pricing/what-professional-meta-ads-management-includes": {
+    "title": "What Meta Ads Management Should Include | Supreme Metrix",
+    "description": "A clear checklist of deliverables professional Meta Ads management covers in India—from tracking and creative briefs to qualification and reporting."
+  },
+  "/insights/agency-pricing/why-agencies-charge-5000-vs-25000": {
+    "title": "₹5,000 vs ₹25,000 Agency Fees Explained | Supreme Metrix",
+    "description": "See why Meta Ads agency fees in India range from ₹5,000 to ₹25,000+ per month—and compare hours, deliverables, creative depth, and tracking scope."
+  },
+  "/insights/agency-selection-test": {
+    "title": "Agency Selection Test — 8 Questions | Supreme Metrix",
+    "description": "Take our 8-question educational self-assessment to check strategy, lead qualification, deliverables, and accountability before hiring a marketing agency."
+  },
+  "/insights/business-growth": {
+    "title": "Customer Economics & Growth Guides | Supreme Metrix",
+    "description": "Understand contribution margin vs ROAS, customer lifetime value, CAC payback periods, retention, and building lasting brand trust beyond ads."
+  },
+  "/insights/business-growth/3x-roas-not-profitable": {
+    "title": "Why 3x ROAS Can Still Lose Money | Supreme Metrix",
+    "description": "See the real contribution margin math behind a 3x ROAS campaign (₹1L spend to ₹3L revenue) and why revenue alone never measures advertising profitability."
+  },
+  "/insights/business-growth/asci-influencer-disclosure-guidelines-india": {
+    "title": "ASCI Influencer Disclosure Rules India | Supreme Metrix",
+    "description": "Plain-English ASCI influencer disclosure checklist in India: material connections, approved labels, Reels/YouTube placement, AI personas & joint liability."
+  },
+  "/insights/business-growth/cac-payback-period-explained-for-founders": {
+    "title": "CAC Payback Period Explained | Supreme Metrix",
+    "description": "Learn how to calculate how many months it takes to earn back your Customer Acquisition Cost (CAC)—and why payback speed governs safe ad scaling."
+  },
+  "/insights/business-growth/customer-acquisition-is-only-the-beginning": {
+    "title": "Customer Acquisition Is Only the Beginning | Supreme Metrix",
+    "description": "Why winning the first click or order is only step one—covering onboarding, service consistency, WhatsApp follow-up, referrals, and retention economics."
+  },
+  "/insights/business-growth/customer-lifetime-value-vs-one-time-revenue": {
+    "title": "Customer Lifetime Value vs First Sale | Supreme Metrix",
+    "description": "Understand the illustrative ₹1,000 CAC to ₹10,000 LTV example across 4 repeat purchases—and why LTV revenue must be weighed against margin and risk."
+  },
+  "/insights/business-growth/influencer-marketing-guide-india": {
+    "title": "Influencer Marketing Guide India | Supreme Metrix",
+    "description": "Practical guide to influencer marketing in India: nano to mega tiers, UGC vs creators, fake-follower checks, barter vs paid & Meta Partnership Ads."
+  },
+  "/insights/business-growth/instagram-organic-growth-strategy-india": {
+    "title": "Organic Instagram Growth Guide India | Supreme Metrix",
+    "description": "Learn how to grow a business on Instagram organically in India: Reels hooks, saves & shares, profile conversion, DMs, and when to add paid Instagram Ads.",
+    "lastmod": "2026-12-24"
+  },
+  "/insights/business-growth/why-discounts-erode-ad-profitability": {
+    "title": "Why Discounts Erode Ad Profitability | Supreme Metrix",
+    "description": "See why cutting prices by 20% to chase cheaper ad conversions can wipe out contribution margin—and explore healthier value-based offers instead."
+  },
+  "/insights/business-growth/why-legacy-businesses-get-more-customers": {
+    "title": "Building 20 Years of Brand Trust Today | Supreme Metrix",
+    "description": "Why established legacy businesses convert customers more easily than newcomers—and how newer brands steadily build credibility through consistency and ads."
+  },
+  "/insights/cost-of-marketing-mistakes": {
+    "title": "The Cost of Marketing Mistakes | Supreme Metrix",
+    "description": "Explore 10 avoidable Meta Ads and lead generation mistakes with illustrative INR math, warning signs, and practical prevention steps."
+  },
+  "/insights/cost-of-marketing-mistakes/focusing-on-low-cpl-instead-of-cac": {
+    "title": "Low CPL vs CAC Mistake Cost | Supreme Metrix",
+    "description": "See the illustrative math behind chasing ₹100 CPL instead of optimizing Customer Acquisition Cost (CAC)—and why cheap enquiries often hurt real profitability."
+  },
+  "/insights/cost-of-marketing-mistakes/generating-500-leads-without-follow-up-system": {
+    "title": "500 Leads With No Follow-Up System | Supreme Metrix",
+    "description": "Calculate the illustrative business waste of generating 500 Meta Ads leads without fast WhatsApp routing, CRM stages, or structured callback discipline."
+  },
+  "/insights/cost-of-marketing-mistakes/hiring-agency-only-for-lower-fee": {
+    "title": "Risk of Hiring on Lowest Agency Fee | Supreme Metrix",
+    "description": "Compare total investment (agency fee + ad spend) in an illustrative INR example showing why choosing solely on the cheapest retainer can cost more overall."
+  },
+  "/insights/cost-of-marketing-mistakes/ignoring-existing-customers-while-acquiring-new-ones": {
+    "title": "Ignoring Existing Customers Cost | Supreme Metrix",
+    "description": "Understand why pouring 100% of marketing energy into cold ads while neglecting past buyers raises blended acquisition cost and caps long-term growth."
+  },
+  "/insights/cost-of-marketing-mistakes/increasing-ad-budgets-without-understanding-performance": {
+    "title": "Scaling Ad Budget Too Early Cost | Supreme Metrix",
+    "description": "Learn why jumping monthly Meta Ads spend before validating unit economics, conversion rate, and creative capacity magnifies existing funnel leaks."
+  },
+  "/insights/cost-of-marketing-mistakes/measuring-success-through-leads-instead-of-customers": {
+    "title": "Leads vs Customers Mistake Cost | Supreme Metrix",
+    "description": "See why celebrating 200 leads without tracking closed sales hides expensive campaigns—with illustrative INR math connecting leads to actual revenue."
+  },
+  "/insights/cost-of-marketing-mistakes/running-same-ad-creative-for-months": {
+    "title": "Cost of Running Same Ad Creative | Supreme Metrix",
+    "description": "Understand ad fatigue costs when businesses leave one Meta Ads graphic running for months—watching frequency climb, CTR dip, and CPL rise steadily."
+  },
+  "/insights/cost-of-marketing-mistakes/sending-paid-traffic-to-weak-landing-page": {
+    "title": "Cost of a Weak Landing Page | Supreme Metrix",
+    "description": "See the illustrative conversion loss of paying for Meta Ads clicks and landing buyers on slow, cluttered, or confusing mobile pages."
+  },
+  "/insights/cost-of-marketing-mistakes/spending-50000-without-conversion-tracking": {
+    "title": "₹50k Ad Spend Without Tracking Cost | Supreme Metrix",
+    "description": "See the illustrative cost of spending ₹50,000 on Meta Ads without clean Pixel or Conversion API tracking—and how to verify events before launch."
+  },
+  "/insights/cost-of-marketing-mistakes/targeting-everyone-instead-of-actual-buyer": {
+    "title": "Cost of Targeting Everyone on Meta | Supreme Metrix",
+    "description": "Learn why vague \"everyone in India\" ads waste budget on non-buyers—with an illustrative INR comparison against focused buyer positioning and geography."
+  },
+  "/insights/first-30-days-with-an-agency": {
+    "title": "First 30 Days With a Marketing Agency | Supreme Metrix",
+    "description": "See week by week what should happen in your first 30 days with a marketing agency—from research and tracking setup to campaign launch and review."
+  },
+  "/insights/founder-insights": {
+    "title": "Founder Insights & Agency Reality | Supreme Metrix",
+    "description": "Honest perspectives for Indian founders on hiring marketing agencies, questioning retainers, ad account ownership, and evaluating execution teams."
+  },
   "/insights/founder-insights/agency-client-responsibility-matrix-and-operating-framework": {
     "title": "Agency vs Client Responsibilities | Supreme Metrix",
     "description": "Honest matrix separating agency vs client responsibilities, plus the 14-step Supreme Metrix operating framework and INR unit economics across funnels."
+  },
+  "/insights/founder-insights/before-hiring-marketing-agency-talk-to-strategist": {
+    "title": "Meet the Strategist Before Hiring Agency | Supreme Metrix",
+    "description": "Five practical questions to ask the person who will actually plan and optimize your Meta Ads campaigns before signing a marketing agency retainer."
+  },
+  "/insights/founder-insights/marketing-cant-fix-a-broken-offer-or-sales-process": {
+    "title": "What Paid Ads Cannot Fix Alone | Supreme Metrix",
+    "description": "An honest reality check on business fundamentals paid ads amplify—pricing fit, product quality, trust proof, response speed, and sales handling."
+  },
+  "/insights/founder-insights/questions-to-ask-before-signing-a-marketing-retainer": {
+    "title": "Checklist Before Signing Agency Retainer | Supreme Metrix",
+    "description": "Verify scope, creative deliverables, ad account ownership, reporting cadence, exit terms, and communication channels before signing a marketing contract."
+  },
+  "/insights/founder-insights/reading-a-marketing-report-like-a-business-owner": {
+    "title": "How to Read a Meta Ads Report | Supreme Metrix",
+    "description": "Cut through vanity impressions and slide filler. Focus on five core numbers and two plain-language questions when reviewing any agency marketing report."
+  },
+  "/insights/founder-insights/who-should-own-your-meta-ad-account": {
+    "title": "Who Should Own Your Meta Ad Account | Supreme Metrix",
+    "description": "Understand why your company—never your agency—should hold primary Admin ownership of your Meta Business Manager, ad account, Pixel, and billing."
+  },
+  "/insights/founder-insights/why-agencies-promise-guaranteed-leads": {
+    "title": "Why Guaranteed Leads Need Scrutiny | Supreme Metrix",
+    "description": "Understand why real Meta Ads performance cannot be guaranteed upfront—and what honest agencies commit to instead across tracking, testing, and reporting."
+  },
+  "/insights/industry-growth-playbooks": {
+    "title": "Industry Growth Playbooks India | Supreme Metrix",
+    "description": "Explore genuinely industry-specific Meta Ads and lead generation playbooks for Real Estate, Ecommerce & D2C, Retail & Showrooms, and Events."
+  },
+  "/insights/industry-growth-playbooks/ecommerce-d2c": {
+    "title": "Ecommerce & D2C Growth Playbook | Supreme Metrix",
+    "description": "Practical Meta Ads playbook for Indian D2C and ecommerce brands covering CAC, add-to-cart drop-off, ROAS vs profit, LTV, positioning, and creative testing."
+  },
+  "/insights/industry-growth-playbooks/events-hospitality": {
+    "title": "Events & Hospitality Playbook | Supreme Metrix",
+    "description": "Meta Ads growth playbook for Indian event venues, wedding planners, banquet halls, artists, and private screening lounges: bookings, pacing, and metrics."
+  },
+  "/insights/industry-growth-playbooks/real-estate": {
+    "title": "Real Estate Growth Playbook | Supreme Metrix",
+    "description": "Industry-specific Meta Ads playbook for Indian real estate: buyer positioning, lead qualification, CRM site-visit pipelines, metrics, and common mistakes."
+  },
+  "/insights/industry-growth-playbooks/retail-showrooms": {
+    "title": "Retail & Showroom Growth Playbook | Supreme Metrix",
+    "description": "Local Meta Ads playbook for Indian retail stores and showrooms: driving qualified store enquiries, physical visits, offer positioning, and offline tracking."
+  },
+  "/insights/lead-generation": {
+    "title": "Lead Generation & CPL Guides India | Supreme Metrix",
+    "description": "Learn CPL, CPQL, and CAC formulas, why cheap leads waste sales time, landing pages vs instant forms, and real estate lead qualification across India."
+  },
+  "/insights/lead-generation/click-to-whatsapp-lead-quality-guide": {
+    "title": "Click-to-WhatsApp Meta Ads Guide India | Supreme Metrix",
+    "description": "Learn how Indian businesses run Click-to-WhatsApp Meta Ads cleanly with pre-filled qualification prompts, quick replies, and structured CRM tagging."
+  },
+  "/insights/lead-generation/cpl-vs-cpql-vs-cac": {
+    "title": "CPL vs CPQL vs CAC Formulas Explained | Supreme Metrix",
+    "description": "Master the difference between Cost Per Lead (CPL), Cost Per Qualified Lead (CPQL), and Customer Acquisition Cost (CAC) with simple INR formulas."
+  },
+  "/insights/lead-generation/how-qualification-questions-filter-junk-leads": {
+    "title": "Lead Form Qualification Questions Guide | Supreme Metrix",
+    "description": "Practical framework for adding budget, timeline, and location qualifying questions inside Meta Lead Forms without losing genuine high-intent buyers."
+  },
+  "/insights/lead-generation/india-market-metro-tier2-regional-cod-strategy": {
+    "title": "India Meta Ads: Tier 2/3 & COD | Supreme Metrix",
+    "description": "Indian buyer strategy covering Metro vs Tier 2/3 cities, Hindi & regional creatives, price anchoring, COD vs UPI/RTO economics, WhatsApp trust & festive peaks."
+  },
+  "/insights/lead-generation/instant-forms-vs-landing-pages-india": {
+    "title": "Meta Instant Forms vs Landing Pages | Supreme Metrix",
+    "description": "Compare Meta Lead Ads Instant Forms against mobile landing pages across speed, CPL, buyer education, Pixel signals, and Indian lead quality."
+  },
+  "/insights/lead-generation/meta-ads-for-real-estate-lead-quality": {
+    "title": "Meta Ads for Real Estate Lead Quality | Supreme Metrix",
+    "description": "Learn how Indian developers and channel partners improve Meta Ads real estate lead quality with micro-market hooks, budget bands, and CRM site-visit tracking."
+  },
+  "/insights/lead-generation/speed-to-lead-sales-follow-up-reality": {
+    "title": "Speed to Lead & Follow-Up Guide | Supreme Metrix",
+    "description": "See why delayed callbacks turn warm Instagram and Facebook leads cold—and build a practical follow-up rhythm linking Meta Ads directly to WhatsApp and CRM."
+  },
+  "/insights/lead-generation/what-is-cpl-and-how-to-calculate-it": {
+    "title": "What Is CPL & How to Calculate It | Supreme Metrix",
+    "description": "Learn the exact Cost Per Lead (CPL) formula with illustrative Indian rupee examples, plus why ad-spend-only CPL differs from fully loaded CPL."
+  },
+  "/insights/lead-generation/why-cheap-leads-are-expensive": {
+    "title": "Why Cheap Leads Are Often Expensive | Supreme Metrix",
+    "description": "Compare two illustrative Meta Ads lead scenarios showing how a lower CPL can still produce a much higher Cost Per Customer (CAC) and waste sales capacity."
+  },
+  "/insights/lead-generation/why-leads-stop-picking-up-the-phone": {
+    "title": "Why Meta Leads Dont Pick Up Calls | Supreme Metrix",
+    "description": "Common reasons Indian prospects ignore calls after submitting Facebook or Instagram forms—and practical steps to boost pickup and conversation rates."
+  },
+  "/insights/meta-ads": {
+    "title": "Meta Ads Intelligence & Guides | Supreme Metrix",
+    "description": "Practical Meta Ads guides covering Facebook and Instagram auctions, learning phase, Conversion API, Advantage+ targeting, and campaign diagnostics in India."
+  },
+  "/insights/meta-ads/advantage-plus-vs-manual-targeting": {
+    "title": "Advantage+ vs Manual Meta Targeting | Supreme Metrix",
+    "description": "Understand when Meta Advantage+ broad delivery works well for Indian businesses and when tighter geographic or manual targeting protects lead quality."
+  },
+  "/insights/meta-ads/boosting-posts-vs-ads-manager": {
+    "title": "Boosted Posts vs Meta Ads Manager | Supreme Metrix",
+    "description": "Compare the Instagram Boost button against full Meta Ads Manager across objectives, tracking, lead qualification, creative testing, and budget control."
+  },
+  "/insights/meta-ads/facebook-vs-instagram-placements-india": {
+    "title": "Facebook vs Instagram Placements India | Supreme Metrix",
+    "description": "Compare how Indian buyers behave across Instagram Reels, Stories, Facebook Feeds, and Audience Network so your creative format fits each placement."
+  },
+  "/insights/meta-ads/full-funnel-meta-ads-tofu-mofu-bofu-india": {
+    "title": "TOFU, MOFU & BOFU Meta Ads Guide India | Supreme Metrix",
+    "description": "Understand TOFU, MOFU, and BOFU on Meta Ads with Indian business examples, creative formats, KPIs, and when a consolidated direct-response setup works better."
+  },
+  "/insights/meta-ads/how-long-meta-ads-take-to-stabilize": {
+    "title": "How Long Meta Ads Take to Stabilize | Supreme Metrix",
+    "description": "Set realistic timelines for Meta Ads testing, signal learning, creative iteration, and sales feedback across local, D2C, and real estate campaigns."
+  },
+  "/insights/meta-ads/how-meta-ads-actually-work-for-businesses": {
+    "title": "How Meta Ads Work for Indian Businesses | Supreme Metrix",
+    "description": "Plain-English guide to how the Meta Ads auction, targeting signals, 3-second creative hooks, learning phase, and Conversion API actually work for businesses."
+  },
+  "/insights/meta-ads/meta-ads-learning-phase-explained": {
+    "title": "Meta Ads Learning Phase Explained | Supreme Metrix",
+    "description": "Learn how Meta Ads exits the learning phase, what counts as a significant edit, and why resetting campaigns daily inflates Indian acquisition costs."
+  },
+  "/insights/meta-ads/meta-ads-rules-and-platform-changes-2026": {
+    "title": "Meta Ads Rules & Changes 2026 — Verified | Supreme Metrix",
+    "description": "December 2026 Meta Ads rules verified from official docs: Advantage+, targeting exclusions, learning phase, attribution windows & practical India guidance."
+  },
+  "/insights/meta-ads/meta-app-promotion-campaigns-guide-india": {
+    "title": "Meta App Promotion Campaigns Guide | Supreme Metrix",
+    "description": "Learn when Meta App Promotion campaigns make sense for Indian businesses, SDK/MMP setup requirements, Android vs iOS splits, and why CPI alone misleads."
+  },
+  "/insights/meta-ads/meta-odax-campaign-objectives-guide": {
+    "title": "Meta ODAX Campaign Objectives Guide | Supreme Metrix",
+    "description": "Complete breakdown of Awareness, Traffic, Engagement, Leads, Sales, and App Promotion on Meta Ads—plus Objective vs Conversion Location vs Performance Goal."
+  },
+  "/insights/meta-ads/meta-pixel-and-conversion-api-basics": {
+    "title": "Meta Pixel & Conversion API Guide | Supreme Metrix",
+    "description": "Plain-English explanation of Meta Pixel, server-side Conversion API, event deduplication, and why clean tracking directly affects ad efficiency."
+  },
+  "/insights/meta-ads/meta-special-ad-categories-india-guide": {
+    "title": "Meta Special Ad Categories Guide India | Supreme Metrix",
+    "description": "Guide to Meta Special Ad Categories (Housing, Employment, Finance, Politics), Instant Forms, WhatsApp Status rules & India vs US/Canada targeting limits."
+  },
+  "/insights/meta-ads/understanding-cpm-ctr-cpc-cpl-cac": {
+    "title": "CPM, CTR, CPC, CPL & CAC Explained | Supreme Metrix",
+    "description": "A clear glossary explaining CPM, CTR, CPC, CPL, and CAC on Meta Ads—showing which metrics are diagnostic clues and which govern real business profit."
+  },
+  "/insights/meta-ads/why-meta-ads-arent-generating-sales": {
+    "title": "Why Meta Ads Get Clicks But No Sales | Supreme Metrix",
+    "description": "Diagnose why Facebook and Instagram ads fail to convert into revenue: offer gaps, weak creative filtering, landing page friction, and slow sales follow-up."
+  },
+  "/insights/meta-ads/why-roas-dropped-after-scaling": {
+    "title": "Why Meta Ads Drop After Scaling Budget | Supreme Metrix",
+    "description": "Understand why doubling ad spend often raises CPL or lowers ROAS—and how gradual scaling, fresh creative volume, and audience expansion keep performance steady."
+  },
+  "/insights/property-portals-vs-facebook-instagram-ads": {
+    "title": "Property Portals vs Meta Ads in India | Supreme Metrix",
+    "description": "Neutral guide comparing shared property portals (99acres, Magicbricks) vs exclusive Facebook & Instagram ads for Indian builders and real estate brokers."
+  },
+  "/insights/supreme-metrix-perspective": {
+    "title": "The Supreme Metrix Perspective | Editorial Series",
+    "description": "Read 10 direct founder-led viewpoints challenging common marketing myths about lead counts, agency fees, bigger budgets, and sales alignment."
+  },
+  "/insights/supreme-metrix-perspective/before-hiring-meet-person-designing-campaigns": {
+    "title": "Meet Your Campaign Strategist First | Supreme Metrix",
+    "description": "Founder perspective on why speaking with the execution strategist alongside sales helps clarify real thinking before signing any marketing retainer."
+  },
+  "/insights/supreme-metrix-perspective/campaign-designed-around-customer-not-agency": {
+    "title": "Customer-First Campaign Design | Supreme Metrix",
+    "description": "Why cookie-cutter agency packages fail real businesses—and how campaign format, funnel, and follow-up should adapt to actual buyer behaviour."
+  },
+  "/insights/supreme-metrix-perspective/if-agency-doesnt-understand-customer": {
+    "title": "Know the Customer Before Running Ads | Supreme Metrix",
+    "description": "Founder essay explaining why knowing buyer motivations, hesitations, and family dynamics matters far more than copying Meta Ads campaign templates."
+  },
+  "/insights/supreme-metrix-perspective/marketing-not-judged-only-by-monthly-fee": {
+    "title": "Judge Marketing Beyond Monthly Fee | Supreme Metrix",
+    "description": "Founder view on evaluating agency retainer fees alongside media spend, decision quality, deliverables, and long-term business economics."
+  },
+  "/insights/supreme-metrix-perspective/not-every-business-needs-bigger-ad-budget": {
+    "title": "You May Not Need a Bigger Ad Budget | Supreme Metrix",
+    "description": "Why pouring more money into leaky landing pages, weak follow-up, or untested offers wastes capital—and what to fix first before scaling spend."
+  },
+  "/insights/supreme-metrix-perspective/stop-asking-how-many-leads-ask-how-to-qualify": {
+    "title": "Ask How Leads Will Be Qualified | Supreme Metrix",
+    "description": "Founder perspective: why asking agencies for raw lead counts pushes them toward weak forms—and what qualification questions protect your sales team."
+  },
+  "/insights/supreme-metrix-perspective/why-advertising-should-begin-with-business-understanding": {
+    "title": "Start Ads With Business Clarity | Supreme Metrix",
+    "description": "Why Supreme Metrix starts every engagement by studying business model, margins, buyers, and sales flow before drafting ad creatives."
+  },
+  "/insights/supreme-metrix-perspective/why-customer-retention-belongs-in-growth-strategy": {
+    "title": "Why Retention Belongs in Growth | Supreme Metrix",
+    "description": "Direct view on why treating ads as a one-time acquisition faucet wastes earned trust—and how post-sale care strengthens long-term growth."
+  },
+  "/insights/supreme-metrix-perspective/why-more-leads-do-not-mean-more-business": {
+    "title": "Why More Leads ≠ More Business | Supreme Metrix",
+    "description": "Why doubling enquiry volume with weak intent often lowers closing rate, exhausts sales teams, and raises real Cost Per Customer."
+  },
+  "/insights/supreme-metrix-perspective/your-agency-cannot-fix-your-sales-team": {
+    "title": "Why Agencies Cant Fix Sales Teams | Supreme Metrix",
+    "description": "Direct founder view on the honest boundary between marketing and sales—why fast follow-up, tone, and offer clarity decide whether leads close."
+  },
+  "/insights/tools": {
+    "title": "Meta Ads & Growth Calculators India | Supreme Metrix",
+    "description": "Free interactive calculators for CPL, CPQL, CAC, Meta Ads budget planning, agency fee value breakdowns, and customer LTV economics in INR."
+  },
+  "/instagram-ads-agency": {
+    "title": "Instagram Ads Agency India — Reels & D2C | Supreme Metrix",
+    "description": "Instagram Ads agency specializing in Reels storytelling, Story conversion ads, and D2C, wedding, fashion, and experience bookings across India."
+  },
+  "/kolkata-real-estate-leads": {
+    "title": "Kolkata Real Estate Leads | Supreme Metrix",
+    "description": "Exclusive residential buyer leads across New Town Rajarhat, EM Bypass, Salt Lake & South Kolkata with corridor-specific Meta Ads & CRM routing."
+  },
+  "/lead-generation": {
+    "title": "Lead Generation Agency India | Supreme Metrix",
+    "description": "Lead generation agency in India helping B2B, real estate, wedding, and service businesses capture higher-intent customer enquiries with CRM-ready qualification."
+  },
+  "/marriage-bureau-marketing": {
+    "title": "Marriage Bureau Marketing India | Supreme Metrix",
+    "description": "Generate verified, discreet family & NRI enquiries for marriage bureaus and personalized matchmaking agencies in India with Meta Ads and CRM systems."
+  },
+  "/meta-ads-agency": {
+    "title": "Best Meta Ads Agency in India — FB & IG Ads | Supreme Metrix",
+    "description": "Supreme Metrix is a Meta Ads agency helping Indian businesses grow across Tier-1 & Tier-2 cities with Facebook & Instagram ads, tracking, and CRM leads."
+  },
+  "/meta-ads-expert": {
+    "title": "Meta Ads Account Audit & Scaling Expert | Supreme Metrix",
+    "description": "1-on-1 Meta Ads account audits and scaling consultations in India: fix broken Pixels, learning-phase resets, wasted spend, and lead-quality bottlenecks."
+  },
+  "/meta-ads-management": {
+    "title": "Monthly Meta Ads Management Scope India | Supreme Metrix",
+    "description": "What monthly Meta Ads management includes for Indian brands: weekly optimisation cadence, creative refreshes, frequency control, CAPI hygiene & reporting."
+  },
+  "/meta-ads-pricing": {
+    "title": "Meta Ads Pricing & Budget India | Supreme Metrix",
+    "description": "Transparent breakdown of Meta Ads agency pricing and recommended Facebook & Instagram ad budgets in India for local businesses, D2C stores, and real estate."
+  },
+  "/meta-ads-services": {
+    "title": "Meta Ads Services India | Supreme Metrix",
+    "description": "End-to-end Meta Ads services in India: audience strategy, Reels & static creative testing, Pixel + Conversion API setup, and WhatsApp CRM lead funnels."
   },
   "/meta-ads-updates": {
     "title": "Meta Ads Updates & Intelligence | Supreme Metrix",
     "description": "Verified Meta Ads Manager, Business Suite, Advantage+, Lead Ads, WhatsApp, CAPI, and Indian ASCI advertising policy updates explained for Indian businesses."
   },
-  "/meta-ads-updates/detailed-targeting-exclusions-removed": {
-    "title": "Meta Removes Detailed Targeting Exclusions | Supreme Metrix",
-    "description": "Meta removed Detailed Targeting Exclusions inside ad sets. Learn what changed and how Indian advertisers use Custom Audience exclusions and creative cues."
-  },
   "/meta-ads-updates/advantage-plus-audience-controls-vs-suggestions": {
     "title": "Advantage+ Audience Controls vs Suggestions | Supreme Metrix",
     "description": "Understand hard Audience Controls vs flexible AI Suggestions under Meta Advantage+ Audience—plus practical city and language protection for India."
+  },
+  "/meta-ads-updates/asci-india-influencer-disclosure-material-connection-reminder": {
+    "title": "ASCI India Influencer Disclosure Reminder | Supreme Metrix",
+    "description": "Key ASCI influencer disclosure obligations in India covering material connections, barter, AI personas, credential checks, joint liability, and CCPA risk."
+  },
+  "/meta-ads-updates/detailed-targeting-exclusions-removed": {
+    "title": "Meta Removes Detailed Targeting Exclusions | Supreme Metrix",
+    "description": "Meta removed Detailed Targeting Exclusions inside ad sets. Learn what changed and how Indian advertisers use Custom Audience exclusions and creative cues."
   },
   "/meta-ads-updates/meta-ads-insights-api-1-day-view-attribution": {
     "title": "Meta 1-Day View Attribution API Update | Supreme Metrix",
@@ -779,28 +684,140 @@
     "title": "Special Ad Categories & WhatsApp Status | Supreme Metrix",
     "description": "Meta expanded Credit to Financial Products & Services and clarified WhatsApp Status SAC eligibility outside US/Canada—plus NRI cross-border tips."
   },
-  "/meta-ads-updates/asci-india-influencer-disclosure-material-connection-reminder": {
-    "title": "ASCI India Influencer Disclosure Reminder | Supreme Metrix",
-    "description": "Key ASCI influencer disclosure obligations in India covering material connections, barter, AI personas, credential checks, joint liability, and CCPA risk."
-  },
-  "/wedding-singer-sufi-band-leads": {
-    "title": "Wedding Singer & Sufi Band Leads India | Supreme Metrix",
-    "description": "Get direct wedding singer, Sufi band, sangeet night, and musical phera booking enquiries across India and NRI destination markets via Meta Ads & CRM."
-  },
-  "/birthday-party-event-marketing": {
-    "title": "Birthday Party Event Marketing India | Supreme Metrix",
-    "description": "Generate local bookings for birthday party planners, kids play zones, private theatre surprises, anniversaries, and farmhouse parties via Meta Ads."
+  "/meta-ads-vs-google-ads": {
+    "title": "Meta Ads vs Google Ads in India (2026) | Supreme Metrix",
+    "description": "Practical comparison of Meta Ads (Facebook & Instagram) vs Google Search Ads for Indian real estate, D2C brands, weddings, and service businesses."
   },
   "/multi-business-growth-marketing-agency": {
     "title": "Multi-Business Marketing Agency India | Supreme Metrix",
     "description": "One Meta Ads & CRM partner for multi-business owners, entrepreneurs, and family business groups in India. Isolated accounts, clean tracking & clear reporting."
   },
-  "/corporate-event-party-lead-generation": {
-    "title": "Corporate Event & Party Leads India | Supreme Metrix",
-    "description": "Generate B2B corporate event, gala night, cocktail party, conference, and annual day enquiries in India via Meta Ads, landing pages, and CRM lead qualification."
+  "/mumbai-real-estate-leads": {
+    "title": "Mumbai Real Estate Leads | Supreme Metrix",
+    "description": "Exclusive homebuyer enquiries for Mumbai, Thane & Navi Mumbai launches and redevelopment projects—MahaRERA-clear Meta Ads & instant CRM routing."
+  },
+  "/performance-marketing": {
+    "title": "Multi-Channel Performance Marketing | Supreme Metrix",
+    "description": "Full-funnel performance marketing aligned to CAC, MER & unit economics—connecting paid social, landing pages, conversion tracking & CRM feedback in India."
+  },
+  "/privacy-policy": {
+    "title": "Privacy Policy (DPDP Act Compliant) | Supreme Metrix",
+    "description": "Learn how Supreme Metrix collects, uses, protects, and deletes personal data submitted via enquiry forms and analytics tools in line with India's DPDP Act."
+  },
+  "/pune-real-estate-leads": {
+    "title": "Pune Real Estate Leads | Supreme Metrix",
+    "description": "Exclusive residential buyer leads across Hinjewadi, Baner-Balewadi, Kharadi & Wakad. Pre-qualified Meta Ads & WhatsApp CRM built for site visits."
   },
   "/questions": {
     "title": "Marketing Questions Answered | Supreme Metrix",
     "description": "Direct answers to common Indian business questions on Meta Ads, Facebook & Instagram ads, daily budgets, GST, CPL, lead quality, real estate, D2C & CRM."
+  },
+  "/real-estate-leads": {
+    "title": "Site-Visit & Buyer Lead Systems India | Supreme Metrix",
+    "description": "Exclusive new-project site-visit enquiry systems for Indian builders: pre-qualifying forms, WhatsApp routing, RERA-clear pages & telecalling CRM sync."
+  },
+  "/real-estate-marketing": {
+    "title": "Real Estate Digital Marketing Agency India | Supreme Metrix",
+    "description": "Real estate marketing agency helping builders, developers, and channel partners across Delhi NCR & India generate qualified property enquiries and site visits."
+  },
+  "/real-estate-meta-ads": {
+    "title": "Meta Ads Campaigns for Property Launches | Supreme Metrix",
+    "description": "Run Housing Special Ad Category compliant Facebook & Instagram campaigns for residential launches with map-pin targeting and Reels walkthroughs in India."
+  },
+  "/services": {
+    "title": "Services: Meta Ads, Leads & CRM | Supreme Metrix",
+    "description": "Explore all 14 performance marketing, industry lead generation, website development, social media, and CRM sales automation services offered by Supreme Metrix."
+  },
+  "/services/b2b-marketing": {
+    "title": "B2B Lead Generation Agency India | Supreme Metrix",
+    "description": "B2B lead generation agency for Indian manufacturers, OEMs, SaaS, and corporate service firms using targeted ads and CRM pipelines."
+  },
+  "/services/b2c-marketing": {
+    "title": "Retail & Showroom Lead Generation India | Supreme Metrix",
+    "description": "Reach Indian consumer buyers with high-intent Meta Ads, mobile-first landing pages, and fast WhatsApp enquiry flows across metros and Tier-2 growth cities."
+  },
+  "/services/crm-sales-automation": {
+    "title": "CRM & Lead Follow-Up Automation India | Supreme Metrix",
+    "description": "CRM, sales pipeline management, and marketing automation for Indian businesses connecting Meta Ads and WhatsApp into structured follow-ups."
+  },
+  "/services/d2c-ecommerce": {
+    "title": "D2C & Ecommerce Meta Ads India | Supreme Metrix",
+    "description": "D2C marketing agency scaling Indian online stores with ecommerce Meta Ads, creative testing, mobile CRO, and repeat-purchase CRM flows."
+  },
+  "/services/event-marketing": {
+    "title": "Event Marketing & Booking Agency India | Supreme Metrix",
+    "description": "Event marketing agency helping expos, concerts, live shows, and corporate events drive registrations, ticket sales, and sponsor enquiries."
+  },
+  "/services/lead-generation": {
+    "title": "Lead Generation Services India — Enquiries | Supreme Metrix",
+    "description": "Facebook and Instagram lead generation services for Indian businesses. Capture qualified buyer enquiries with CRM follow-up automation."
+  },
+  "/services/lead-management": {
+    "title": "Lead Management & Sales Routing India | Supreme Metrix",
+    "description": "Structured lead management services to organize enquiries, accelerate first response, improve sales follow-ups, and convert leads into customers across India."
+  },
+  "/services/meta-ads": {
+    "title": "Meta Ads Agency India — Facebook & IG Ads | Supreme Metrix",
+    "description": "Facebook and Instagram advertising agency in India. Structured Meta Ads management, creative testing, and CAPI tracking built for sales."
+  },
+  "/services/private-theatre-marketing": {
+    "title": "Private Theatre Marketing Agency India | Supreme Metrix",
+    "description": "Increase weekday and weekend slot occupancy for private theatre and celebration lounge brands across India with hyper-local Meta Ads and booking funnels."
+  },
+  "/services/product-launch": {
+    "title": "Product Launch Marketing Agency India | Supreme Metrix",
+    "description": "Launch new products, collections, and services across India with structured pre-launch demand, launch-week Meta Ads, and conversion landing pages."
+  },
+  "/services/real-estate-marketing": {
+    "title": "Real Estate Lead Generation Agency India | Supreme Metrix",
+    "description": "Property lead generation for builders, developers, and channel partners. Qualified residential and commercial real estate leads via Meta Ads."
+  },
+  "/services/social-media-management": {
+    "title": "Social Media Management Agency India | Supreme Metrix",
+    "description": "Consistent, business-focused social media management for Indian brands. Build customer trust on Instagram, Facebook, and LinkedIn without fluff."
+  },
+  "/services/website-development": {
+    "title": "Website & Landing Pages India | Supreme Metrix",
+    "description": "Fast, conversion-focused websites and mobile landing pages engineered for Meta Ads tracking, clear trust signals, WhatsApp routing & Core Web Vitals."
+  },
+  "/services/wedding-lead-generation": {
+    "title": "Wedding Venue & Planner Marketing India | Supreme Metrix",
+    "description": "Dedicated wedding marketing agency for banquet halls, resorts, planners, and bridal brands. Capture qualified wedding booking enquiries across India."
+  },
+  "/terms-and-conditions": {
+    "title": "Terms & Conditions | Supreme Metrix",
+    "description": "Read the website Terms & Conditions for Supreme Metrix covering service engagement terms, ad disclaimers, IP rights, and portfolio transparency."
+  },
+  "/wedding-decorator-marketing": {
+    "title": "Wedding Decorator Marketing India | Supreme Metrix",
+    "description": "Generate qualified leads for wedding decorators, floral designers, luxury mandap creators, and LED stage production houses across Delhi NCR & pan-India."
+  },
+  "/wedding-marketing": {
+    "title": "Wedding Marketing Agency India | Supreme Metrix",
+    "description": "Wedding marketing agency for luxury planners, destination venues, musicians, and hospitality brands across India. Capture qualified seasonal family enquiries."
+  },
+  "/wedding-planner-marketing": {
+    "title": "Wedding Planner Marketing India | Supreme Metrix",
+    "description": "Generate high-budget wedding planner enquiries for big fat Indian weddings and luxury celebrations. Meta Ads, Reels storytelling, and family CRM follow-ups."
+  },
+  "/wedding-singer-sufi-band-leads": {
+    "title": "Wedding Singer & Sufi Band Leads India | Supreme Metrix",
+    "description": "Get direct wedding singer, Sufi band, sangeet night, and musical phera booking enquiries across India and NRI destination markets via Meta Ads & CRM."
+  },
+  "/work": {
+    "title": "Selected Work & Case Studies — Supreme Metrix",
+    "description": "Explore illustrative campaign architectures across Real Estate, Weddings, Private Theatres, D2C Skincare, and B2B Industrial pipelines."
+  },
+  "/school-admission-lead-generation": {
+    "title": "School Admission Lead Generation India | Supreme Metrix",
+    "description": "Meta Ads & parent enquiry systems for K-12 schools, preschools, and coaching institutes in India. Campus-tour booking, pin-code ads & WhatsApp CRM."
+  },
+  "/gym-fitness-lead-generation": {
+    "title": "Gym & Fitness Lead Generation India | Supreme Metrix",
+    "description": "Hyper-local 3–5 km Meta Ads for gyms, Pilates, yoga, and fitness studios in India. Trial-pass qualification, WhatsApp booking & no-show reduction."
+  },
+  "/clinic-healthcare-marketing": {
+    "title": "Clinic & Healthcare Marketing India | Supreme Metrix",
+    "description": "Compliant Meta Ads & appointment funnels for dental, dermatology, physio & wellness clinics in India. Policy-safe ad copy, local reach & CRM booking."
   }
 }

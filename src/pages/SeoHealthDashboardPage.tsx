@@ -588,6 +588,40 @@ export default function SeoHealthDashboardPage() {
               </ol>
             </div>
 
+            {/* External Authority, Analytics & AI Search — Honest Status */}
+            <div className="rounded-2xl border border-[#E5EAF2] bg-white p-6">
+              <div className="flex flex-col justify-between gap-2 sm:flex-row sm:items-end">
+                <div>
+                  <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#1838E8]">
+                    Connected vs Pending External Tools
+                  </p>
+                  <h2 className="mt-1 font-heading text-lg font-extrabold text-[#101D35]">
+                    Authority, Analytics &amp; AI Search Monitoring Status
+                  </h2>
+                </div>
+                <span className="text-xs font-semibold text-[#596579]">
+                  Zero fabricated DA, DR, AS, backlink or traffic figures
+                </span>
+              </div>
+              <div className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">
+                {[
+                  { label: 'Google Tag Manager', status: `${report.summary.gtmScriptsInIndexHtml} containers detected — select 1 active` },
+                  { label: 'GA4 / Meta Pixel / CAPI', status: 'Event layer ready — connect live IDs & CRM offline sync' },
+                  { label: 'Bing Webmaster Tools', status: 'Verification XML live — export data pending sign-in' },
+                  { label: 'PageSpeed / CrUX Field', status: 'Pending live production URL test' },
+                  { label: 'Ahrefs / Semrush / Moz', status: 'Unavailable — no external API connected' },
+                  { label: 'Backlinks & Referring Domains', status: 'Pending external authority export' },
+                  { label: 'Qualified Leads & Sales', status: 'Requires CRM stage feedback integration' },
+                  { label: 'AI Overviews / ChatGPT / Perplexity', status: 'Manual benchmark sheet only — no full API' },
+                ].map((item) => (
+                  <div key={item.label} className="rounded-xl border border-[#E5EAF2] bg-[#F5F8FC]/70 p-4">
+                    <p className="text-xs font-bold text-[#101D35]">{item.label}</p>
+                    <p className="mt-1.5 text-xs leading-relaxed text-[#596579]">{item.status}</p>
+                  </div>
+                ))}
+              </div>
+            </div>
+
             {/* Flagged Warnings & Heavy Assets */}
             <div className="grid grid-cols-1 gap-6 lg:grid-cols-2">
               <div className="rounded-2xl border border-[#E5EAF2] bg-white p-6">

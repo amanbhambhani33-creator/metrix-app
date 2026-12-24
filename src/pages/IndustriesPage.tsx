@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom';
 import { ArrowRight, MapPin } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
+import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
 import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
@@ -145,16 +146,14 @@ export default function IndustriesPage() {
                 className="group flex flex-col justify-between overflow-hidden rounded-2xl border border-[#E5EAF2] bg-white transition-all duration-200 hover:-translate-y-0.5 hover:border-[#202431]"
               >
                 <div className="relative h-56 overflow-hidden">
-                  <img
+                  <MediaFrame
                     src={sector.image}
                     alt={sector.imageAlt}
-                    referrerPolicy="no-referrer"
-                    loading="lazy"
-                    decoding="async"
-                    className="h-full w-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    aspectClass="h-full w-full"
+                    className="border-0"
                   />
                   <div
-                    className="absolute inset-x-0 top-0 h-1.5"
+                    className="absolute inset-x-0 top-0 z-10 h-1.5"
                     style={{ backgroundColor: sector.accent }}
                   />
                 </div>
@@ -375,6 +374,41 @@ export default function IndustriesPage() {
                   key={hub.path}
                   to={hub.path}
                   className="flex min-h-[44px] items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] px-3 py-2 text-center text-xs font-bold text-white transition-colors hover:border-[#FF6548] hover:bg-[#FF6548] hover:text-white sm:text-sm"
+                >
+                  {hub.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+
+          <div className="mt-10 border-t border-white/12 pt-10" data-reveal>
+            <div className="flex flex-col justify-between gap-3 sm:flex-row sm:items-end">
+              <div>
+                <p className="text-xs font-bold uppercase tracking-[0.14em] text-[#8657E8]">
+                  Local High-Intent Verticals
+                </p>
+                <h3 className="mt-1.5 font-heading text-xl font-extrabold text-white sm:text-2xl">
+                  Education Admissions, Fitness Studios &amp; Healthcare Clinics
+                </h3>
+              </div>
+              <Link
+                to="/services/lead-generation"
+                className="inline-flex items-center gap-1.5 text-xs font-bold uppercase tracking-wider text-[#A5E65A] hover:underline"
+              >
+                <span>Lead Generation Systems</span>
+                <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
+              </Link>
+            </div>
+            <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-3">
+              {[
+                { label: 'Schools & Coaching Admissions', path: '/school-admission-lead-generation' },
+                { label: 'Gyms, Pilates & Fitness Studios', path: '/gym-fitness-lead-generation' },
+                { label: 'Dental, Derma & Healthcare Clinics', path: '/clinic-healthcare-marketing' },
+              ].map((hub) => (
+                <Link
+                  key={hub.path}
+                  to={hub.path}
+                  className="flex min-h-[48px] items-center justify-center rounded-xl border border-white/15 bg-white/[0.06] px-4 py-2.5 text-center text-xs font-bold text-white transition-colors hover:border-[#A5E65A] hover:bg-[#A5E65A] hover:text-[#101D35] sm:text-sm"
                 >
                   {hub.label}
                 </Link>

@@ -4,8 +4,13 @@ import { MotionConfig } from 'motion/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import GrowthSpotlightDrawer from './components/insights/GrowthSpotlightDrawer';
+import FloatingSearchButton from './components/FloatingSearchButton';
 import HomePage from './pages/HomePage';
-import { initTrackingScripts } from './lib/analytics';
+import {
+  captureAttributionContext,
+  initTrackingScripts,
+  trackPageView,
+} from './lib/analytics';
 import { registerWebMcpTools } from './lib/webmcp';
 
 function lazyWithRetry<T extends ComponentType<any>>(
@@ -94,6 +99,8 @@ function ScrollToTop() {
   const { pathname, hash } = useLocation();
 
   useEffect(() => {
+    captureAttributionContext();
+    trackPageView(pathname);
     if (hash) {
       const target = document.getElementById(hash.replace('#', ''));
       if (target) {
@@ -109,6 +116,7 @@ function ScrollToTop() {
 
 export default function App() {
   useEffect(() => {
+    captureAttributionContext();
     initTrackingScripts();
     return registerWebMcpTools();
   }, []);
@@ -198,6 +206,7 @@ export default function App() {
           </main>
           <Footer />
           <GrowthSpotlightDrawer />
+          <FloatingSearchButton />
         </div>
       </BrowserRouter>
     </MotionConfig>

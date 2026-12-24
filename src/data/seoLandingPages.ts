@@ -1,5 +1,7 @@
 import { IMAGES } from './siteData';
 import { TIER_2_CITY_PAGES } from './tier2CityPages';
+import { VERTICAL_GROWTH_PAGES } from './verticalGrowthPages';
+import { CITY_DEEP_CONTEXT, CITY_CROSS_LINKS } from './cityDeepContext';
 
 export interface SeoLandingPageContent {
   slug: string;
@@ -32,6 +34,10 @@ export interface SeoLandingPageContent {
   relatedLinks: Array<{
     label: string;
     path: string;
+  }>;
+  localContextSections?: Array<{
+    heading: string;
+    copy: string;
   }>;
 }
 
@@ -619,7 +625,7 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     customerRealityCopy:
       'Clean architectural renders, commute reality maps, and clear price-band hooks attract serious buyers in specific NCR and metro pin-codes while screening out mismatched budgets.',
     indianMarketNuance:
-      'Special Ad Category compliance and local pin-code clustering around corporate hubs, business parks, and affluent residential pockets keep real estate Meta Ads compliant and productive.',
+      'Meta Housing Special Ad Category rules and Indian state RERA requirements apply to every property campaign—display active RERA registration numbers, website details, and mandated state QR codes (such as MahaRERA) on creatives and landing pages. Pair pre-qualified forms with instant CRM webhooks and WhatsApp brochure delivery (targeting under 20 minutes) so hot buyers do not go cold.',
     executionPillars: [
       {
         step: '01',
@@ -3770,6 +3776,24 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     ],
   },
   ...TIER_2_CITY_PAGES,
+  ...VERTICAL_GROWTH_PAGES,
 };
+
+for (const [slug, page] of Object.entries(SEO_LANDING_PAGES)) {
+  const extraSections = CITY_DEEP_CONTEXT[slug];
+  if (extraSections && extraSections.length > 0 && !page.localContextSections) {
+    page.localContextSections = extraSections;
+  }
+  const extraLinks = CITY_CROSS_LINKS[slug];
+  if (extraLinks && extraLinks.length > 0) {
+    const existingPaths = new Set(page.relatedLinks.map((l) => l.path));
+    for (const link of extraLinks) {
+      if (!existingPaths.has(link.path)) {
+        page.relatedLinks.push(link);
+        existingPaths.add(link.path);
+      }
+    }
+  }
+}
 
 export const SEO_LANDING_LIST = Object.values(SEO_LANDING_PAGES);

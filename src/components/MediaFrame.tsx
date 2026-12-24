@@ -35,18 +35,23 @@ export default function MediaFrame({
       className={`relative overflow-hidden bg-[#F5F8FC] border border-[#E7ECF2] ${aspectClass} ${className}`}
     >
       {!failed ? (
-        <img
-          src={src}
-          alt={alt}
-          width={dims?.width}
-          height={dims?.height}
-          referrerPolicy="no-referrer"
-          loading={priority ? 'eager' : 'lazy'}
-          decoding={priority ? 'sync' : 'async'}
-          fetchPriority={priority ? 'high' : undefined}
-          onError={() => setFailed(true)}
-          className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
-        />
+        <picture>
+          {dims && src.endsWith('.jpg') && (
+            <source srcSet={src.replace(/\.jpg$/, '.webp')} type="image/webp" />
+          )}
+          <img
+            src={src}
+            alt={alt}
+            width={dims?.width}
+            height={dims?.height}
+            referrerPolicy="no-referrer"
+            loading={priority ? 'eager' : 'lazy'}
+            decoding={priority ? 'sync' : 'async'}
+            fetchPriority={priority ? 'high' : undefined}
+            onError={() => setFailed(true)}
+            className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
+          />
+        </picture>
       ) : (
         <div className="flex h-full w-full flex-col items-center justify-center gap-3 bg-gradient-to-br from-[#F5F8FC] via-white to-[#E7ECF2] p-6 text-center">
           <div className="flex h-11 w-11 items-center justify-center rounded-lg border border-[#E7ECF2] bg-white text-[#168DDA]">

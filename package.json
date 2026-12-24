@@ -15,6 +15,7 @@
     "start": "node server.js",
     "preview": "vite preview",
     "clean": "rm -rf dist",
+    "generate:ssr": "tsx scripts/build-ssr-content.ts",
     "lint": "tsc --noEmit"
   },
   "dependencies": {

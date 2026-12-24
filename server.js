@@ -1,4 +1,5 @@
 import express from 'express';
+import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -21,6 +22,13 @@ const VALID_SERVICES = new Set([
   'Lead Generation',
   'Real Estate Marketing',
   'Event & Wedding Marketing',
+  'Wedding Singer & Event Artist Marketing',
+  'Event & Birthday Party Marketing',
+  'Corporate Event & Party Lead Generation',
+  'Multi-Business Performance Marketing',
+  'Education & School Admission Marketing',
+  'Gym & Fitness Lead Generation',
+  'Clinic & Healthcare Marketing',
   'Private Theatre Marketing',
   'B2B & B2C Marketing',
   'D2C & E-commerce Growth',
@@ -92,6 +100,12 @@ async function startServer() {
     }
 
     const normalizedService = VALID_SERVICES.has(service) ? service : 'Complete Growth System';
+    const rawAttr = body.attribution && typeof body.attribution === 'object' ? body.attribution : {};
+    const eventId = sanitizeString(body.eventId, 80);
+    const sourcePagePath = sanitizeString(rawAttr.source_page_path, 200);
+    const landingPagePath = sanitizeString(rawAttr.landing_page_path, 200);
+    const utmSource = sanitizeString(rawAttr.utm_source, 100);
+
     const referenceId = `SA-${Date.now().toString(36).toUpperCase()}`;
 
     recentEnquiries.unshift({
@@ -100,6 +114,10 @@ async function startServer() {
       service: normalizedService,
       city,
       hasMessage: Boolean(message),
+      sourcePagePath,
+      landingPagePath,
+      utmSource,
+      eventId,
     });
     if (recentEnquiries.length > 100) {
       recentEnquiries.pop();
@@ -108,6 +126,44 @@ async function startServer() {
     const whatsappSummary = encodeURIComponent(
       `Hello Supreme Metrix, I just submitted an enquiry (${referenceId}).\nName: ${name}\nBusiness: ${businessName}\nCity: ${city}\nFocus: ${normalizedService}${monthlyBudget ? `\nMonthly Ad Spend: ${monthlyBudget}` : ''}`
     );
+
+    const capiPixelId = process.env.META_PIXEL_ID?.trim();
+    const capiToken = process.env.META_CAPI_ACCESS_TOKEN?.trim();
+    if (capiPixelId && capiToken && eventId) {
+      const normalizedDigits = phone.replace(/[^\d]/g, '');
+      const e164Phone = normalizedDigits.length === 10 ? `91${normalizedDigits}` : normalizedDigits;
+      const hashedPhone = crypto.createHash('sha256').update(e164Phone).digest('hex');
+      const hashedCity = crypto.createHash('sha256').update(city.trim().toLowerCase()).digest('hex');
+      const eventSourceUrl = sourcePagePath
+        ? `${getSiteBase(req)}${sourcePagePath.startsWith('/') ? sourcePagePath : `/${sourcePagePath}`}`
+        : `${getSiteBase(req)}/contact`;
+      void fetch(`https://graph.facebook.com/v21.0/${encodeURIComponent(capiPixelId)}/events`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          data: [
+            {
+              event_name: 'Lead',
+              event_time: Math.floor(Date.now() / 1000),
+              event_id: eventId,
+              action_source: 'website',
+              event_source_url: eventSourceUrl,
+              user_data: {
+                ph: [hashedPhone],
+                ct: [hashedCity],
+                client_ip_address: req.ip || undefined,
+                client_user_agent: req.get('user-agent') || undefined,
+              },
+              custom_data: {
+                content_name: normalizedService,
+                currency: 'INR',
+              },
+            },
+          ],
+          access_token: capiToken,
+        }),
+      }).catch(() => {});
+    }
 
     res.status(201).json({
       ok: true,

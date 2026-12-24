@@ -331,14 +331,19 @@ export default function ClientsPage() {
                           }`}
                           style={{ backgroundColor: client.surfaceTint }}
                         >
-                          <img
-                            src={client.image}
-                            alt={client.imageAlt}
-                            loading="lazy"
-                            decoding="async"
-                            referrerPolicy="no-referrer"
-                            className="absolute inset-0 h-full w-full object-cover opacity-22 transition-transform duration-700 ease-out group-hover:scale-105"
-                          />
+                          <picture>
+                            {client.image.endsWith('.jpg') && (
+                              <source srcSet={client.image.replace(/\.jpg$/, '.webp')} type="image/webp" />
+                            )}
+                            <img
+                              src={client.image}
+                              alt={client.imageAlt}
+                              loading="lazy"
+                              decoding="async"
+                              referrerPolicy="no-referrer"
+                              className="absolute inset-0 h-full w-full object-cover opacity-22 transition-transform duration-700 ease-out group-hover:scale-105"
+                            />
+                          </picture>
                           <div
                             aria-hidden="true"
                             className="absolute inset-0"

@@ -36,19 +36,11 @@ export default function InsightsArticlePage() {
         mainEntityOfPage: canonicalUrl,
         url: canonicalUrl,
         inLanguage: 'en-IN',
-        image: `${SITE_URL}/assets/aistudio/Supreme_Metrix_Neon_Brand_Identity_734e8ff7.png`,
+        image: `${SITE_URL}/assets/og-supreme-metrix.jpg`,
         datePublished: article.publishedDate,
         dateModified: article.updatedDate,
-        author: {
-          '@type': 'Organization',
-          name: article.author,
-          url: SITE_URL,
-        },
-        publisher: {
-          '@type': 'Organization',
-          name: 'Supreme Metrix',
-          url: SITE_URL,
-        },
+        author: { '@id': `${SITE_URL}/#organization` },
+        publisher: { '@id': `${SITE_URL}/#organization` },
         articleSection: category.name,
       },
       {

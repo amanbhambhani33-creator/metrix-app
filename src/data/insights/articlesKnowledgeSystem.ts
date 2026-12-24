@@ -557,7 +557,7 @@ export const KNOWLEDGE_SYSTEM_ARTICLES: InsightArticle[] = [
     publishedDate: '2026-12-23',
     updatedDate: '2026-12-23',
     author: 'Supreme Metrix',
-    primaryServicePath: '/services/social-media-marketing',
+    primaryServicePath: '/services/social-media-management',
     primaryServiceLabel: 'Explore Social & Creator Strategy',
     keyTakeaways: [
       'Audience geography, age match, saves/shares, and genuine comment quality matter far more than raw follower count.',
@@ -910,5 +910,77 @@ export const KNOWLEDGE_SYSTEM_ARTICLES: InsightArticle[] = [
     ],
     disclaimer:
       'No marketing agency can guarantee fixed CPL, exact lead counts, sales conversion rates, or overnight growth. Performance reflects the combined strength of product, offer, pricing, creative, tracking, and sales execution.',
+  },
+  {
+    slug: 'instagram-organic-growth-strategy-india',
+    category: 'business-growth',
+    title: 'How to Grow a Business on Instagram Organically in India (vs Paid Ads)',
+    seoTitle: 'Organic Instagram Growth Guide India | Supreme Metrix',
+    seoDescription:
+      'Learn how to grow a business on Instagram organically in India: Reels hooks, saves & shares, profile conversion, DMs, and when to add paid Instagram Ads.',
+    excerpt:
+      'Organic Instagram builds brand credibility and warms buyers over time; paid Instagram Ads deliver targeted, predictable reach on demand. Learn how Indian businesses should use each without confusing the two.',
+    readTimeMinutes: 9,
+    featured: true,
+    publishedDate: '2026-12-24',
+    updatedDate: '2026-12-24',
+    author: 'Supreme Metrix',
+    primaryServicePath: '/services/social-media-management',
+    primaryServiceLabel: 'Explore Social Media Management',
+    keyTakeaways: [
+      'Organic Instagram growth optimizes trust, saves, shares, and profile visits—not instant cold sales at scale.',
+      'Reels discovery works best with a 3-second visual/problem hook tailored to real Indian buyer objections in English, Hindi, or Hinglish.',
+      'A clear bio, pinned proof posts, Highlights (Pricing, Process, FAQs), and WhatsApp/DM CTAs turn existing followers into qualified enquiries.',
+      'Add paid Instagram Ads only once your profile looks credible and you have a tested offer, landing page or form, and fast DM/WhatsApp follow-up.',
+    ],
+    sections: [
+      {
+        heading: 'Organic Instagram Growth vs Paid Instagram Ads',
+        paragraphs: [
+          'Business owners frequently ask how to get more customers from Instagram without realising that organic content and paid advertising serve completely different jobs. Confusing the two leads to posting sales flyers organically (low reach) or boosting random Reels hoping for qualified enquiries.',
+        ],
+        table: {
+          caption: 'Organic community building vs paid customer acquisition on Instagram',
+          headers: ['Dimension', 'Organic Instagram Growth', 'Paid Instagram Ads'],
+          rows: [
+            ['Primary Job', 'Trust, brand proof, education & repeat visibility', 'Controlled reach to targeted buyer segments & leads'],
+            ['Reach Predictability', 'Variable (depends on saves, shares & watch time)', 'Controllable via budget, city targeting & objectives'],
+            ['Speed to Results', 'Slow compounding (3–6+ months consistent effort)', 'Faster testing cycle (weeks 1–4 for signal learning)'],
+            ['Targeting Control', 'Algorithmic based on engagement signals', 'Explicit city, age, placement & funnel retargeting'],
+            ['Best Next Action', 'Follow, save, DM enquiry, profile trust check', 'Instant Form, WhatsApp conversation, site booking'],
+          ],
+        },
+      },
+      {
+        heading: 'Five Practical Pillars to Grow a Business Profile Organically',
+        paragraphs: [
+          'Instead of chasing trending audio unrelated to your buyer, structure weekly content around the exact questions Indian prospects ask before calling you.',
+        ],
+        bullets: [
+          '1. Profile Conversion Basics: Name field includes what you do + market (e.g., city/India), bio explains who you help, Highlights answer Pricing/Process/FAQs, and link goes cleanly to WhatsApp or a fast enquiry page.',
+          '2. Reels Built Around Buyer Objections: Open with the real problem in the first 3 seconds (e.g., site-visit quality, wedding date availability, sizing/COD confidence) and keep edits crisp with on-screen captions for silent viewers.',
+          '3. Save-Worthy Carousels: Checklists, step-by-step comparisons, and pricing breakdowns earn saves and shares—stronger discovery signals than generic motivational quotes.',
+          '4. Conversational DMs & Comments: Reply quickly with helpful context and invite interested viewers to share city, timeline, or requirement on WhatsApp rather than dropping copy-paste sales pitches.',
+          '5. Local & Regional Context: Use natural English, Hindi, or regional framing that matches how your Tier-1 or Tier-2 customers actually speak.',
+        ],
+      },
+      {
+        heading: 'When to Add Paid Instagram Ads Alongside Organic Content',
+        paragraphs: [
+          'Organic reach alone rarely scales predictable monthly enquiries for high-ticket services like real estate, weddings, events, clinics, or D2C brands. Once your profile clearly showcases real work and customer FAQs, pair it with structured Meta Ads Manager campaigns (not the Boost button) so cold audiences who discover your ad check a trustworthy profile before enquiring.',
+        ],
+        callout: {
+          label: 'Looking for Paid Acquisition Instead?',
+          text: 'If you want targeted city-level lead generation or D2C catalog campaigns rather than organic posting alone, explore our dedicated paid Instagram Ads Agency page (/instagram-ads-agency) and Meta Ads Pricing guide (/meta-ads-pricing).',
+        },
+      },
+    ],
+    relatedSlugs: [
+      'boosting-posts-vs-ads-manager',
+      'facebook-vs-instagram-placements-india',
+      'industry-influencer-selection-playbook-india',
+    ],
+    disclaimer:
+      'Organic reach and follower growth depend on content quality, consistency, niche competition, and audience engagement. Supreme Metrix does not promise guaranteed follower counts or viral reach.',
   },
 ];

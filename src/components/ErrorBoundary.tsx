@@ -18,6 +18,22 @@ export default class ErrorBoundary extends Component<ErrorBoundaryProps, ErrorBo
     return { hasError: true };
   }
 
+  componentDidMount() {
+    if (typeof window !== 'undefined') {
+      window.setTimeout(() => {
+        if (!this.state.hasError) {
+          try {
+            window.sessionStorage.removeItem('sm_dep_mismatch_reload_attempted');
+            window.sessionStorage.removeItem('sm_preload_reload_attempted');
+            window.sessionStorage.removeItem('sm_chunk_reload_attempted');
+          } catch {
+            // ignore storage restrictions
+          }
+        }
+      }, 3000);
+    }
+  }
+
   componentDidCatch(error: Error, info: ErrorInfo) {
     console.error('Supreme Metrix render recovery:', error, info.componentStack);
     if (

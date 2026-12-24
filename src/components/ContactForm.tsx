@@ -1,13 +1,26 @@
-import { useState, type FormEvent } from 'react';
+import { useEffect, useState, type FormEvent } from 'react';
 import { CheckCircle2, AlertCircle, MessageCircle, ArrowRight, Loader2 } from 'lucide-react';
 import { WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
-import { trackLeadSubmission, trackWhatsAppClick } from '../lib/analytics';
+import {
+  generateEventId,
+  getAttributionContext,
+  trackFormSubmit,
+  trackLeadSubmission,
+  trackWhatsAppClick,
+} from '../lib/analytics';
 
 const SERVICE_OPTIONS = [
   'Meta Ads & Performance Marketing',
   'Lead Generation',
   'Real Estate Marketing',
   'Event & Wedding Marketing',
+  'Wedding Singer & Event Artist Marketing',
+  'Event & Birthday Party Marketing',
+  'Corporate Event & Party Lead Generation',
+  'Multi-Business Performance Marketing',
+  'Education & School Admission Marketing',
+  'Gym & Fitness Lead Generation',
+  'Clinic & Healthcare Marketing',
   'Private Theatre Marketing',
   'B2B & B2C Marketing',
   'D2C & E-commerce Growth',
@@ -42,6 +55,10 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
   const [monthlyBudget, setMonthlyBudget] = useState('');
   const [message, setMessage] = useState('');
 
+  useEffect(() => {
+    setService(SERVICE_OPTIONS.includes(defaultService) ? defaultService : 'Complete Growth System');
+  }, [defaultService]);
+
   const [submitting, setSubmitting] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [successData, setSuccessData] = useState<{
@@ -75,6 +92,9 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
     }
 
     setSubmitting(true);
+    const eventId = generateEventId('lead');
+    const attribution = getAttributionContext();
+    trackFormSubmit(service, city.trim(), eventId);
     try {
       const response = await fetch('/api/contact', {
         method: 'POST',
@@ -87,6 +107,8 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
           service,
           monthlyBudget,
           message: message.trim(),
+          eventId,
+          attribution,
         }),
       });
 
@@ -96,7 +118,11 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
         return;
       }
 
-      trackLeadSubmission(service, city.trim());
+      trackLeadSubmission(service, city.trim(), {
+        monthlyBudget: monthlyBudget || 'unspecified',
+        eventId,
+        sourcePagePath: attribution.source_page_path,
+      });
       setSuccessData({
         referenceId: data.referenceId,
         whatsappUrl: data.whatsappUrl || buildWhatsAppUrl(),
@@ -341,6 +367,9 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
           <span>Or WhatsApp {WHATSAPP_NUMBER_DISPLAY}</span>
         </a>
       </div>
+      <p className="mt-3 text-xs leading-relaxed text-[#596579]">
+        No spam. Reviewed directly by our strategy team — typically responds within 1 business day, or message us on WhatsApp for faster coordination.
+      </p>
     </form>
   );
 }

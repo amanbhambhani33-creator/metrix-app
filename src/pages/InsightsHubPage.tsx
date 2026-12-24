@@ -28,11 +28,7 @@ export default function InsightsHubPage() {
         url: `${SITE_URL}/insights`,
         description:
           'Beyond Ads. Beyond Clicks. Beyond Marketing Myths. Practical marketing knowledge, advertising insights, and business growth perspectives.',
-        publisher: {
-          '@type': 'Organization',
-          name: 'Supreme Metrix',
-          url: SITE_URL,
-        },
+        publisher: { '@id': `${SITE_URL}/#organization` },
       },
       {
         '@type': 'BreadcrumbList',

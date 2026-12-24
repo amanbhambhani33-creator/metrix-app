@@ -28,8 +28,8 @@ export default function IndustryPlaybookDetailPage() {
         url: canonicalUrl,
         mainEntityOfPage: canonicalUrl,
         inLanguage: 'en-IN',
-        author: { '@type': 'Organization', name: 'Supreme Metrix', url: SITE_URL },
-        publisher: { '@type': 'Organization', name: 'Supreme Metrix', url: SITE_URL },
+        author: { '@id': `${SITE_URL}/#organization` },
+        publisher: { '@id': `${SITE_URL}/#organization` },
         articleSection: 'Industry Growth Playbooks',
       },
       {
