@@ -255,7 +255,7 @@ export const KNOWLEDGE_SYSTEM_ARTICLES: InsightArticle[] = [
     readTimeMinutes: 11,
     featured: true,
     publishedDate: '2026-12-23',
-    updatedDate: '2026-12-23',
+    updatedDate: '2026-12-29',
     author: 'Supreme Metrix',
     primaryServicePath: '/meta-ads-services',
     primaryServiceLabel: 'Explore Meta Ads Services',
@@ -339,6 +339,37 @@ export const KNOWLEDGE_SYSTEM_ARTICLES: InsightArticle[] = [
           '“Never touch a campaign for 30 days”: Stability matters, but letting a broken link, rejected policy asset, or completely off-profile lead form bleed money for a month is poor management. Review data regularly and batch smart changes.',
           '“Every ad set needs 20+ ads”: Large-budget national advertisers can test high creative volume; Indian SMEs spending ₹1,000–₹3,000/day usually perform better with 3–6 distinct, high-craft concepts.',
         ],
+      },
+      {
+        heading: 'December 2026 Update: Preparing Meta Ads for 2027 Buyer Behaviour',
+        paragraphs: [
+          'Heading into 2027, paid social performance increasingly depends on what happens immediately after someone taps or sees your ad—not just inside Ads Manager toggles. Indian buyers routinely search your brand name on Google, check your Instagram grid, and compare transparent pricing signals before answering an unknown phone call.',
+        ],
+        table: {
+          caption: 'Updated 2027 operating shifts for Indian advertisers (reviewed 29 Dec 2026)',
+          headers: ['Shift', 'What Changed in Practice', 'Recommended Action'],
+          rows: [
+            [
+              'Brand-Search Verification',
+              'High-ticket buyers (real estate, weddings, B2B) frequently Google a brand name after seeing a Reel before submitting a lead form.',
+              'Keep exact brand name spelling, real website info, Instagram profile, and service clarity consistent across ads and organic search pages.',
+            ],
+            [
+              'Qualified Signal Feedback',
+              'Optimizing strictly for raw autofill Instant Forms teaches automated delivery to find fast clickers rather than serious buyers.',
+              'Sync CRM dispositions (Qualified, Site Visit, Won) back through Conversions API or offline uploads so delivery learns buyer value.',
+            ],
+            [
+              'Objection-Specific Creative Depth',
+              'Generic discount banners fatigue faster under Advantage+ broad retrieval than ads addressing concrete buyer constraints.',
+              'Rotate creatives answering real buyer questions: price bands, timelines, city coverage, process transparency, and genuine limitations.',
+            ],
+          ],
+        },
+        callout: {
+          label: 'Update Log (2026-12-29)',
+          text: 'Added the 2027 buyer-behaviour readiness matrix connecting paid social creative diversity, Google brand-search verification, and CRM-fed Conversions API optimization. Original confirmed Meta rule verification date (23 December 2026) remains unchanged above.',
+        },
       },
     ],
     relatedSlugs: [

@@ -157,17 +157,22 @@ export function loadRouteMeta(rootDir) {
 
 let cachedSsrContent = null;
 let cachedSsrContentRoot = '';
+let cachedSsrContentMtime = 0;
 
 function loadSsrContent(rootDir) {
   const resolved = rootDir || MODULE_DIR;
-  if (cachedSsrContent && cachedSsrContentRoot === resolved) return cachedSsrContent;
   const publicPath = path.resolve(resolved, 'public', 'ssr-content.json');
   const distPath = path.resolve(resolved, 'dist', 'ssr-content.json');
   try {
     const active = fs.existsSync(publicPath) ? publicPath : distPath;
     if (fs.existsSync(active)) {
+      const mtime = fs.statSync(active).mtimeMs;
+      if (cachedSsrContent && cachedSsrContentRoot === resolved && cachedSsrContentMtime === mtime) {
+        return cachedSsrContent;
+      }
       cachedSsrContent = JSON.parse(fs.readFileSync(active, 'utf8'));
       cachedSsrContentRoot = resolved;
+      cachedSsrContentMtime = mtime;
       return cachedSsrContent;
     }
   } catch {
@@ -570,6 +575,9 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     }),
   ];
 
+  const ssrContentMap = loadSsrContent(MODULE_DIR);
+  const richSsr = ssrContentMap[cleanPath];
+
   /** @type {Array<Record<string, unknown>>} */
   const graphNodes = [
     {
@@ -579,6 +587,8 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       name: meta.title,
       description: meta.description,
       inLanguage: 'en-IN',
+      ...(richSsr?.publishedDate ? { datePublished: richSsr.publishedDate } : {}),
+      ...(richSsr?.updatedDate ? { dateModified: richSsr.updatedDate } : {}),
       isPartOf: { '@id': `${siteBase}/#website` },
     },
     {
@@ -635,9 +645,10 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     : defaultAreaServed;
 
   const isInsightsRoute = cleanPath === '/insights' || cleanPath.startsWith('/insights/');
-  if (isInsightsRoute) {
+  const isMetaUpdateDetail = cleanPath.startsWith('/meta-ads-updates/') && cleanPath.split('/').filter(Boolean).length === 2;
+  if (isInsightsRoute || isMetaUpdateDetail) {
     const parts = cleanPath.split('/').filter(Boolean);
-    const isArticle = parts.length === 3 || cleanPath === '/insights/property-portals-vs-facebook-instagram-ads';
+    const isArticle = isMetaUpdateDetail || parts.length === 3 || cleanPath === '/insights/property-portals-vs-facebook-instagram-ads';
     graphNodes.push({
       '@type': isArticle ? 'Article' : 'CollectionPage',
       ...(isArticle ? { headline: meta.title.split('|')[0].trim() } : { name: meta.title.split('|')[0].trim() }),
@@ -646,6 +657,8 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       mainEntityOfPage: canonicalUrl,
       inLanguage: 'en-IN',
       ...(isArticle ? { image: ogImageUrl } : {}),
+      ...(isArticle && richSsr?.publishedDate ? { datePublished: richSsr.publishedDate } : {}),
+      ...(isArticle && richSsr?.updatedDate ? { dateModified: richSsr.updatedDate } : {}),
       author: { '@id': `${siteBase}/#organization` },
       publisher: { '@id': `${siteBase}/#organization` },
     });
@@ -660,6 +673,20 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     });
   }
 
+  if (richSsr?.faqs && richSsr.faqs.length > 0) {
+    graphNodes.push({
+      '@type': 'FAQPage',
+      mainEntity: richSsr.faqs.map((f) => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: {
+          '@type': 'Answer',
+          text: f.answer,
+        },
+      })),
+    });
+  }
+
   const ssrJsonLd = JSON.stringify({
     '@context': 'https://schema.org',
     '@graph': graphNodes,
@@ -671,6 +698,12 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     '<meta property="og:image:width" content="1200" />',
     '<meta property="og:image:height" content="630" />',
     '<meta name="author" content="Supreme Metrix" />',
+    ...(richSsr?.publishedDate
+      ? [`<meta property="article:published_time" content="${escapeHtmlAttr(richSsr.publishedDate)}" />`]
+      : []),
+    ...(richSsr?.updatedDate
+      ? [`<meta property="article:modified_time" content="${escapeHtmlAttr(richSsr.updatedDate)}" />`]
+      : []),
     ...(gscCode
       ? [`<meta name="google-site-verification" content="${escapeHtmlAttr(gscCode)}" />`]
       : []),
@@ -749,8 +782,6 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     enriched = enriched.replace(/https:\/\/suprememetrix\.com/g, siteBase);
   }
   enriched = enriched.replace(/https:\/\/supremefinal\.vercel\.app/g, siteBase);
-  const ssrContentMap = loadSsrContent(MODULE_DIR);
-  const richSsr = ssrContentMap[cleanPath];
   const ssrHeading =
     richSsr?.h1 ||
     (cleanPath === '/'
@@ -787,6 +818,9 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     const kickerHtml = richSsr.kicker
       ? `<p><strong>${escapeHtmlAttr(richSsr.kicker)}</strong></p>`
       : '';
+    const dateMetaHtml = richSsr.updatedDate
+      ? `<p><small>By Supreme Metrix · Last updated <time datetime="${escapeHtmlAttr(richSsr.updatedDate)}">${escapeHtmlAttr(richSsr.updatedDate)}</time></small></p>`
+      : '';
     const sectionsHtml = (richSsr.sections || [])
       .map((sec) => {
         const paras = (sec.paragraphs || [])
@@ -796,7 +830,20 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
           sec.bullets && sec.bullets.length > 0
             ? `<ul>${sec.bullets.map((b) => `<li>${escapeHtmlAttr(b)}</li>`).join('')}</ul>`
             : '';
-        return `<section><h2>${escapeHtmlAttr(sec.heading)}</h2>${paras}${bullets}</section>`;
+        const tableHtml = sec.table
+          ? `<table>${sec.table.caption ? `<caption>${escapeHtmlAttr(sec.table.caption)}</caption>` : ''}<thead><tr>${sec.table.headers
+              .map((h) => `<th>${escapeHtmlAttr(h)}</th>`)
+              .join('')}</tr></thead><tbody>${sec.table.rows
+              .map(
+                (row) =>
+                  `<tr>${row.map((cell) => `<td>${escapeHtmlAttr(cell)}</td>`).join('')}</tr>`
+              )
+              .join('')}</tbody></table>`
+          : '';
+        const calloutHtml = sec.callout
+          ? `<aside><p><strong>${escapeHtmlAttr(sec.callout.label)}:</strong> ${escapeHtmlAttr(sec.callout.text)}</p></aside>`
+          : '';
+        return `<section><h2>${escapeHtmlAttr(sec.heading)}</h2>${paras}${tableHtml}${calloutHtml}${bullets}</section>`;
       })
       .join('');
     const faqsHtml =
@@ -808,7 +855,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
             )
             .join('')}</dl></section>`
         : '';
-    richBodyHtml = `${kickerHtml}<p>${escapeHtmlAttr(richSsr.lead)}</p>${sectionsHtml}${faqsHtml}`;
+    richBodyHtml = `${kickerHtml}${dateMetaHtml}<p>${escapeHtmlAttr(richSsr.lead)}</p>${sectionsHtml}${faqsHtml}`;
   } else {
     richBodyHtml = `<p>${safeDesc}</p><p>Supreme Metrix — Turn Clicks Into Customers. We Know Your Customer. Process-backed Meta Ads, Conversion API tracking, landing pages, and CRM sales follow-up across India (+91 9667173693).</p>`;
   }

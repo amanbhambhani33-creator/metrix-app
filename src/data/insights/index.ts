@@ -3,6 +3,7 @@ import { PRICING_AND_META_ARTICLES } from './articlesPricingAndMeta';
 import { LEADS_AND_CREATIVE_ARTICLES } from './articlesLeadsAndCreative';
 import { ECONOMICS_AND_FOUNDER_ARTICLES } from './articlesEconomicsAndFounder';
 import { KNOWLEDGE_SYSTEM_ARTICLES } from './articlesKnowledgeSystem';
+import { COMPLEX_QUERIES_2027_ARTICLES } from './articlesComplexQueries2027';
 import type { InsightArticle, InsightCategory, InsightCategorySlug } from './types';
 
 export * from './types';
@@ -13,6 +14,7 @@ export const INSIGHT_ARTICLES: InsightArticle[] = [
   ...LEADS_AND_CREATIVE_ARTICLES,
   ...ECONOMICS_AND_FOUNDER_ARTICLES,
   ...KNOWLEDGE_SYSTEM_ARTICLES,
+  ...COMPLEX_QUERIES_2027_ARTICLES,
 ];
 
 export const EXISTING_COMPARISON_GUIDE = {

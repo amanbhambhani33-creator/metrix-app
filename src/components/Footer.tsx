@@ -156,7 +156,10 @@ export default function Footer() {
         {/* Bottom Copyright + DPDP Legal Links */}
         <div className="flex flex-col justify-between gap-4 pt-8 text-xs text-white/60 lg:flex-row lg:items-center">
           <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
-            <p>&copy; {currentYear} Supreme Metrix. We know your customer.</p>
+            <p>
+              &copy; {currentYear} Supreme Metrix (spelled M-E-T-R-I-X) · suprememetrix.com —
+              Meta Ads &amp; Lead Generation Agency, India.
+            </p>
             <Link to="/privacy-policy" className="text-white/75 hover:text-[#A5E65A] hover:underline">
               Privacy Policy
             </Link>

@@ -6,6 +6,8 @@ interface PageSEOProps {
   description: string;
   path: string;
   schema?: Record<string, unknown>;
+  publishedTime?: string;
+  modifiedTime?: string;
 }
 
 function upsertMeta(selector: string, attrName: 'name' | 'property', attrValue: string, content: string) {
@@ -18,7 +20,14 @@ function upsertMeta(selector: string, attrName: 'name' | 'property', attrValue: 
   el.setAttribute('content', content);
 }
 
-export default function PageSEO({ title, description, path, schema }: PageSEOProps) {
+export default function PageSEO({
+  title,
+  description,
+  path,
+  schema,
+  publishedTime,
+  modifiedTime,
+}: PageSEOProps) {
   useEffect(() => {
     const cleanPath = path === '/' ? '/' : path.replace(/\/+$/, '');
     const runtimeOrigin =
@@ -40,6 +49,17 @@ export default function PageSEO({ title, description, path, schema }: PageSEOPro
     upsertMeta('meta[name="twitter:title"]', 'name', 'twitter:title', title);
     upsertMeta('meta[name="twitter:description"]', 'name', 'twitter:description', description);
     upsertMeta('meta[name="twitter:image"]', 'name', 'twitter:image', defaultOgImage);
+
+    if (publishedTime) {
+      upsertMeta('meta[property="article:published_time"]', 'property', 'article:published_time', publishedTime);
+    } else {
+      document.head.querySelector('meta[property="article:published_time"]')?.remove();
+    }
+    if (modifiedTime) {
+      upsertMeta('meta[property="article:modified_time"]', 'property', 'article:modified_time', modifiedTime);
+    } else {
+      document.head.querySelector('meta[property="article:modified_time"]')?.remove();
+    }
 
     let canonical = document.head.querySelector<HTMLLinkElement>('link[rel="canonical"]');
     if (!canonical) {
@@ -75,7 +95,7 @@ export default function PageSEO({ title, description, path, schema }: PageSEOPro
       script.textContent = JSON.stringify(schema);
       document.head.appendChild(script);
     }
-  }, [title, description, path, schema]);
+  }, [title, description, path, schema, publishedTime, modifiedTime]);
 
   return null;
 }

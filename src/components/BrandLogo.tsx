@@ -120,7 +120,8 @@ export default function BrandLogo({
 
       <span className={`w-px shrink-0 ${sizing.divider} ${dividerColor}`} aria-hidden="true" />
 
-      <span className="flex flex-col leading-none">
+      <span className="sr-only">Supreme Metrix</span>
+      <span className="flex flex-col leading-none" aria-hidden="true">
         {/* Top Word: S U P R E M [Gradient-Bar E] */}
         <span
           className={`inline-flex items-center font-heading font-extrabold tracking-[0.26em] ${sizing.supreme}`}
@@ -131,7 +132,7 @@ export default function BrandLogo({
             viewBox="0 0 18 16"
             fill="none"
             xmlns="http://www.w3.org/2000/svg"
-            aria-label="E"
+            aria-hidden="true"
             className={`${sizing.eWidth} -ml-[0.04em] inline-block shrink-0`}
           >
             <defs>

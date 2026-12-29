@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://suprememetrix.com/</loc><lastmod>2026-12-24</lastmod><priority>1.0</priority></url>
+  <url><loc>https://suprememetrix.com/</loc><lastmod>2026-12-29</lastmod><priority>1.0</priority></url>
   <url><loc>https://suprememetrix.com/clients</loc><lastmod>2026-12-22</lastmod><priority>0.95</priority></url>
   <url><loc>https://suprememetrix.com/real-estate-leads</loc><lastmod>2026-12-22</lastmod><priority>0.95</priority></url>
   <url><loc>https://suprememetrix.com/bangalore-real-estate-leads</loc><lastmod>2026-12-24</lastmod><priority>0.9</priority></url>
@@ -89,7 +89,7 @@
   <url><loc>https://suprememetrix.com/services/website-development</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/industries</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/work</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
-  <url><loc>https://suprememetrix.com/about</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://suprememetrix.com/about</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/contact</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/privacy-policy</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
   <url><loc>https://suprememetrix.com/terms-and-conditions</loc><lastmod>2026-12-22</lastmod><priority>0.4</priority></url>
@@ -116,7 +116,7 @@
   <url><loc>https://suprememetrix.com/insights/meta-ads/understanding-cpm-ctr-cpc-cpl-cac</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/meta-ads-learning-phase-explained</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/advantage-plus-vs-manual-targeting</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
-  <url><loc>https://suprememetrix.com/insights/meta-ads/why-roas-dropped-after-scaling</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
+  <url><loc>https://suprememetrix.com/insights/meta-ads/why-roas-dropped-after-scaling</loc><lastmod>2026-12-29</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/facebook-vs-instagram-placements-india</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/meta-pixel-and-conversion-api-basics</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/how-long-meta-ads-take-to-stabilize</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
@@ -181,7 +181,7 @@
   <url><loc>https://suprememetrix.com/insights/supreme-metrix-perspective/why-advertising-should-begin-with-business-understanding</loc><lastmod>2026-12-22</lastmod><priority>0.9</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/meta-odax-campaign-objectives-guide</loc><lastmod>2026-12-23</lastmod><priority>0.85</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/full-funnel-meta-ads-tofu-mofu-bofu-india</loc><lastmod>2026-12-23</lastmod><priority>0.85</priority></url>
-  <url><loc>https://suprememetrix.com/insights/meta-ads/meta-ads-rules-and-platform-changes-2026</loc><lastmod>2026-12-23</lastmod><priority>0.85</priority></url>
+  <url><loc>https://suprememetrix.com/insights/meta-ads/meta-ads-rules-and-platform-changes-2026</loc><lastmod>2026-12-29</lastmod><priority>0.85</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/meta-special-ad-categories-india-guide</loc><lastmod>2026-12-23</lastmod><priority>0.85</priority></url>
   <url><loc>https://suprememetrix.com/insights/meta-ads/meta-app-promotion-campaigns-guide-india</loc><lastmod>2026-12-23</lastmod><priority>0.85</priority></url>
   <url><loc>https://suprememetrix.com/insights/lead-generation/india-market-metro-tier2-regional-cod-strategy</loc><lastmod>2026-12-23</lastmod><priority>0.85</priority></url>
@@ -224,4 +224,7 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url><loc>https://suprememetrix.com/insights/meta-ads/how-to-audit-meta-ads-account-before-scaling-india</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://suprememetrix.com/insights/lead-generation/meta-ads-for-multi-city-business-india-strategy</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://suprememetrix.com/insights/agency-pricing/fixed-retainer-vs-commission-vs-in-house-meta-ads-india</loc><lastmod>2026-12-29</lastmod><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>

@@ -48,6 +48,12 @@ export default function AboutPage() {
               just a team that posts graphics or boosts ads. We study who buys from you, shape
               campaigns around real behaviour, and connect enquiries to structured follow-ups.
             </p>
+            <p className="mt-3 max-w-2xl text-xs leading-relaxed text-[#596579]">
+              Official website of <strong className="font-semibold text-[#101D35]">Supreme Metrix</strong>{' '}
+              (spelled <strong className="font-semibold text-[#101D35]">M-E-T-R-I-X</strong>,{' '}
+              suprememetrix.com) — an independent Indian Meta Ads &amp; lead generation agency, not
+              affiliated with Supreme Matrix or Supermetrics.
+            </p>
           </div>
 
           <div className="relative mt-10">

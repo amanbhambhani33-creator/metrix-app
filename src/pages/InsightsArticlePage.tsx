@@ -62,6 +62,8 @@ export default function InsightsArticlePage() {
         description={article.seoDescription}
         path={canonicalPath}
         schema={schema}
+        publishedTime={article.publishedDate}
+        modifiedTime={article.updatedDate}
       />
 
       {/* Article Header */}
@@ -107,7 +109,9 @@ export default function InsightsArticlePage() {
               <span aria-hidden="true">·</span>
               <span>{article.readTimeMinutes} min read</span>
               <span aria-hidden="true">·</span>
-              <span>Updated {article.updatedDate}</span>
+              <span>
+                Updated <time dateTime={article.updatedDate}>{article.updatedDate}</time>
+              </span>
             </div>
           </div>
         </header>

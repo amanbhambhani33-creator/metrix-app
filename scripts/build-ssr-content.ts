@@ -8,11 +8,24 @@ import { MARKETING_MISTAKES_ARTICLES } from '../src/data/insights/experiences/ma
 import { INDUSTRY_PLAYBOOKS } from '../src/data/insights/experiences/industryPlaybooks.ts';
 import { PERSPECTIVE_ESSAYS, PERSPECTIVE_RECURRING_LINE } from '../src/data/insights/experiences/perspective.ts';
 import { AGENCY_SELECTION_QUESTIONS, FIRST_30_DAYS_STAGES } from '../src/data/insights/experiences/testAndTimeline.ts';
+import { ALL_FAQS } from '../src/data/faqsData.ts';
+import { HUB_QUESTIONS } from '../src/data/questionsData.ts';
+
+interface SsrTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
 
 interface SsrSection {
   heading: string;
   paragraphs?: string[];
   bullets?: string[];
+  table?: SsrTable;
+  callout?: {
+    label: string;
+    text: string;
+  };
 }
 
 interface SsrFaq {
@@ -29,6 +42,8 @@ interface SsrPagePayload {
   h1: string;
   kicker?: string;
   lead: string;
+  publishedDate?: string;
+  updatedDate?: string;
   sections: SsrSection[];
   faqs?: SsrFaq[];
   links?: SsrLink[];
@@ -44,7 +59,7 @@ const contentMap: Record<string, SsrPagePayload> = {};
 contentMap['/'] = {
   h1: 'We Are a Lead Generation Company — With Assurance of Qualified Leads.',
   kicker: 'We Turn Clicks Into Customers · We Know Your Customer',
-  lead: 'We are a dedicated lead generation company in India built to give businesses dependable assurance of qualified leads—combining India-first Meta Ads (Facebook & Instagram), audience pre-screening, landing pages, and CRM follow-up systems. Assurance means a verified qualification process (city filtering, intent screening, Pixel/CAPI tracking, and CRM routing)—never a promise of guaranteed sales, CPL, or ROAS.',
+  lead: 'Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com) is a dedicated Meta Ads and lead generation company in India built on process-backed lead qualification—combining India-first Facebook & Instagram Ads, audience pre-screening, landing pages, and CRM follow-up systems. Assurance means a verified qualification process (city filtering, intent screening, Pixel/CAPI tracking, and CRM routing)—never a promise of guaranteed sales, CPL, or ROAS.',
   sections: [
     {
       heading: 'What We Control vs What Your Team Controls',
@@ -88,7 +103,7 @@ contentMap['/'] = {
 contentMap['/about'] = {
   h1: 'About Supreme Metrix — Strategy-First Meta Ads & Lead Generation',
   kicker: 'We Know Your Customer · India',
-  lead: 'Supreme Metrix is a Meta Ads and lead generation company in India built around transparent strategy, honest business economics, clean tracking, and structured sales follow-up—not guaranteed-sales hype.',
+  lead: 'Supreme Metrix (spelled M-E-T-R-I-X, official site suprememetrix.com) is an independent Meta Ads and lead generation agency in India built around transparent strategy, honest business economics, clean tracking, and structured sales follow-up—not affiliated with Supreme Matrix or Supermetrics.',
   sections: [
     {
       heading: 'The M-E-T-R-I-X Operating Philosophy',
@@ -203,33 +218,30 @@ contentMap['/contact'] = {
 contentMap['/questions'] = {
   h1: 'Marketing Questions Answered — Meta Ads, Budgets, Leads & CRM',
   kicker: '10-Category Practical Q&A Hub',
-  lead: 'Straight, jargon-free answers to the exact questions Indian business owners ask about Meta Ads budgets, GST billing, Instant Forms vs landing pages, qualified leads, speed-to-lead, RERA compliance, and agency retainers.',
+  lead: 'Straight, jargon-free answers to the exact complex questions Indian business owners ask about Meta Ads budgets, GST billing, Instant Forms vs landing pages, qualified leads, speed-to-lead, RERA compliance, and agency retainers.',
   sections: [
     {
-      heading: 'Topics Covered Inside This Hub',
-      bullets: [
-        'Getting Started & Realistic Expectations (no guaranteed overnight sales)',
-        'Ad Budgets, Agency Fees & 18% GST Structure in India',
-        'Campaign Strategy, ODAX Objectives & TOFU/MOFU/BOFU Funnels',
-        'Lead Quality, Qualification Questions & WhatsApp Follow-Up',
-        'Meta Pixel, Conversions API & Attribution Basics',
-        'Industry Notes: Real Estate, Weddings, Events, D2C & Tier-2 Cities',
+      heading: 'Direct Answers, Indian Examples & Real-World Caveats',
+      paragraphs: [
+        'Each answer below pairs a concise direct answer with a concrete Indian market example and an honest limitation so founders can make grounded decisions without hype.',
       ],
+      table: {
+        caption: 'Quick Index of Complex Meta Ads & Lead Generation Questions Answered',
+        headers: ['Topic', 'Question', 'Key Caveat'],
+        rows: HUB_QUESTIONS.map((q) => [
+          q.category.replace(' Questions', ''),
+          q.question,
+          q.limitation,
+        ]),
+      },
     },
   ],
-  faqs: [
-    {
-      question: 'How do I choose between Instant Forms and a landing page on Meta Ads?',
-      answer:
-        'Use Instant Forms with high-intent screening questions when testing fast or serving mobile-heavy Tier-2 markets; use dedicated landing pages when selling higher-ticket offers requiring deeper proof, RERA details, or stronger self-qualification.',
-    },
-    {
-      question: 'Does Supreme Metrix guarantee fixed leads, CPL, or ROAS?',
-      answer:
-        'No. Ad performance depends on offer fit, pricing, competition, creative quality, and sales follow-up speed. We commit to disciplined strategy, clean tracking, qualification hygiene, and transparent reporting.',
-    },
-  ],
+  faqs: HUB_QUESTIONS.map((q) => ({
+    question: q.question,
+    answer: `${q.directAnswer} Example: ${q.indiaExample} Important caveat: ${q.limitation}`,
+  })),
   links: [
+    ...HUB_QUESTIONS.map((q) => ({ href: q.linkPath, label: q.linkLabel })),
     { href: '/faqs', label: 'Agency FAQs' },
     { href: '/meta-ads-pricing', label: 'Meta Ads Pricing India' },
     { href: '/insights', label: 'Growth Intelligence Hub' },
@@ -239,11 +251,11 @@ contentMap['/questions'] = {
 
 contentMap['/faqs'] = {
   h1: 'Frequently Asked Questions — Working With Supreme Metrix',
-  kicker: 'Straight Answers',
-  lead: 'Direct answers on pricing, Meta ad account ownership, reporting cadence, lead qualification, GST invoicing, and timelines for Indian businesses.',
+  kicker: 'Straight Answers · All Topics',
+  lead: 'Direct answers on pricing, Meta ad account ownership, reporting cadence, lead qualification, real estate, D2C e-commerce, GST invoicing, and timelines for Indian businesses.',
   sections: [
     {
-      heading: 'Common Decision Areas',
+      heading: 'Core Decision Principles',
       bullets: [
         'You retain 100% ownership of your Meta Business Manager, ad account, Pixel, and data.',
         'Ad spend is paid directly by you to Meta and separated cleanly from management retainers.',
@@ -251,9 +263,14 @@ contentMap['/faqs'] = {
       ],
     },
   ],
+  faqs: ALL_FAQS.map((f) => ({
+    question: f.question,
+    answer: f.answer,
+  })),
   links: [
     { href: '/questions', label: '10-Category Questions Hub' },
     { href: '/meta-ads-pricing', label: 'Meta Ads Pricing' },
+    { href: '/services/meta-ads', label: 'Meta Ads Services' },
     { href: '/contact', label: 'Contact Us' },
   ],
 };
@@ -393,30 +410,151 @@ contentMap['/insights/first-30-days-with-an-agency'] = {
 };
 
 contentMap['/insights/property-portals-vs-facebook-instagram-ads'] = {
-  h1: 'Property Portals vs Facebook & Instagram Ads: Neutral Real Estate Guide',
+  h1: 'Property Portals vs Facebook & Instagram Ads: Which Is Better for Real Estate Enquiries?',
   kicker: 'Real Estate Acquisition Comparison',
-  lead: 'An independent comparison of shared property portals (99acres, Magicbricks) versus exclusive Facebook and Instagram Meta Ads pipelines for Indian developers and channel partners.',
+  publishedDate: '2026-12-22',
+  updatedDate: '2026-12-22',
+  lead: 'An independent comparison of shared property portals (99acres, Magicbricks) versus exclusive Facebook and Instagram Meta Ads pipelines for Indian developers and channel partners. Supreme Metrix is not affiliated with or endorsed by any third-party property portal.',
   sections: [
-    { heading: 'Key Trade-Offs', bullets: ['Property portals capture active searchers but typically sell shared leads to multiple brokers.', 'Meta Ads build exclusive mid-funnel buyer pipelines when paired with RERA-clear landing pages, budget screening, WhatsApp automation, and fast CRM follow-up (<20 min).', 'Many Indian developers combine both channels inside one centralized CRM.'] },
+    {
+      heading: 'How Property Portals and Meta Ads Compare Across 5 Real Factors',
+      table: {
+        caption: 'Side-by-side comparison of Property Portals vs Facebook & Instagram Ads in India',
+        headers: ['Factor', 'Property Portals (e.g., 99acres / Magicbricks)', 'Facebook & Instagram Ads (Meta Ads)'],
+        rows: [
+          ['Buyer Intent', 'Active Search: Buyers visit portals specifically searching to buy, rent, or evaluate nearby resale or ready properties.', 'Discovery & Research: Users scroll Instagram Reels or Facebook Feeds and respond to location, lifestyle, pricing, or project walkthrough creatives.'],
+          ['Lead Ownership', 'Often Shared: Depending on the listing package, an enquiry may be routed to multiple brokers or developers serving the same locality.', 'Exclusive to Your Brand: Enquiries submitted on your Meta Lead Form or project landing page belong solely to your sales team.'],
+          ['Cost & Pacing Model', 'Package / Subscription Based: Annual or quarterly listing visibility packs and contact credit tiers.', 'Flexible Daily Ad Budget: Direct Meta ad spend plus campaign management that can be paused, shifted across projects, or scaled weekly.'],
+          ['Creative & Brand Control', 'Template Listing UI: Your project sits alongside competing developments inside standardized portal cards.', 'Full Brand Narrative: Control video tours, price slabs, RERA highlights, and multi-step buyer qualification questions.'],
+          ['Sales Follow-Up Need', 'High Speed-to-Call: Rapid calling matters because buyers often speak with multiple agents from the same search session.', 'Fast Response + Nurturing: Needs instant WhatsApp confirmation within minutes plus 15–60 day CRM reminders ahead of weekend site visits.'],
+        ],
+      },
+    },
+    {
+      heading: 'When Property Portals Fit Better',
+      bullets: [
+        'Ready-to-move resale flats or rental inventory where buyers already know the exact sector or pin code.',
+        'Local property dealers with a fast telecalling desk ready to reach shared leads immediately.',
+      ],
+    },
+    {
+      heading: 'When Facebook & Instagram Ads Fit Better',
+      bullets: [
+        'New residential launches, commercial SCOs, plotted projects, and luxury homes requiring visual storytelling.',
+        'Channel partners and developers wanting exclusive property buyer leads synced directly into their CRM for weekend site visits.',
+      ],
+    },
+    {
+      heading: 'How Smart Real Estate Teams Evaluate Any Lead Channel',
+      paragraphs: [
+        'Do not judge a channel solely by cost per form fill. Track three practical indicators over a full 30-day cycle inside your CRM: how many buyers answer within 10 minutes, how many match your ticket size and location corridor, and your true cost per completed site visit.',
+      ],
+    },
   ],
-  links: [{ href: '/services/real-estate-marketing', label: 'Real Estate Marketing' }, { href: '/real-estate-leads', label: 'Site-Visit Lead Systems' }],
+  faqs: [
+    {
+      question: 'Is Supreme Metrix affiliated with 99acres or Magicbricks?',
+      answer: 'No. Supreme Metrix is an independent digital marketing agency. We are not affiliated with, endorsed by, or partnered with 99acres, Magicbricks, or any third-party property portal, and we do not sell leads sourced from those portals.',
+    },
+    {
+      question: 'When do property portals perform well compared to Facebook Ads?',
+      answer: 'Property portals tend to suit ready-to-move resale flats, rentals, and brokers serving urgent neighbourhood buyers who are actively searching today. Facebook and Instagram Ads tend to suit new residential launches, plotted developments, luxury projects, and channel partners seeking exclusive branded enquiries.',
+    },
+    {
+      question: 'Can builders and channel partners combine portals with Meta Ads?',
+      answer: 'Yes. Many Indian real estate teams use portals to capture immediate active-search demand while running Facebook and Instagram Ads to build exclusive mid-funnel pipelines routed into one centralized CRM.',
+    },
+  ],
+  links: [
+    { href: '/services/real-estate-marketing', label: 'Real Estate Marketing' },
+    { href: '/real-estate-leads', label: 'Site-Visit Lead Systems' },
+    { href: '/delhi-real-estate-leads', label: 'Delhi NCR Real Estate Leads' },
+    { href: '/bangalore-real-estate-leads', label: 'Bangalore Real Estate Leads' },
+  ],
 };
 
-// All Insight Articles
+// All Insight Articles (Full-body parity: tables, callouts, formula cards, creative teardowns, checklists, dates & related links)
 for (const article of INSIGHT_ARTICLES) {
   const articlePath = getArticlePath(article);
   const sections: SsrSection[] = [];
-  if (article.keyTakeaways.length > 0) sections.push({ heading: 'Key Takeaways', bullets: article.keyTakeaways });
+  if (article.keyTakeaways.length > 0) {
+    sections.push({ heading: 'Key Takeaways', bullets: article.keyTakeaways });
+  }
+  if (article.highlightBanner) {
+    sections.push({
+      heading: article.highlightBanner.eyebrow,
+      paragraphs: [article.highlightBanner.quote],
+    });
+  }
+  if (article.formulaCard) {
+    sections.push({
+      heading: `${article.formulaCard.label}: ${article.formulaCard.formula}`,
+      paragraphs: [article.formulaCard.exampleTitle, article.formulaCard.note],
+      bullets: article.formulaCard.exampleSteps,
+    });
+  }
+  if (article.creativeBreakdown) {
+    const cb = article.creativeBreakdown;
+    sections.push({
+      heading: `Ad Creative Breakdown (${cb.format} · ${cb.industry})`,
+      table: {
+        caption: `Illustrative creative architecture for ${cb.industry}`,
+        headers: ['Element', 'Execution Detail'],
+        rows: [
+          ['Objective', cb.objective],
+          ['Target Audience', cb.targetAudience],
+          ['Hook', cb.hook],
+          ['Problem Framed', cb.problem],
+          ['Offer', cb.offer],
+          ['Visual Hierarchy', cb.visualHierarchy],
+          ['Copywriting', cb.copywriting],
+          ['CTA', cb.cta],
+        ],
+      },
+      bullets: cb.testingOpportunities.map((t) => `Test Idea: ${t}`),
+      paragraphs: [cb.disclaimer],
+    });
+  }
   for (const sec of article.sections) {
-    sections.push({ heading: sec.heading, paragraphs: sec.paragraphs, ...(sec.bullets?.length ? { bullets: sec.bullets } : {}) });
+    sections.push({
+      heading: sec.heading,
+      paragraphs: sec.paragraphs,
+      ...(sec.bullets?.length ? { bullets: sec.bullets } : {}),
+      ...(sec.table ? { table: sec.table } : {}),
+      ...(sec.callout ? { callout: sec.callout } : {}),
+    });
+  }
+  if (article.checklist) {
+    sections.push({
+      heading: article.checklist.title,
+      paragraphs: [article.checklist.intro, article.checklist.closingNote],
+      bullets: article.checklist.items.map(
+        (it) => `${it.number}. ${it.question} — ${it.whyItMatters}`
+      ),
+    });
+  }
+  if (article.disclaimer) {
+    sections.push({ heading: 'Important Context & Limitations', paragraphs: [article.disclaimer] });
   }
   const cat = INSIGHT_CATEGORIES.find((c) => c.slug === article.category);
+  const relatedLinks: SsrLink[] = article.relatedSlugs
+    .map((slug) => INSIGHT_ARTICLES.find((a) => a.slug === slug))
+    .filter((a): a is NonNullable<typeof a> => Boolean(a))
+    .map((a) => ({ href: getArticlePath(a), label: a.title }));
+
   contentMap[articlePath] = {
     h1: article.title,
     kicker: cat ? cat.name : 'Growth Intelligence',
+    publishedDate: article.publishedDate,
+    updatedDate: article.updatedDate,
     lead: article.excerpt,
     sections,
-    links: [{ href: article.primaryServicePath, label: article.primaryServiceLabel }, ...(cat ? [{ href: cat.path, label: cat.name }] : []), { href: '/insights', label: 'Growth Intelligence Hub' }],
+    links: [
+      { href: article.primaryServicePath, label: article.primaryServiceLabel },
+      ...relatedLinks,
+      ...(cat ? [{ href: cat.path, label: cat.name }] : []),
+      { href: '/insights', label: 'Growth Intelligence Hub' },
+    ],
   };
 }
 
@@ -498,9 +636,11 @@ if (fs.existsSync(updatesStorePath)) {
     links: [...items.map((it: any) => ({ href: `/meta-ads-updates/${it.slug}`, label: it.headline })), { href: '/services/meta-ads', label: 'Meta Ads Management' }],
   };
   for (const it of items) {
+    const pubDate = it.publishedDate ? String(it.publishedDate).slice(0, 10) : undefined;
     contentMap[`/meta-ads-updates/${it.slug}`] = {
       h1: it.headline,
       kicker: `${it.category} · Source: ${it.sourceName}`,
+      ...(pubDate ? { publishedDate: pubDate, updatedDate: pubDate } : {}),
       lead: it.whatChanged,
       sections: [
         { heading: 'What This Means for Advertisers', paragraphs: [it.meaningForAdvertisers] },

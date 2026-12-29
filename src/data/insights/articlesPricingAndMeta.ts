@@ -681,14 +681,14 @@ export const PRICING_AND_META_ARTICLES: InsightArticle[] = [
       'Scaling is not simply turning the daily budget dial from ₹1,000 to ₹5,000. Higher spend forces the auction to chase colder buyers immediately.',
     readTimeMinutes: 5,
     publishedDate: '2026-12-22',
-    updatedDate: '2026-12-22',
+    updatedDate: '2026-12-29',
     author: 'Supreme Metrix',
     primaryServicePath: '/meta-ads-expert',
     primaryServiceLabel: 'Plan Controlled Scaling',
     keyTakeaways: [
       'Lower budgets skim the easiest high-intent slice of an audience; higher budgets expand into colder pockets where conversion rates naturally dip.',
       'Abrupt large budget spikes can disrupt auction pacing and reset learning.',
-      'Pair budget increases with fresh creative concepts aimed at broader buyer motivations.',
+      'Pair budget increases with fresh creative concepts aimed at broader buyer motivations and fast CRM follow-up.',
     ],
     sections: [
       {
@@ -698,16 +698,55 @@ export const PRICING_AND_META_ARTICLES: InsightArticle[] = [
         ],
       },
       {
+        heading: '5-Signal Diagnostic: Why Your Results Dipped After Scaling',
+        paragraphs: [
+          'Instead of turning the whole campaign off immediately, compare these five signals across the 7 days before and after your budget change.',
+        ],
+        table: {
+          caption: 'How to isolate the exact cause of post-scaling CPL spikes or ROAS drops',
+          headers: ['Metric Pattern After Scaling', 'Most Likely Cause', 'What to Do Next'],
+          rows: [
+            [
+              'CPM jumped sharply while CTR held steady',
+              'Auction competition tightened as delivery pushed into costlier user pockets or overlapping ad sets.',
+              'Consolidate overlapping ad sets and step spend up more gradually instead of overnight jumps.',
+            ],
+            [
+              'Frequency climbed & CTR fell steadily',
+              'Creative fatigue—same small audience pool seeing the exact same ad too often.',
+              'Introduce 3–5 genuinely distinct concepts (new hook, format, objection angle, proof).',
+            ],
+            [
+              'CTR held steady, CPL rose, form conversion dipped',
+              'Colder buyers need stronger landing-page proof, clearer pricing context, or tighter message match.',
+              'Audit mobile page clarity, add FAQs/testimonials, and ensure ad promises match the landing page.',
+            ],
+            [
+              'Raw CPL stayed flat, but sales close rate dropped',
+              'Lead quality diluted or sales team became overloaded responding more slowly.',
+              'Tighten Instant Form screening questions and check median WhatsApp/phone response time.',
+            ],
+            [
+              'ROAS dropped even with steady order count',
+              'Average order value fell, discounts crept up, or COD return-to-origin (RTO) increased.',
+              'Evaluate net contribution margin and delivered revenue—not top-line Ads Manager ROAS alone.',
+            ],
+          ],
+        },
+      },
+      {
         heading: 'Practical Ways to Scale More Smoothly',
         paragraphs: ['Protect efficiency while growing volume by pairing spend changes with creative capacity:'],
         bullets: [
-          'Increase budgets incrementally and watch qualified lead rate or contribution margin—not just headline revenue.',
+          'Increase budgets incrementally and watch qualified lead rate (CPQL) or contribution margin—not just headline revenue.',
           'Introduce new creative angles that educate colder buyers rather than repeating the same bottom-funnel offer.',
           'Strengthen landing page proof, FAQs, and WhatsApp follow-up speed to convert colder demand cleanly.',
+          'Run a complete 6-layer pre-scaling check before any major spend expansion.',
         ],
       },
     ],
     relatedSlugs: [
+      'how-to-audit-meta-ads-account-before-scaling-india',
       '3x-roas-not-profitable',
       'meta-ads-learning-phase-explained',
       'recognizing-and-fixing-ad-fatigue',

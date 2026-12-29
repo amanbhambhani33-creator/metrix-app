@@ -694,19 +694,19 @@ export default function HomePage() {
   return (
     <>
       <PageSEO
-        title="Lead Generation & Meta Ads Company India | Supreme Metrix"
-        description="Supreme Metrix is a lead generation company in India built for assured, pre-qualified Meta Ads enquiries across Tier-1 and Tier-2 cities with CRM tracking."
+        title="Supreme Metrix — Meta Ads & Lead Generation Agency India"
+        description="Supreme Metrix (suprememetrix.com) is an Indian Meta Ads & lead generation agency built on process-backed lead screening, tracking, and CRM systems."
         path="/"
         schema={{
           '@context': 'https://schema.org',
           '@graph': [
             {
               '@type': 'WebPage',
-              name: 'Lead Generation & Meta Ads Company India | Supreme Metrix',
+              name: 'Supreme Metrix — Meta Ads & Lead Generation Agency India',
               url: `${SITE_URL}/`,
               inLanguage: 'en-IN',
               description:
-                'Supreme Metrix is a lead generation company in India built for assured, pre-qualified Meta Ads enquiries across Tier-1 and Tier-2 cities with CRM tracking.',
+                'Supreme Metrix (suprememetrix.com) is an Indian Meta Ads & lead generation agency built on process-backed lead screening, tracking, and CRM systems.',
             },
             {
               '@type': 'FAQPage',
@@ -789,10 +789,10 @@ export default function HomePage() {
               </p>
 
               <p className="type-body mt-4 max-w-xl text-[#596579]">
-                We are a dedicated lead generation company in India built to give businesses
-                dependable assurance of qualified leads—combining India-first Meta Ads (Facebook
-                &amp; Instagram), audience pre-screening, landing pages, and CRM follow-up
-                systems.
+                <strong className="font-semibold text-[#101D35]">Supreme Metrix</strong> is a
+                dedicated Meta Ads &amp; lead generation company in India built for process-backed
+                qualification—combining India-first Facebook &amp; Instagram Ads, audience
+                pre-screening, landing pages, and CRM follow-up systems.
               </p>
 
               <p className="mt-3 max-w-xl border-l-2 border-[#1838E8]/35 pl-3 text-xs leading-relaxed text-[#596579]">
