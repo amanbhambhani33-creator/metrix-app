@@ -5,6 +5,7 @@ import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import GrowthSpotlightDrawer from './components/insights/GrowthSpotlightDrawer';
 import FloatingSearchButton from './components/FloatingSearchButton';
+import EnquiryPopupModal from './components/EnquiryPopupModal';
 import HomePage from './pages/HomePage';
 import {
   captureAttributionContext,
@@ -213,6 +214,7 @@ export default function App() {
           <Footer />
           <GrowthSpotlightDrawer />
           <FloatingSearchButton />
+          <EnquiryPopupModal />
         </div>
       </BrowserRouter>
     </MotionConfig>

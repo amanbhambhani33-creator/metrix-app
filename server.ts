@@ -11,6 +11,7 @@ import {
   maybeServeMarkdown,
   setSeoHtmlHeaders,
 } from './server-seo.mjs';
+import { recordEnquiry } from './server-enquiries.mjs';
 
 dotenv.config();
 
@@ -80,6 +81,26 @@ async function startServer() {
 
   app.disable('x-powered-by');
   app.use(express.json({ limit: '16kb' }));
+
+  app.use((req: Request, res: Response, next) => {
+    let decodedPath = req.path;
+    try {
+      decodedPath = decodeURIComponent(req.path);
+    } catch {
+      res.status(400).setHeader('Cache-Control', 'no-store').type('text/plain').send('Bad request');
+      return;
+    }
+    const normalized = path.posix.normalize(decodedPath).toLowerCase();
+    if (
+      normalized === '/seo-ops' ||
+      normalized.startsWith('/seo-ops/') ||
+      normalized.includes('/seo-ops/')
+    ) {
+      res.status(404).setHeader('Cache-Control', 'no-store').type('text/plain').send('Not found');
+      return;
+    }
+    next();
+  });
 
   app.get('/api/health', (_req: Request, res: Response) => {
     res.json({ ok: true });
@@ -153,6 +174,26 @@ async function startServer() {
     });
     if (recentEnquiries.length > 100) {
       recentEnquiries.pop();
+    }
+
+    try {
+      recordEnquiry(__dirname, {
+        id: referenceId,
+        receivedAt: new Date().toISOString(),
+        name: enquiry.name,
+        phone: enquiry.phone,
+        businessName: enquiry.businessName,
+        city: enquiry.city,
+        service: enquiry.service,
+        monthlyBudget: enquiry.monthlyBudget,
+        message: enquiry.message,
+        sourcePagePath,
+        landingPagePath,
+        utmSource,
+        eventId,
+      });
+    } catch {
+      // Never block user confirmation if disk persistence encounters a transient error
     }
 
     const whatsappSummary = encodeURIComponent(

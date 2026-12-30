@@ -42,9 +42,17 @@ const BUDGET_OPTIONS = [
 
 interface ContactFormProps {
   defaultService?: string;
+  idPrefix?: string;
+  compact?: boolean;
+  onSuccess?: (referenceId: string) => void;
 }
 
-export default function ContactForm({ defaultService = 'Complete Growth System' }: ContactFormProps) {
+export default function ContactForm({
+  defaultService = 'Complete Growth System',
+  idPrefix = 'contact',
+  compact = false,
+  onSuccess,
+}: ContactFormProps) {
   const [name, setName] = useState('');
   const [phone, setPhone] = useState('');
   const [businessName, setBusinessName] = useState('');
@@ -127,6 +135,7 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
         referenceId: data.referenceId,
         whatsappUrl: data.whatsappUrl || buildWhatsAppUrl(),
       });
+      onSuccess?.(data.referenceId);
     } catch {
       setError(
         `We could not reach the server right now. You can reach us immediately on WhatsApp at ${WHATSAPP_NUMBER_DISPLAY}.`
@@ -189,14 +198,20 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
     <form
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-2xl border border-[#E7ECF2] bg-white p-6 sm:p-8"
+      className={
+        compact
+          ? 'bg-white'
+          : 'rounded-2xl border border-[#E7ECF2] bg-white p-6 sm:p-8'
+      }
     >
-      <div className="mb-6">
-        <h3 className="type-h3 text-[#101D35]">Tell us about your business</h3>
-        <p className="mt-1.5 text-sm text-[#596579]">
-          Share a few details below and we will schedule a focused discovery conversation.
-        </p>
-      </div>
+      {!compact && (
+        <div className="mb-6">
+          <h3 className="type-h3 text-[#101D35]">Tell us about your business</h3>
+          <p className="mt-1.5 text-sm text-[#596579]">
+            Share a few details below and we will schedule a focused discovery conversation.
+          </p>
+        </div>
+      )}
 
       {error && (
         <div
@@ -210,11 +225,11 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
 
       <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
         <div>
-          <label htmlFor="contact-name" className="mb-1.5 block text-sm font-medium text-[#101D35]">
+          <label htmlFor={`${idPrefix}-name`} className="mb-1.5 block text-sm font-medium text-[#101D35]">
             Your Name *
           </label>
           <input
-            id="contact-name"
+            id={`${idPrefix}-name`}
             name="name"
             type="text"
             required
@@ -226,11 +241,11 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
         </div>
 
         <div>
-          <label htmlFor="contact-phone" className="mb-1.5 block text-sm font-medium text-[#101D35]">
+          <label htmlFor={`${idPrefix}-phone`} className="mb-1.5 block text-sm font-medium text-[#101D35]">
             Phone / WhatsApp Number *
           </label>
           <input
-            id="contact-phone"
+            id={`${idPrefix}-phone`}
             name="phone"
             type="tel"
             required
@@ -243,13 +258,13 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
 
         <div>
           <label
-            htmlFor="contact-business"
+            htmlFor={`${idPrefix}-business`}
             className="mb-1.5 block text-sm font-medium text-[#101D35]"
           >
             Business / Brand Name *
           </label>
           <input
-            id="contact-business"
+            id={`${idPrefix}-business`}
             name="businessName"
             type="text"
             required
@@ -261,11 +276,11 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
         </div>
 
         <div>
-          <label htmlFor="contact-city" className="mb-1.5 block text-sm font-medium text-[#101D35]">
+          <label htmlFor={`${idPrefix}-city`} className="mb-1.5 block text-sm font-medium text-[#101D35]">
             City *
           </label>
           <input
-            id="contact-city"
+            id={`${idPrefix}-city`}
             name="city"
             type="text"
             required
@@ -278,13 +293,13 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
 
         <div>
           <label
-            htmlFor="contact-service"
+            htmlFor={`${idPrefix}-service`}
             className="mb-1.5 block text-sm font-medium text-[#101D35]"
           >
             Primary Requirement
           </label>
           <select
-            id="contact-service"
+            id={`${idPrefix}-service`}
             name="service"
             value={service}
             onChange={(e) => setService(e.target.value)}
@@ -300,13 +315,13 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
 
         <div>
           <label
-            htmlFor="contact-budget"
+            htmlFor={`${idPrefix}-budget`}
             className="mb-1.5 block text-sm font-medium text-[#101D35]"
           >
             Monthly Marketing Budget (Optional)
           </label>
           <select
-            id="contact-budget"
+            id={`${idPrefix}-budget`}
             name="monthlyBudget"
             value={monthlyBudget}
             onChange={(e) => setMonthlyBudget(e.target.value)}
@@ -323,13 +338,13 @@ export default function ContactForm({ defaultService = 'Complete Growth System' 
       </div>
 
       <div className="mt-5">
-        <label htmlFor="contact-message" className="mb-1.5 block text-sm font-medium text-[#101D35]">
+        <label htmlFor={`${idPrefix}-message`} className="mb-1.5 block text-sm font-medium text-[#101D35]">
           What are you looking to improve? (Optional)
         </label>
         <textarea
-          id="contact-message"
+          id={`${idPrefix}-message`}
           name="message"
-          rows={3}
+          rows={compact ? 2 : 3}
           value={message}
           onChange={(e) => setMessage(e.target.value)}
           placeholder="Tell us about your customers, current enquiries, or website/CRM challenges..."

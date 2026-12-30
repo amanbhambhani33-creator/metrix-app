@@ -3,6 +3,7 @@ import fs from 'fs';
 import path from 'path';
 import { attachMetaUpdatesEngine } from './server-meta-updates.mjs';
 import { attachNewLaunchesEngine } from './server-new-launches.mjs';
+import { attachEnquiriesAdminApi } from './server-enquiries.mjs';
 
 const SESSION_TTL_MS = 2 * 60 * 60 * 1000;
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
@@ -630,6 +631,12 @@ export function attachSeoDashboardApi(app, { rootDir, routeMeta, legacyRedirects
   });
 
   attachNewLaunchesEngine(app, {
+    rootDir,
+    requireAdminAuth,
+    setPrivateNoStoreHeaders,
+  });
+
+  attachEnquiriesAdminApi(app, {
     rootDir,
     requireAdminAuth,
     setPrivateNoStoreHeaders,

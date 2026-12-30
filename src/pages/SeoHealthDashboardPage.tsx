@@ -10,6 +10,7 @@ import {
 } from 'lucide-react';
 import MetaUpdatesAdminPanel from '../components/MetaUpdatesAdminPanel';
 import NewLaunchesAdminPanel from '../components/NewLaunchesAdminPanel';
+import EnquiriesAdminPanel from '../components/EnquiriesAdminPanel';
 
 type AuthMode = 'loading' | 'unclaimed' | 'claimed' | 'env_configured';
 
@@ -102,7 +103,7 @@ export default function SeoHealthDashboardPage() {
   const [reportError, setReportError] = useState<string | null>(null);
   const [pushMessage, setPushMessage] = useState<string | null>(null);
   const [pushBusy, setPushBusy] = useState(false);
-  const [activeTab, setActiveTab] = useState<'seo' | 'updates' | 'launches'>('seo');
+  const [activeTab, setActiveTab] = useState<'seo' | 'enquiries' | 'updates' | 'launches'>('seo');
 
   // Enforce strict noindex meta on client side for the private dashboard
   useEffect(() => {
@@ -449,6 +450,17 @@ export default function SeoHealthDashboardPage() {
           </button>
           <button
             type="button"
+            onClick={() => setActiveTab('enquiries')}
+            className={`min-h-[40px] rounded-full border px-5 text-xs font-bold uppercase tracking-wide transition-colors ${
+              activeTab === 'enquiries'
+                ? 'border-[#168DDA] bg-[#168DDA] text-white'
+                : 'border-[#E5EAF2] bg-white text-[#596579] hover:border-[#168DDA]'
+            }`}
+          >
+            Enquiries Inbox
+          </button>
+          <button
+            type="button"
             onClick={() => setActiveTab('updates')}
             className={`min-h-[40px] rounded-full border px-5 text-xs font-bold uppercase tracking-wide transition-colors ${
               activeTab === 'updates'
@@ -470,6 +482,12 @@ export default function SeoHealthDashboardPage() {
             New Launches Feed (All Cities &amp; Dubai)
           </button>
         </div>
+
+        {activeTab === 'enquiries' && sessionToken && (
+          <div className="mt-6">
+            <EnquiriesAdminPanel sessionToken={sessionToken} />
+          </div>
+        )}
 
         {activeTab === 'updates' && sessionToken && (
           <div className="mt-6">

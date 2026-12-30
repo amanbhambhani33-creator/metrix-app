@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
-import { ArrowRight, Calculator, Compass, Sparkles, X } from 'lucide-react';
+import { ArrowRight, Calculator, Compass, X } from 'lucide-react';
 
 const STORAGE_KEY = 'sm_growth_spotlight_dismissed_v1';
 
@@ -137,9 +137,8 @@ export default function GrowthSpotlightDrawer() {
             {/* Header Band */}
             <div className="flex items-start justify-between gap-3 bg-[#101D35] px-5 py-4 text-white">
               <div>
-                <p className="inline-flex items-center gap-1.5 text-[11px] font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
-                  <Sparkles className="h-3.5 w-3.5" aria-hidden="true" />
-                  <span>New on Supreme Metrix</span>
+                <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
+                  New on Supreme Metrix
                 </p>
                 <p className="mt-1 font-heading text-base font-extrabold leading-snug text-white">
                   Explore Growth Intelligence

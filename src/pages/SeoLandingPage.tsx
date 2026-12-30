@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, ChevronDown, MapPin, MessageCircle, Phone, Sparkles } from 'lucide-react';
+import { ArrowRight, ChevronDown, MapPin, MessageCircle, Phone } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
@@ -205,9 +205,8 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-12" data-reveal>
             {/* AEO Quick Answer Card */}
             <div className="rounded-3xl bg-[#202431] p-7 text-white sm:p-9 lg:col-span-7">
-              <div className="flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
-                <Sparkles className="h-4 w-4" aria-hidden="true" />
-                <span>Direct Answer</span>
+              <div className="text-xs font-bold uppercase tracking-[0.14em] text-[#A5E65A]">
+                Direct Answer
               </div>
               <h2 className="type-h3 mt-3 text-white">{page.aeoSummaryHeading}</h2>
               <p className="mt-4 text-[15px] leading-relaxed text-white/90 sm:text-base">
