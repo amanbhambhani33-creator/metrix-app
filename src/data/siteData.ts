@@ -327,6 +327,8 @@ export const FOOTER_GROUPS = [
       { label: 'Marketing Questions Hub', path: '/questions' },
       { label: 'FAQs', path: '/faqs' },
       { label: 'Meta Ads Updates & News', path: '/meta-ads-updates' },
+      { label: 'Meta Ads Glossary India', path: '/meta-ads-glossary-india' },
+      { label: 'Solutions Directory', path: '/solutions-directory' },
       { label: 'About Supreme Metrix', path: '/about' },
       { label: 'Contact Us', path: '/contact' },
       { label: 'Growth Intelligence', path: '/insights' },

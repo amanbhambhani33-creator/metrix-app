@@ -132,6 +132,8 @@ const NON_SERVICE_ROUTES = new Set([
   '/work',
   '/industries',
   '/faqs',
+  '/meta-ads-glossary-india',
+  '/solutions-directory',
   '/privacy-policy',
   '/terms-and-conditions',
   '/cookie-policy',
@@ -661,6 +663,27 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       ...(isArticle && richSsr?.updatedDate ? { dateModified: richSsr.updatedDate } : {}),
       author: { '@id': `${siteBase}/#organization` },
       publisher: { '@id': `${siteBase}/#organization` },
+    });
+  } else if (cleanPath === '/meta-ads-glossary-india') {
+    graphNodes.push({
+      '@type': 'DefinedTermSet',
+      '@id': `${canonicalUrl}#termset`,
+      name: meta.title.split('|')[0].trim(),
+      description: meta.description,
+      url: canonicalUrl,
+      inLanguage: 'en-IN',
+      publisher: { '@id': `${siteBase}/#organization` },
+    });
+  } else if (cleanPath === '/solutions-directory') {
+    graphNodes.push({
+      '@type': 'CollectionPage',
+      '@id': `${canonicalUrl}#collection`,
+      name: meta.title.split('|')[0].trim(),
+      description: meta.description,
+      url: canonicalUrl,
+      inLanguage: 'en-IN',
+      isPartOf: { '@id': `${siteBase}/#website` },
+      about: { '@id': `${siteBase}/#organization` },
     });
   } else if (!NON_SERVICE_ROUTES.has(cleanPath)) {
     graphNodes.push({

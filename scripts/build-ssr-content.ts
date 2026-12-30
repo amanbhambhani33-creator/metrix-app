@@ -10,6 +10,9 @@ import { PERSPECTIVE_ESSAYS, PERSPECTIVE_RECURRING_LINE } from '../src/data/insi
 import { AGENCY_SELECTION_QUESTIONS, FIRST_30_DAYS_STAGES } from '../src/data/insights/experiences/testAndTimeline.ts';
 import { ALL_FAQS } from '../src/data/faqsData.ts';
 import { HUB_QUESTIONS } from '../src/data/questionsData.ts';
+import { GLOSSARY_TERMS } from '../src/data/glossaryData.ts';
+import { SOLUTIONS_DIRECTORY, TOTAL_DIRECTORY_PHRASES } from '../src/data/solutionsDirectoryData.ts';
+import { TIER_2_CITIES } from '../src/data/siteData.ts';
 
 interface SsrTable {
   caption?: string;
@@ -86,15 +89,24 @@ contentMap['/'] = {
     },
   ],
   links: [
+    { href: '/about', label: 'About Supreme Metrix' },
     { href: '/services/meta-ads', label: 'Meta Ads Management' },
     { href: '/services/lead-generation', label: 'Lead Generation Services' },
     { href: '/services/real-estate-marketing', label: 'Real Estate Marketing' },
     { href: '/services/crm-sales-automation', label: 'CRM & Sales Automation' },
+    { href: '/school-admission-lead-generation', label: 'School Admission Lead Generation' },
+    { href: '/gym-fitness-lead-generation', label: 'Gym & Fitness Lead Generation' },
+    { href: '/clinic-healthcare-marketing', label: 'Clinic & Healthcare Marketing' },
     { href: '/wedding-singer-sufi-band-leads', label: 'Wedding Singer & Sufi Band Leads' },
     { href: '/birthday-party-event-marketing', label: 'Birthday Party Event Marketing' },
     { href: '/multi-business-growth-marketing-agency', label: 'Multi-Business Marketing' },
+    { href: '/meta-ads-glossary-india', label: 'Meta Ads Glossary India' },
+    { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
     { href: '/questions', label: 'Marketing Questions Answered' },
     { href: '/meta-ads-updates', label: 'Meta Ads Updates & Intelligence' },
+    { href: '/privacy-policy', label: 'Privacy Policy' },
+    { href: '/terms-and-conditions', label: 'Terms & Conditions' },
+    { href: '/cookie-policy', label: 'Cookie Policy' },
     { href: '/contact', label: 'Contact Supreme Metrix' },
   ],
 };
@@ -116,11 +128,23 @@ contentMap['/about'] = {
         'X — Sustainable Scaling: Scaling spend only when unit economics and sales capacity hold steady.',
       ],
     },
+    {
+      heading: 'What Supreme Metrix Specialises In Across India',
+      paragraphs: [
+        'Supreme Metrix works directly with Indian founders, developers, venues, showrooms, D2C brands, and B2B companies searching for accountable Meta Ads management, Facebook Ads, Instagram Ads, qualified lead generation, real estate site-visit pipelines, conversion websites, and WhatsApp CRM automation.',
+      ],
+      bullets: [
+        'Supreme Metrix Meta Ads & Performance Marketing for Tier-1 metros and Tier-2 Indian cities.',
+        'Supreme Metrix Lead Generation with pre-screening forms, Pixel/CAPI deduplication, and CRM handoff.',
+        'Official brand website: https://suprememetrix.com/ (spelled M-E-T-R-I-X, Instagram @suprememetrix, WhatsApp +91 9667173693).',
+      ],
+    },
   ],
   links: [
     { href: '/services/meta-ads', label: 'Meta Ads Agency' },
     { href: '/clients', label: 'Clients & Industries' },
     { href: '/work', label: 'Selected Work' },
+    { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
     { href: '/contact', label: 'Contact Us' },
   ],
 };
@@ -187,10 +211,16 @@ contentMap['/industries'] = {
   ],
   links: [
     { href: '/services/real-estate-marketing', label: 'Real Estate Marketing' },
+    { href: '/school-admission-lead-generation', label: 'School Admission Lead Generation' },
+    { href: '/gym-fitness-lead-generation', label: 'Gym & Fitness Lead Generation' },
+    { href: '/clinic-healthcare-marketing', label: 'Clinic & Healthcare Marketing' },
     { href: '/wedding-singer-sufi-band-leads', label: 'Wedding Singer & Sufi Band Leads' },
     { href: '/birthday-party-event-marketing', label: 'Birthday Party Event Marketing' },
     { href: '/corporate-event-party-lead-generation', label: 'Corporate Event Leads' },
     { href: '/multi-business-growth-marketing-agency', label: 'Multi-Business Marketing' },
+    { href: '/digital-marketing-agency-tier-2-india', label: 'Tier-2 Indian Cities Hub' },
+    { href: '/meta-ads-glossary-india', label: 'Meta Ads Glossary India' },
+    { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
   ],
 };
 
@@ -305,7 +335,10 @@ contentMap['/services'] = {
       bullets: Object.values(SERVICE_PAGES).map((s) => `${s.title} — ${s.heroHeading}`),
     },
   ],
-  links: Object.values(SERVICE_PAGES).map((s) => ({ href: s.path, label: s.title })),
+  links: [
+    ...Object.values(SERVICE_PAGES).map((s) => ({ href: s.path, label: s.title })),
+    { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
+  ],
 };
 
 for (const service of Object.values(SERVICE_PAGES)) {
@@ -367,7 +400,12 @@ contentMap['/insights'] = {
     { heading: 'Six Core Knowledge Pillars', bullets: INSIGHT_CATEGORIES.map((c) => `${c.name}: ${c.description}`) },
     { heading: 'Interactive Calculators & Experiences', bullets: GROWTH_TOOLS_META.map((t) => `${t.title}: ${t.shortDesc}`) },
   ],
-  links: [...INSIGHT_CATEGORIES.map((c) => ({ href: c.path, label: c.name })), { href: '/insights/tools', label: 'Growth Calculators' }, { href: '/meta-ads-updates', label: 'Meta Ads Updates' }],
+  links: [
+    ...INSIGHT_CATEGORIES.map((c) => ({ href: c.path, label: c.name })),
+    { href: '/insights/tools', label: 'Growth Calculators' },
+    { href: '/meta-ads-updates', label: 'Meta Ads Updates' },
+    { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
+  ],
 };
 
 for (const cat of INSIGHT_CATEGORIES) {
@@ -647,8 +685,224 @@ if (fs.existsSync(updatesStorePath)) {
         { heading: 'India Market Context', paragraphs: [it.indiaContext] },
         { heading: 'Recommended Actions', bullets: Array.isArray(it.recommendedActions) ? it.recommendedActions : [] },
       ],
-      links: [{ href: '/meta-ads-updates', label: 'All Meta Ads Updates' }, { href: '/services/meta-ads', label: 'Meta Ads Services' }],
+      links: [
+        { href: '/meta-ads-updates', label: 'All Meta Ads Updates' },
+        { href: '/services/meta-ads', label: 'Meta Ads Services' },
+        { href: '/meta-ads-glossary-india', label: 'Meta Ads Glossary India' },
+        { href: '/about', label: 'About Supreme Metrix' },
+        { href: '/contact', label: 'Contact Supreme Metrix' },
+      ],
     };
+  }
+}
+
+// 10. Meta Ads & Lead Generation Glossary India (52 terms — citeable reference & organic long-tail hub)
+contentMap['/meta-ads-glossary-india'] = {
+  h1: 'Meta Ads & Lead Generation Glossary India (52 Terms Explained)',
+  kicker: 'Supreme Metrix Reference Library · 52 Terms',
+  publishedDate: '2026-12-30',
+  updatedDate: '2026-12-30',
+  lead: 'Straight, jargon-free definitions for every Meta Ads, Facebook Ads, Instagram Ads, Pixel/Conversions API tracking, unit economics (CPL, CPQL, CAC, LTV, ROAS, MER), GST billing, and RERA compliance term—curated by Supreme Metrix India.',
+  sections: [
+    {
+      heading: 'Quick Reference Index (All 52 Terms)',
+      table: {
+        caption: 'Supreme Metrix India Meta Ads, Tracking & Lead Generation Glossary',
+        headers: ['Term', 'Category', 'Plain-English Definition'],
+        rows: GLOSSARY_TERMS.map((t) => [t.term, t.category, t.definition]),
+      },
+    },
+    {
+      heading: 'Indian Market Context for Key Terms',
+      bullets: GLOSSARY_TERMS.map((t) => `${t.term}: ${t.indiaContext}`),
+    },
+  ],
+  links: [
+    ...Array.from(
+      new Map(GLOSSARY_TERMS.map((t) => [t.relatedPath, { href: t.relatedPath, label: t.relatedLabel }])).values()
+    ),
+    { href: '/services/meta-ads', label: 'Supreme Metrix Meta Ads' },
+    { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
+    { href: '/about', label: 'About Supreme Metrix' },
+  ],
+};
+
+// 10b. Solutions & Search Topics Directory (500+ human-readable phrases mapped cleanly to live routes)
+contentMap['/solutions-directory'] = {
+  h1: `Supreme Metrix Solutions & Search Topics Directory (${TOTAL_DIRECTORY_PHRASES} Topics)`,
+  kicker: 'Complete Service, City, Industry & Guide Index · India',
+  publishedDate: '2026-12-30',
+  updatedDate: '2026-12-30',
+  lead: `Search and browse ${TOTAL_DIRECTORY_PHRASES} real Supreme Metrix capabilities, Meta Ads topics, lead generation services, Indian Tier-1 and Tier-2 city hubs, industry verticals, tracking guides, and pricing resources mapped directly to live pages on suprememetrix.com.`,
+  sections: SOLUTIONS_DIRECTORY.map((cat) => ({
+    heading: `${cat.label} (${cat.items.length} Topics)`,
+    paragraphs: [cat.summary],
+    table: {
+      caption: `Supreme Metrix ${cat.label} — Mapped Search Topics`,
+      headers: ['Topic / Search Query', 'Destination Page'],
+      rows: cat.items.map((item) => [item.phrase, item.path]),
+    },
+  })),
+  links: [
+    ...Array.from(
+      new Map(
+        SOLUTIONS_DIRECTORY.flatMap((cat) =>
+          cat.items.map((item) => [item.path, { href: item.path, label: item.phrase }] as const)
+        )
+      ).values()
+    ),
+    { href: '/meta-ads-glossary-india', label: 'Meta Ads Glossary India' },
+    { href: '/services', label: 'All Supreme Metrix Services' },
+    { href: '/about', label: 'About Supreme Metrix' },
+    { href: '/contact', label: 'Contact Supreme Metrix' },
+  ],
+};
+
+// 11. Deterministic Topical Interlink Mesh Pass (Zero Orphans, Zero Dead Ends, Stronger Authority Flow)
+const addUniqueLink = (route: string, href: string, label: string) => {
+  const payload = contentMap[route];
+  if (!payload || route === href || !contentMap[href]) return;
+  if (!payload.links) payload.links = [];
+  if (!payload.links.some((l) => l.href === href)) {
+    payload.links.push({ href, label });
+  }
+};
+
+// Cross-link all Tier-2 city pages in a ring + hub links so every city has strong inbound/outbound equity
+const tier2Paths = TIER_2_CITIES.map((c) => c.path).filter((p) => contentMap[p]);
+for (let i = 0; i < tier2Paths.length; i++) {
+  const curr = tier2Paths[i];
+  const currName = TIER_2_CITIES.find((c) => c.path === curr)?.name || curr;
+  addUniqueLink('/digital-marketing-agency-tier-2-india', curr, `Digital Marketing Agency in ${currName}`);
+  addUniqueLink('/industries', curr, `${currName} Marketing`);
+  const next1 = tier2Paths[(i + 1) % tier2Paths.length];
+  const next2 = tier2Paths[(i + 2) % tier2Paths.length];
+  const next3 = tier2Paths[(i + 3) % tier2Paths.length];
+  for (const n of [next1, next2, next3]) {
+    const nName = TIER_2_CITIES.find((c) => c.path === n)?.name || n;
+    addUniqueLink(curr, n, `Meta Ads & Digital Marketing in ${nName}`);
+  }
+  addUniqueLink(curr, '/digital-marketing-agency-tier-2-india', 'Tier-2 Indian Cities Hub');
+  addUniqueLink(curr, '/insights/lead-generation/meta-ads-for-multi-city-business-india-strategy', 'Multi-City Meta Ads Strategy India');
+  addUniqueLink(curr, '/meta-ads-glossary-india', 'Meta Ads Glossary India');
+}
+
+// Cross-link all Cost of Marketing Mistakes articles
+const mistakePaths = MARKETING_MISTAKES_ARTICLES.map((m) => `/insights/cost-of-marketing-mistakes/${m.slug}`);
+for (let i = 0; i < mistakePaths.length; i++) {
+  const curr = mistakePaths[i];
+  const m1 = MARKETING_MISTAKES_ARTICLES[(i + 1) % mistakePaths.length];
+  const m2 = MARKETING_MISTAKES_ARTICLES[(i + 2) % mistakePaths.length];
+  addUniqueLink(curr, `/insights/cost-of-marketing-mistakes/${m1.slug}`, m1.title);
+  addUniqueLink(curr, `/insights/cost-of-marketing-mistakes/${m2.slug}`, m2.title);
+  addUniqueLink(curr, '/meta-ads-pricing', 'Meta Ads Pricing Guide India');
+  addUniqueLink(curr, '/meta-ads-glossary-india', 'Meta Ads Glossary India');
+  addUniqueLink(curr, '/contact', 'Talk to Supreme Metrix');
+}
+
+// Cross-link all Industry Playbooks
+for (const p of INDUSTRY_PLAYBOOKS) {
+  const curr = `/insights/industry-growth-playbooks/${p.slug}`;
+  for (const other of INDUSTRY_PLAYBOOKS) {
+    if (other.slug !== p.slug) {
+      addUniqueLink(curr, `/insights/industry-growth-playbooks/${other.slug}`, `${other.name} Growth Playbook`);
+    }
+  }
+  addUniqueLink(curr, '/industries', 'Industries Served by Supreme Metrix');
+  addUniqueLink(curr, '/meta-ads-glossary-india', 'Meta Ads Glossary India');
+  addUniqueLink(curr, '/contact', 'Discuss Your Industry Funnel');
+}
+
+// Cross-link all Supreme Metrix Perspective essays
+const perspPaths = PERSPECTIVE_ESSAYS.map((e) => `/insights/supreme-metrix-perspective/${e.slug}`);
+for (let i = 0; i < perspPaths.length; i++) {
+  const curr = perspPaths[i];
+  const p1 = PERSPECTIVE_ESSAYS[(i + 1) % perspPaths.length];
+  const p2 = PERSPECTIVE_ESSAYS[(i + 2) % perspPaths.length];
+  addUniqueLink(curr, `/insights/supreme-metrix-perspective/${p1.slug}`, p1.title);
+  addUniqueLink(curr, `/insights/supreme-metrix-perspective/${p2.slug}`, p2.title);
+  addUniqueLink(curr, '/about', 'About Supreme Metrix');
+  addUniqueLink(curr, '/best-meta-ads-agency-india', 'Choosing a Meta Ads Agency India');
+  addUniqueLink(curr, '/contact', 'Contact Supreme Metrix');
+}
+
+// Ensure core hubs link cleanly to legal, glossary, brand, and vertical hubs
+for (const hub of ['/about', '/contact', '/clients', '/work', '/services', '/services/meta-ads', '/services/lead-generation', '/questions', '/faqs', '/insights']) {
+  addUniqueLink(hub, '/meta-ads-glossary-india', 'Meta Ads Glossary India');
+  addUniqueLink(hub, '/solutions-directory', 'Solutions & Search Topics Directory');
+  addUniqueLink(hub, '/about', 'About Supreme Metrix');
+  addUniqueLink(hub, '/services/meta-ads', 'Supreme Metrix Meta Ads');
+  addUniqueLink(hub, '/privacy-policy', 'Privacy Policy');
+  addUniqueLink(hub, '/terms-and-conditions', 'Terms & Conditions');
+  addUniqueLink(hub, '/cookie-policy', 'Cookie Policy');
+}
+for (const v of ['/school-admission-lead-generation', '/gym-fitness-lead-generation', '/clinic-healthcare-marketing']) {
+  addUniqueLink('/services', v, contentMap[v]?.h1 || v);
+  addUniqueLink('/services/lead-generation', v, contentMap[v]?.h1 || v);
+  addUniqueLink('/clients', v, contentMap[v]?.h1 || v);
+  addUniqueLink(v, '/industries', 'All Industries Served');
+  addUniqueLink(v, '/meta-ads-glossary-india', 'Meta Ads Glossary India');
+}
+addUniqueLink('/services/meta-ads', '/facebook-ads-agency', 'Facebook Ads Agency India');
+addUniqueLink('/services/meta-ads', '/instagram-ads-agency', 'Instagram Ads Agency India');
+addUniqueLink('/about', '/facebook-ads-agency', 'Facebook Ads Agency India');
+addUniqueLink('/about', '/corporate-event-party-lead-generation', 'Corporate Event Leads');
+addUniqueLink('/real-estate-leads', '/choosing-a-real-estate-marketing-agency', 'Choosing a Real Estate Marketing Agency');
+addUniqueLink('/insights', '/insights/business-growth/instagram-organic-growth-strategy-india', 'Instagram Organic Growth Strategy India');
+addUniqueLink('/insights', '/insights/agency-selection-test', 'Agency Selection Test');
+addUniqueLink('/insights', '/insights/first-30-days-with-an-agency', 'First 30 Days With an Agency');
+
+// Guarantee every route has >= 3 inbound links from a relevant parent hub & >= 5 outbound links
+const allSsrRoutes = Object.keys(contentMap);
+const computeInboundCounts = () => {
+  const counts: Record<string, number> = {};
+  for (const r of allSsrRoutes) counts[r] = 0;
+  for (const payload of Object.values(contentMap)) {
+    const seen = new Set<string>();
+    for (const l of payload.links || []) {
+      const tgt = l.href.replace(/\/+$/, '') || '/';
+      if (!seen.has(tgt) && counts[tgt] !== undefined) {
+        counts[tgt] += 1;
+        seen.add(tgt);
+      }
+    }
+  }
+  return counts;
+};
+
+const inCounts = computeInboundCounts();
+const parentHubs = ['/insights', '/services', '/industries', '/about', '/questions', '/clients', '/work', '/faqs'];
+for (const r of allSsrRoutes) {
+  let deficit = 3 - (inCounts[r] || 0);
+  if (deficit > 0) {
+    const label = contentMap[r].h1.split('|')[0].split('—')[0].trim();
+    const candidates = r.startsWith('/insights/')
+      ? ['/insights', '/questions', '/meta-ads-glossary-india', '/faqs', '/about']
+      : r.includes('digital-marketing-agency-')
+        ? ['/digital-marketing-agency-tier-2-india', '/industries', '/services', '/about']
+        : r.includes('real-estate')
+          ? ['/real-estate-leads', '/services/real-estate-marketing', '/industries', '/clients']
+          : parentHubs;
+    for (const hub of candidates) {
+      if (deficit <= 0) break;
+      if (hub === r || !contentMap[hub]) continue;
+      if (!(contentMap[hub].links || []).some((l) => l.href === r)) {
+        addUniqueLink(hub, r, label);
+        deficit -= 1;
+      }
+    }
+  }
+  // Ensure >= 5 outbound links for crawl depth & authority flow
+  const fallbackOut: SsrLink[] = [
+    { href: '/services/meta-ads', label: 'Supreme Metrix Meta Ads' },
+    { href: '/meta-ads-glossary-india', label: 'Meta Ads Glossary India' },
+    { href: '/questions', label: 'Marketing Questions Answered' },
+    { href: '/about', label: 'About Supreme Metrix' },
+    { href: '/contact', label: 'Contact Supreme Metrix' },
+  ];
+  for (const fb of fallbackOut) {
+    if ((contentMap[r].links || []).length >= 5) break;
+    addUniqueLink(r, fb.href, fb.label);
   }
 }
 

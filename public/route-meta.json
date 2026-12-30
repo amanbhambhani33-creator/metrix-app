@@ -4,8 +4,8 @@
     "description": "Supreme Metrix (suprememetrix.com) is an Indian Meta Ads & lead generation agency built on process-backed lead screening, tracking, and CRM systems."
   },
   "/about": {
-    "title": "About Supreme Metrix — M-E-T-R-I-X Growth System",
-    "description": "Meet Supreme Metrix: how our Market, Engage, Target, Retain, Influence, and eXpand framework helps Indian businesses turn ad clicks into loyal customers."
+    "title": "About Supreme Metrix — Meta Ads & Lead Generation India",
+    "description": "Meet Supreme Metrix (suprememetrix.com, M-E-T-R-I-X): our Meta Ads, Facebook & Instagram advertising, lead generation, and CRM framework built for Indian businesses."
   },
   "/ahmedabad-real-estate-leads": {
     "title": "Ahmedabad Real Estate Leads | Supreme Metrix",
@@ -713,8 +713,8 @@
     "description": "Direct answers to common Indian business questions on Meta Ads, Facebook & Instagram ads, daily budgets, GST, CPL, lead quality, real estate, D2C & CRM."
   },
   "/real-estate-leads": {
-    "title": "Site-Visit & Buyer Lead Systems India | Supreme Metrix",
-    "description": "Exclusive new-project site-visit enquiry systems for Indian builders: pre-qualifying forms, WhatsApp routing, RERA-clear pages & telecalling CRM sync."
+    "title": "Real Estate Site-Visit & Buyer Leads India | Supreme Metrix",
+    "description": "Exclusive real estate site-visit enquiry systems for Indian builders: pre-qualifying Meta Ads forms, WhatsApp routing, RERA-clear pages & telecalling CRM sync."
   },
   "/real-estate-marketing": {
     "title": "Real Estate Digital Marketing Agency India | Supreme Metrix",
@@ -831,5 +831,13 @@
   "/insights/agency-pricing/fixed-retainer-vs-commission-vs-in-house-meta-ads-india": {
     "title": "Retainer vs Commission vs In-House Meta Ads | Supreme Metrix",
     "description": "Unbiased comparison of fixed monthly retainers, percentage of ad spend, commission/performance fees, and in-house hires for Meta Ads in India—covering real trade-offs, incentives, and account ownership."
+  },
+  "/meta-ads-glossary-india": {
+    "title": "Meta Ads Glossary India (52 Terms Explained) | Supreme Metrix",
+    "description": "Complete plain-English Meta Ads, Facebook & Instagram Ads, lead generation, tracking (Pixel/CAPI), GST, RERA, and unit economics glossary by Supreme Metrix India."
+  },
+  "/solutions-directory": {
+    "title": "Solutions & Search Topics Directory | Supreme Metrix India",
+    "description": "Search 500+ Supreme Metrix solutions, Meta Ads topics, lead generation services, Indian cities, industry verticals, tracking guides, and pricing resources in one clean index."
   }
 }
