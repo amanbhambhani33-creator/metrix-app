@@ -102,6 +102,8 @@ contentMap['/'] = {
     { href: '/multi-business-growth-marketing-agency', label: 'Multi-Business Marketing' },
     { href: '/meta-ads-glossary-india', label: 'Meta Ads Glossary India' },
     { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
+    { href: '/new-launch-projects', label: 'New Launch Projects (India & Dubai)' },
+    { href: '/dubai-real-estate-leads', label: 'Dubai Real Estate Leads' },
     { href: '/questions', label: 'Marketing Questions Answered' },
     { href: '/meta-ads-updates', label: 'Meta Ads Updates & Intelligence' },
     { href: '/privacy-policy', label: 'Privacy Policy' },
@@ -758,6 +760,45 @@ contentMap['/solutions-directory'] = {
   ],
 };
 
+// 10c. Live Multi-City & Dubai New Launch Projects Hub
+contentMap['/new-launch-projects'] = {
+  h1: 'New Launch Real Estate Projects Across Indian Cities & Dubai',
+  kicker: 'Auto-Updated Every 6 Hours · Public Press Feed',
+  publishedDate: '2026-12-30',
+  updatedDate: '2026-12-30',
+  lead: 'Live real estate launch announcements tracker covering Delhi, Gurugram, Noida & Greater Noida, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and Dubai—built to help developers and channel partners launch timely Meta Ads buyer pipelines.',
+  sections: [
+    {
+      heading: 'Markets Tracked Automatically',
+      bullets: [
+        'Delhi NCR: Delhi, Gurugram, Noida & Greater Noida residential, luxury, and commercial launches.',
+        'Mumbai & MMR, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, and Ahmedabad Tier-1 metros.',
+        'Dubai & UAE: Off-plan launches across Downtown Dubai, Dubai Marina, Business Bay, Palm Jumeirah, Dubai Hills Estate, JVC, Creek Harbour, and Dubai South.',
+      ],
+    },
+    {
+      heading: 'Independence & Transparency Note',
+      paragraphs: [
+        'Announcements refresh automatically every 6 hours from public real estate press feeds with direct source links. Supreme Metrix is not affiliated with 99acres or the developers mentioned; projects are shown as public market benchmarks only.',
+      ],
+    },
+  ],
+  links: [
+    { href: '/dubai-real-estate-leads', label: 'Dubai Real Estate Leads' },
+    { href: '/real-estate-leads', label: 'Real Estate Leads Pan-India' },
+    { href: '/delhi-ncr-real-estate-leads', label: 'Delhi NCR Real Estate Leads' },
+    { href: '/mumbai-real-estate-leads', label: 'Mumbai Real Estate Leads' },
+    { href: '/bangalore-real-estate-leads', label: 'Bengaluru Real Estate Leads' },
+    { href: '/hyderabad-real-estate-leads', label: 'Hyderabad Real Estate Leads' },
+    { href: '/pune-real-estate-leads', label: 'Pune Real Estate Leads' },
+    { href: '/chennai-real-estate-leads', label: 'Chennai Real Estate Leads' },
+    { href: '/kolkata-real-estate-leads', label: 'Kolkata Real Estate Leads' },
+    { href: '/ahmedabad-real-estate-leads', label: 'Ahmedabad Real Estate Leads' },
+    { href: '/clients', label: 'Clients & Real Estate Benchmarks' },
+    { href: '/contact', label: 'Plan a Project Launch Campaign' },
+  ],
+};
+
 // 11. Deterministic Topical Interlink Mesh Pass (Zero Orphans, Zero Dead Ends, Stronger Authority Flow)
 const addUniqueLink = (route: string, href: string, label: string) => {
   const payload = contentMap[route];
@@ -848,6 +889,14 @@ addUniqueLink('/services/meta-ads', '/instagram-ads-agency', 'Instagram Ads Agen
 addUniqueLink('/about', '/facebook-ads-agency', 'Facebook Ads Agency India');
 addUniqueLink('/about', '/corporate-event-party-lead-generation', 'Corporate Event Leads');
 addUniqueLink('/real-estate-leads', '/choosing-a-real-estate-marketing-agency', 'Choosing a Real Estate Marketing Agency');
+addUniqueLink('/real-estate-leads', '/new-launch-projects', 'New Launch Projects Tracker (India & Dubai)');
+addUniqueLink('/real-estate-leads', '/dubai-real-estate-leads', 'Dubai Real Estate Leads');
+addUniqueLink('/services/real-estate-marketing', '/new-launch-projects', 'New Launch Projects Tracker (India & Dubai)');
+addUniqueLink('/services/real-estate-marketing', '/dubai-real-estate-leads', 'Dubai Real Estate Leads');
+addUniqueLink('/clients', '/new-launch-projects', 'New Launch Projects Tracker (India & Dubai)');
+addUniqueLink('/clients', '/dubai-real-estate-leads', 'Dubai Real Estate Leads');
+addUniqueLink('/industries', '/dubai-real-estate-leads', 'Dubai Real Estate Leads');
+addUniqueLink('/industries', '/new-launch-projects', 'New Launch Projects Tracker');
 addUniqueLink('/insights', '/insights/business-growth/instagram-organic-growth-strategy-india', 'Instagram Organic Growth Strategy India');
 addUniqueLink('/insights', '/insights/agency-selection-test', 'Agency Selection Test');
 addUniqueLink('/insights', '/insights/first-30-days-with-an-agency', 'First 30 Days With an Agency');

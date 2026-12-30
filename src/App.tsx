@@ -83,6 +83,7 @@ const MetaAdsUpdatesPage = lazyWithRetry(() => import('./pages/MetaAdsUpdatesPag
 const MetaAdsUpdateDetailPage = lazyWithRetry(() => import('./pages/MetaAdsUpdateDetailPage'));
 const MetaAdsGlossaryPage = lazyWithRetry(() => import('./pages/MetaAdsGlossaryPage'));
 const SolutionsDirectoryPage = lazyWithRetry(() => import('./pages/SolutionsDirectoryPage'));
+const NewLaunchProjectsPage = lazyWithRetry(() => import('./pages/NewLaunchProjectsPage'));
 const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage'));
 
 function RouteLoadingShell() {
@@ -201,6 +202,7 @@ export default function App() {
                 <Route path="/meta-ads-updates/:slug" element={<MetaAdsUpdateDetailPage />} />
                 <Route path="/meta-ads-glossary-india" element={<MetaAdsGlossaryPage />} />
                 <Route path="/solutions-directory" element={<SolutionsDirectoryPage />} />
+                <Route path="/new-launch-projects" element={<NewLaunchProjectsPage />} />
 
                 {/* Search-Intent SEO / AEO / GEO Landing Pages & 404 */}
                 <Route path="/:seoSlug" element={<SeoRouteResolver />} />

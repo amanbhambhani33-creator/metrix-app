@@ -2002,6 +2002,88 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
       { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
       { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
       { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+      { label: 'Dubai Real Estate Leads', path: '/dubai-real-estate-leads' },
+    ],
+  },
+
+  'dubai-real-estate-leads': {
+    slug: 'dubai-real-estate-leads',
+    path: '/dubai-real-estate-leads',
+    title: 'Dubai Real Estate Leads',
+    categoryLabel: 'Downtown · Marina · Dubai Hills · Business Bay · Off-Plan',
+    accentColor: '#1838E8',
+    seoTitle: 'Dubai Real Estate Leads & Off-Plan Meta Ads | Supreme Metrix',
+    seoDescription:
+      'Generate exclusive Dubai off-plan & luxury real estate buyer leads across Downtown, Marina, Business Bay, Palm Jumeirah & Creek Harbour via Meta Ads & CRM.',
+    h1Main: 'DUBAI REAL ESTATE LEADS FOR',
+    h1Highlight: 'OFF-PLAN, LUXURY & NRI INVESTORS.',
+    heroIntro:
+      'Dubai property developers, RERA-licensed brokerages, and channel partners compete heavily across Downtown Dubai, Dubai Marina, Business Bay, Palm Jumeirah, Dubai Hills Estate, JVC, Creek Harbour, and Dubai South. Supreme Metrix builds exclusive Facebook & Instagram Meta Ads pipelines reaching UAE residents, Indian HNWIs, and global diaspora investors directly into your WhatsApp & CRM.',
+    aeoSummaryHeading: 'How do Dubai real estate brokers and developers generate qualified off-plan leads?',
+    aeoSummaryAnswer:
+      'Dubai off-plan Meta Ads perform best when campaigns separate local UAE resident end-users from international investor cohorts (India, UK, Europe, GCC)—pairing AED pricing brackets, payment-plan clarity (e.g., 60/40 or 80/20), Golden Visa eligibility context where applicable, and multi-step Instant Forms or fast landing pages synced to WhatsApp CRM.',
+    customerRealityHeading: 'Separating serious AED 1.5M+ buyers from window shoppers',
+    customerRealityCopy:
+      'Global off-plan launches often attract broad curiosity clicks when payment plans and starting ticket sizes stay vague. By stating community, handover timeline, ticket range, and buyer intent upfront inside the creative and form, sales desks spend time on ready investors instead of unqualified calls.',
+    indianMarketNuance:
+      'Indian HNWIs and NRI families frequently compare Dubai rental yields, DLD escrow protection, and zero personal property-tax structures alongside luxury launches in Delhi NCR, Mumbai, and Bengaluru. Running dedicated India-to-Dubai investor ad sets alongside UAE-local delivery prevents audience overlap and sharpens WhatsApp booking rates.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Community & Buyer-Cohort Segmentation',
+        detail:
+          'Dedicated funnels for Downtown/Business Bay apartments, Dubai Hills/Arabian Ranches villas, Palm/Marina luxury waterfronts, and Dubai South high-yield launches.',
+      },
+      {
+        step: '02',
+        heading: 'UAE Local vs International Investor Ad Sets',
+        detail:
+          'Separate Meta ad sets, currencies (AED/INR), and creative angles for UAE residents, Indian metro investors (Delhi NCR, Mumbai, Bengaluru), and UK/GCC diaspora buyers.',
+      },
+      {
+        step: '03',
+        heading: 'Pre-Qualified Off-Plan Screening & CAPI',
+        detail:
+          'Multi-step forms screening budget slab, preferred unit type, cash vs mortgage/payment plan, and purchase timeline—paired with Meta Pixel + Conversions API deduplication.',
+      },
+      {
+        step: '04',
+        heading: 'Sub-5-Minute WhatsApp & Zoom Viewing CRM',
+        detail:
+          'Instant brochure delivery, floor-plan routing, and scheduled Zoom/in-person presentation reminders for sales advisors working across IST and GST time zones.',
+      },
+    ],
+    localContextSections: [
+      {
+        heading: 'Dubai Developer & Master-Community Market Benchmarks',
+        copy: 'Campaign frameworks are mapped around buyer behavior seen across major Dubai master communities and developers (such as Emaar, DAMAC, Sobha Realty, Nakheel, Meraas, Danube, and Azizi). These names are cited strictly as public market context—Supreme Metrix is an independent agency and does not claim them as clients.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can you target Indian & NRI buyers investing in Dubai off-plan properties?',
+        answer:
+          'Yes. We build dedicated cross-border Meta Ads campaigns targeting affluent corridors across Delhi NCR, Mumbai, Bengaluru, Hyderabad, Pune, and Ahmedabad alongside UAE-local buyer pools.',
+      },
+      {
+        question: 'Do you track Dubai real estate leads inside our CRM with Meta Conversions API?',
+        answer:
+          'Yes. We connect Instant Forms and landing pages to your CRM/WhatsApp workflow and configure Pixel + Conversions API event deduplication so optimization learns from qualified enquiries rather than spam fills.',
+      },
+      {
+        question: 'Does Supreme Metrix guarantee fixed AED cost per lead or unit sales in Dubai?',
+        answer:
+          'No. We never promise guaranteed CPL, fixed lead counts, or sales. We provide process-backed targeting, screening forms, creative testing, tracking hygiene, and weekly transparent reporting.',
+      },
+    ],
+    image: IMAGES.realEstate,
+    imageAlt: 'Dubai skyline representing off-plan and luxury real estate Meta Ads lead generation',
+    formDefaultService: 'Real Estate Marketing',
+    relatedLinks: [
+      { label: 'New Launch Projects Tracker (India & Dubai)', path: '/new-launch-projects' },
+      { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
+      { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
+      { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
     ],
   },
 

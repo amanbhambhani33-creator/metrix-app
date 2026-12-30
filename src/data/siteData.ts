@@ -302,6 +302,8 @@ export const FOOTER_GROUPS = [
       { label: 'Bangalore Real Estate Leads', path: '/bangalore-real-estate-leads' },
       { label: 'Hyderabad Real Estate Leads', path: '/hyderabad-real-estate-leads' },
       { label: 'Pune, Chennai & More', path: '/pune-real-estate-leads' },
+      { label: 'Dubai Real Estate Leads', path: '/dubai-real-estate-leads' },
+      { label: 'New Launch Projects Tracker', path: '/new-launch-projects' },
     ],
   },
   {

@@ -9,6 +9,7 @@ import {
   ShieldCheck,
 } from 'lucide-react';
 import MetaUpdatesAdminPanel from '../components/MetaUpdatesAdminPanel';
+import NewLaunchesAdminPanel from '../components/NewLaunchesAdminPanel';
 
 type AuthMode = 'loading' | 'unclaimed' | 'claimed' | 'env_configured';
 
@@ -101,7 +102,7 @@ export default function SeoHealthDashboardPage() {
   const [reportError, setReportError] = useState<string | null>(null);
   const [pushMessage, setPushMessage] = useState<string | null>(null);
   const [pushBusy, setPushBusy] = useState(false);
-  const [activeTab, setActiveTab] = useState<'seo' | 'updates'>('seo');
+  const [activeTab, setActiveTab] = useState<'seo' | 'updates' | 'launches'>('seo');
 
   // Enforce strict noindex meta on client side for the private dashboard
   useEffect(() => {
@@ -457,11 +458,28 @@ export default function SeoHealthDashboardPage() {
           >
             Meta Updates Monitor
           </button>
+          <button
+            type="button"
+            onClick={() => setActiveTab('launches')}
+            className={`min-h-[40px] rounded-full border px-5 text-xs font-bold uppercase tracking-wide transition-colors ${
+              activeTab === 'launches'
+                ? 'border-[#FF6548] bg-[#FF6548] text-white'
+                : 'border-[#E5EAF2] bg-white text-[#596579] hover:border-[#FF6548]'
+            }`}
+          >
+            New Launches Feed (All Cities &amp; Dubai)
+          </button>
         </div>
 
         {activeTab === 'updates' && sessionToken && (
           <div className="mt-6">
             <MetaUpdatesAdminPanel sessionToken={sessionToken} />
+          </div>
+        )}
+
+        {activeTab === 'launches' && sessionToken && (
+          <div className="mt-6">
+            <NewLaunchesAdminPanel sessionToken={sessionToken} />
           </div>
         )}
 

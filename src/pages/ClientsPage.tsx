@@ -15,6 +15,7 @@ import {
 } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import TypewriterText from '../components/TypewriterText';
+import CityNewLaunchesSection from '../components/CityNewLaunchesSection';
 import {
   ACTUAL_CLIENTS,
   PORTFOLIO_INDUSTRIES,
@@ -617,6 +618,15 @@ export default function ClientsPage() {
           </div>
         </div>
       </section>
+
+      <CityNewLaunchesSection
+        cityId="all"
+        heading="Live New Launch Announcements Across Indian Cities & Dubai"
+        eyebrow="Auto-Updated Every 6 Hours · Public Press Feed"
+        limit={6}
+        surface="tint"
+        showHubLink
+      />
 
       {/* Bottom CTA Strip */}
       <section className="bg-[#202431] py-16 text-white sm:py-20">

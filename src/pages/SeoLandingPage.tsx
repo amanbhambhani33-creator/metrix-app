@@ -7,6 +7,7 @@ import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
 import ContactForm from '../components/ContactForm';
 import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
+import CityNewLaunchesSection from '../components/CityNewLaunchesSection';
 import type { SeoLandingPageContent } from '../data/seoLandingPages';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
 import { trackConsultationRequest, trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
@@ -581,6 +582,35 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           </div>
         </section>
       )}
+      {(() => {
+        const realEstateFeedMap: Record<string, { cityId?: string; cityIds?: string[]; label: string }> = {
+          '/real-estate-leads': { cityId: 'all', label: 'India & Dubai' },
+          '/real-estate-marketing': { cityId: 'all', label: 'India & Dubai' },
+          '/real-estate-meta-ads': { cityId: 'all', label: 'India & Dubai' },
+          '/delhi-ncr-real-estate-leads': { cityIds: ['delhi', 'gurugram', 'noida'], label: 'Delhi, Gurugram & Noida' },
+          '/mumbai-real-estate-leads': { cityId: 'mumbai', label: 'Mumbai & MMR' },
+          '/bangalore-real-estate-leads': { cityId: 'bengaluru', label: 'Bengaluru' },
+          '/hyderabad-real-estate-leads': { cityId: 'hyderabad', label: 'Hyderabad' },
+          '/pune-real-estate-leads': { cityId: 'pune', label: 'Pune' },
+          '/chennai-real-estate-leads': { cityId: 'chennai', label: 'Chennai' },
+          '/kolkata-real-estate-leads': { cityId: 'kolkata', label: 'Kolkata' },
+          '/ahmedabad-real-estate-leads': { cityId: 'ahmedabad', label: 'Ahmedabad' },
+          '/dubai-real-estate-leads': { cityId: 'dubai', label: 'Dubai & UAE' },
+        };
+        const cfg = realEstateFeedMap[page.path];
+        if (!cfg) return null;
+        return (
+          <CityNewLaunchesSection
+            cityId={cfg.cityId}
+            cityIds={cfg.cityIds}
+            heading={`Live New Launch Announcements — ${cfg.label}`}
+            eyebrow="Auto-Updated Every 6 Hours · Public Press Feed"
+            limit={6}
+            surface="tint"
+            showHubLink
+          />
+        );
+      })()}
       <GrowthIntelligenceStrip
         eyebrow="Growth Intelligence & Playbooks"
         heading={

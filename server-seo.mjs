@@ -122,6 +122,7 @@ const CITY_GEO_SIGNALS = {
   '/digital-marketing-agency-patna': { city: 'Patna', state: 'Bihar', region: 'IN-BR', lat: '25.5941', lng: '85.1376' },
   '/digital-marketing-agency-visakhapatnam': { city: 'Visakhapatnam', state: 'Andhra Pradesh', region: 'IN-AP', lat: '17.6868', lng: '83.2185' },
   '/digital-marketing-agency-kanpur': { city: 'Kanpur', state: 'Uttar Pradesh', region: 'IN-UP', lat: '26.4499', lng: '80.3319' },
+  '/dubai-real-estate-leads': { city: 'Dubai', state: 'Dubai', country: 'United Arab Emirates', region: 'AE-DU', lat: '25.2048', lng: '55.2708' },
 };
 
 const NON_SERVICE_ROUTES = new Set([
@@ -134,6 +135,7 @@ const NON_SERVICE_ROUTES = new Set([
   '/faqs',
   '/meta-ads-glossary-india',
   '/solutions-directory',
+  '/new-launch-projects',
   '/privacy-policy',
   '/terms-and-conditions',
   '/cookie-policy',
@@ -639,11 +641,14 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
   ];
 
   const serviceAreaServed = cityGeo
-    ? [
-        { '@type': 'City', name: cityGeo.city, containedInPlace: { '@type': 'AdministrativeArea', name: cityGeo.state, containedInPlace: { '@type': 'Country', name: 'India' } } },
-        { '@type': 'AdministrativeArea', name: cityGeo.state, containedInPlace: { '@type': 'Country', name: 'India' } },
-        { '@type': 'Country', name: 'India' },
-      ]
+    ? (() => {
+        const countryName = cityGeo.country || 'India';
+        return [
+          { '@type': 'City', name: cityGeo.city, containedInPlace: { '@type': 'AdministrativeArea', name: cityGeo.state, containedInPlace: { '@type': 'Country', name: countryName } } },
+          { '@type': 'AdministrativeArea', name: cityGeo.state, containedInPlace: { '@type': 'Country', name: countryName } },
+          { '@type': 'Country', name: countryName },
+        ];
+      })()
     : defaultAreaServed;
 
   const isInsightsRoute = cleanPath === '/insights' || cleanPath.startsWith('/insights/');
@@ -674,7 +679,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       inLanguage: 'en-IN',
       publisher: { '@id': `${siteBase}/#organization` },
     });
-  } else if (cleanPath === '/solutions-directory') {
+  } else if (cleanPath === '/solutions-directory' || cleanPath === '/new-launch-projects') {
     graphNodes.push({
       '@type': 'CollectionPage',
       '@id': `${canonicalUrl}#collection`,
@@ -789,7 +794,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
       )
       .replace(
         /<meta\s+name="geo\.placename"\s+content="[\s\S]*?"\s*\/>/,
-        `<meta name="geo.placename" content="${escapeHtmlAttr(`${cityGeo.city}, ${cityGeo.state}, India`)}" />`
+        `<meta name="geo.placename" content="${escapeHtmlAttr(`${cityGeo.city}, ${cityGeo.state}, ${cityGeo.country || 'India'}`)}" />`
       )
       .replace(
         /<meta\s+name="geo\.position"\s+content="[\s\S]*?"\s*\/>/,
