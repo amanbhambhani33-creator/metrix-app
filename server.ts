@@ -2,6 +2,7 @@ import express, { Request, Response } from 'express';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
+import zlib from 'zlib';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 import {
@@ -328,6 +329,9 @@ async function startServer() {
       await build({ root: __dirname });
     }
 
+    // Cache index.html in memory to avoid synchronous disk reads on every page request
+    let cachedIndexHtml = fs.existsSync(indexFile) ? fs.readFileSync(indexFile, 'utf8') : '';
+
     app.use(
       '/assets',
       express.static(path.join(distPath, 'assets'), {
@@ -368,20 +372,30 @@ async function startServer() {
       if (maybeServeMarkdown(req, res, routeMeta)) {
         return;
       }
-      if (fs.existsSync(indexFile)) {
+      if (cachedIndexHtml || fs.existsSync(indexFile)) {
+        if (!cachedIndexHtml) {
+          cachedIndexHtml = fs.readFileSync(indexFile, 'utf8');
+        }
         const siteBase = getSiteBase(req);
         res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
         res.setHeader('Pragma', 'no-cache');
         res.setHeader('Expires', '0');
-        const rawHtml = fs.readFileSync(indexFile, 'utf8');
         const { html: seoHtml, isKnownRoute, isNoindex } = injectRouteSeo(
-          rawHtml,
+          cachedIndexHtml,
           req.path,
           routeMeta,
           siteBase
         );
         setSeoHtmlHeaders(res, isKnownRoute, siteBase, isNoindex);
-        res.status(isKnownRoute ? 200 : 404).type('html').send(seoHtml);
+        const acceptEncoding = String(req.headers['accept-encoding'] || '');
+        if (acceptEncoding.includes('gzip') && !res.getHeader('Content-Encoding')) {
+          const compressed = zlib.gzipSync(Buffer.from(seoHtml, 'utf8'));
+          res.setHeader('Content-Encoding', 'gzip');
+          res.setHeader('Vary', 'Accept-Encoding');
+          res.status(isKnownRoute ? 200 : 404).type('html').send(compressed);
+        } else {
+          res.status(isKnownRoute ? 200 : 404).type('html').send(seoHtml);
+        }
       } else {
         res.status(500).send('Application build not found.');
       }

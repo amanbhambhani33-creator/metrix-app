@@ -498,15 +498,14 @@ export default function HomePage() {
         });
       }
 
-      // 2. Smooth staggered card entrance
+      // 2. Subtle entrance motion without hiding the hero LCP image at opacity: 0
       gsap.fromTo(
         '.hero-photo-card',
-        { opacity: 0, y: 18 },
+        { y: 10 },
         {
-          opacity: 1,
           y: 0,
-          duration: 0.65,
-          stagger: 0.1,
+          duration: 0.45,
+          stagger: 0.06,
           ease: 'power3.out',
           clearProps: 'transform',
         }
@@ -857,7 +856,7 @@ export default function HomePage() {
                 {/* Layered Photographic Composition with Lead Notification Pop-ups */}
                 <div ref={heroParallaxRef} className="relative z-10">
                   <div className="grid grid-cols-12 gap-2.5 sm:gap-3.5">
-                    {HERO_COLLAGE_CARDS.map((card) => (
+                    {HERO_COLLAGE_CARDS.map((card, idx) => (
                       <div
                         key={card.id}
                         className={`hero-photo-card relative overflow-hidden rounded-2xl border-2 border-white bg-white shadow-xl shadow-[#101D35]/12 ${card.colClass}`}
@@ -868,6 +867,12 @@ export default function HomePage() {
                           aspectClass={card.aspectClass}
                           className="rounded-none border-0"
                           priority
+                          fetchHigh={idx === 0}
+                          sizes={
+                            card.colClass.includes('sm:col-span-7')
+                              ? '(max-width: 640px) 95vw, 340px'
+                              : '(max-width: 640px) 48vw, 240px'
+                          }
                         />
                         <div
                           aria-hidden="true"
@@ -982,7 +987,11 @@ export default function HomePage() {
               >
                 <picture>
                   {ind.image.endsWith('.jpg') && (
-                    <source srcSet={ind.image.replace(/\.jpg$/, '.webp')} type="image/webp" />
+                    <source
+                      srcSet={`${ind.image.replace(/\.jpg$/, '-640.webp')} 640w, ${ind.image.replace(/\.jpg$/, '.webp')} 1200w`}
+                      sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px"
+                      type="image/webp"
+                    />
                   )}
                   <img
                     src={ind.image}

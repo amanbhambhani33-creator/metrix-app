@@ -3,9 +3,6 @@ import { BrowserRouter, Routes, Route, useLocation, Navigate } from 'react-route
 import { MotionConfig } from 'motion/react';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
-import GrowthSpotlightDrawer from './components/insights/GrowthSpotlightDrawer';
-import FloatingSearchButton from './components/FloatingSearchButton';
-import EnquiryPopupModal from './components/EnquiryPopupModal';
 import HomePage from './pages/HomePage';
 import {
   captureAttributionContext,
@@ -86,6 +83,11 @@ const MetaAdsGlossaryPage = lazyWithRetry(() => import('./pages/MetaAdsGlossaryP
 const SolutionsDirectoryPage = lazyWithRetry(() => import('./pages/SolutionsDirectoryPage'));
 const NewLaunchProjectsPage = lazyWithRetry(() => import('./pages/NewLaunchProjectsPage'));
 const NotFoundPage = lazyWithRetry(() => import('./pages/NotFoundPage'));
+const GrowthSpotlightDrawer = lazyWithRetry(
+  () => import('./components/insights/GrowthSpotlightDrawer')
+);
+const FloatingSearchButton = lazyWithRetry(() => import('./components/FloatingSearchButton'));
+const EnquiryPopupModal = lazyWithRetry(() => import('./components/EnquiryPopupModal'));
 
 function RouteLoadingShell() {
   return (
@@ -212,9 +214,11 @@ export default function App() {
             </Suspense>
           </main>
           <Footer />
-          <GrowthSpotlightDrawer />
-          <FloatingSearchButton />
-          <EnquiryPopupModal />
+          <Suspense fallback={null}>
+            <GrowthSpotlightDrawer />
+            <FloatingSearchButton />
+            <EnquiryPopupModal />
+          </Suspense>
         </div>
       </BrowserRouter>
     </MotionConfig>

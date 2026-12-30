@@ -390,6 +390,111 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
         </div>
       </RevealSection>
 
+      {/* Structured 3-Link Internal Architecture: Parent Service, Guide & Proof */}
+      {(() => {
+        const isRealEstate = page.formDefaultService === 'Real Estate Marketing';
+        const isEvents =
+          page.formDefaultService === 'Event & Wedding Marketing' ||
+          page.formDefaultService === 'Wedding Singer & Event Artist Marketing' ||
+          page.formDefaultService === 'Event & Birthday Party Marketing' ||
+          page.formDefaultService === 'Corporate Event & Party Lead Generation';
+        const isD2C =
+          page.formDefaultService === 'D2C & E-commerce Growth' ||
+          page.formDefaultService === 'Product Launch Campaigns';
+
+        const parentService = isRealEstate
+          ? {
+              label: 'Meta Ads management for real estate developers & brokers',
+              path: '/services/real-estate-marketing',
+              detail: 'Site-visit funnels, buyer screening, and micro-market campaign setup.',
+            }
+          : isEvents
+            ? {
+                label: 'Event & wedding marketing services across India',
+                path: '/services/wedding-lead-generation',
+                detail: 'Qualified date-check enquiries for venues, planners, and artists.',
+              }
+            : isD2C
+              ? {
+                  label: 'D2C & e-commerce Meta Ads growth services',
+                  path: '/services/d2c-ecommerce',
+                  detail: 'Creative hook testing, Advantage+ catalogs, and storefront conversion.',
+                }
+              : {
+                  label: 'Meta Ads & lead generation services across India',
+                  path: '/services/meta-ads',
+                  detail: 'Full-funnel Facebook & Instagram ads, tracking, and CRM qualification.',
+                };
+
+        const guideLink = isRealEstate
+          ? {
+              label: 'Read the real estate lead-quality & site-visit guide',
+              path: '/insights/industry-growth-playbooks/real-estate',
+              detail: 'How to filter window shoppers and track verified property visits.',
+            }
+          : isEvents
+            ? {
+                label: 'Read the events & hospitality growth playbook',
+                path: '/insights/industry-growth-playbooks/events-hospitality',
+                detail: 'Seasonal pacing, guest-count screening, and fast WhatsApp handoff.',
+              }
+            : {
+                label: 'Read the Meta Ads lead-quality & agency selection test',
+                path: '/insights/agency-selection-test',
+                detail: '8 practical checks covering Pixel/CAPI tracking, pricing, and lead ownership.',
+              };
+
+        const proofLink = {
+          label: 'Review selected work & client industries showcase',
+          path: isRealEstate ? '/clients' : '/work',
+          detail: isRealEstate
+            ? 'Brand partnerships, real estate market coverage, and active launch tracking.'
+            : 'Campaign objectives, execution scope, and sector-by-sector deliverables.',
+        };
+
+        const trio = [
+          { tag: 'Parent Service', ...parentService },
+          { tag: 'Relevant Guide', ...guideLink },
+          { tag: 'Proof & Work', ...proofLink },
+        ];
+
+        return (
+          <section
+            aria-label="Related service, guide, and proof links"
+            className="border-t border-[#E5EAF2] bg-white pt-10 pb-2 sm:pt-12"
+          >
+            <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
+              <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+                {trio.map((item) => (
+                  <Link
+                    key={item.tag}
+                    to={item.path}
+                    className="group flex flex-col justify-between rounded-2xl border border-[#E5EAF2] bg-[#F5F8FC] p-5 transition-colors hover:border-[#1838E8] hover:bg-white"
+                  >
+                    <div>
+                      <p className="text-[11px] font-bold uppercase tracking-[0.14em] text-[#1838E8]">
+                        {item.tag}
+                      </p>
+                      <p className="mt-2 font-heading text-base font-extrabold leading-snug text-[#202431] group-hover:text-[#1838E8]">
+                        {item.label}
+                      </p>
+                      <p className="mt-1.5 text-xs leading-relaxed text-[#596579]">{item.detail}</p>
+                    </div>
+                    <span className="mt-4 inline-flex items-center gap-1.5 text-xs font-bold text-[#1838E8]">
+                      <span>Open page</span>
+                      <ArrowRight
+                        className="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5"
+                        aria-hidden="true"
+                      />
+                    </span>
+                  </Link>
+                ))}
+              </div>
+            </div>
+          </section>
+        );
+      })()}
+
       {/* Conversion Form */}
       <RevealSection id="consultation-form" className="bg-white py-16 sm:py-20">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">

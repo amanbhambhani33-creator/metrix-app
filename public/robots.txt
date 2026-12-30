@@ -1,5 +1,5 @@
 User-agent: *
-Content-Signal: search=yes, ai-input=yes, ai-train=no
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /api/
 Disallow: /seo-dashboard
@@ -35,26 +35,34 @@ Allow: /
 Disallow: /api/
 Disallow: /seo-dashboard
 
-# OpenAI model training crawler (managed independently from OAI-SearchBot)
+# OpenAI crawler (ChatGPT & GPTBot)
 User-agent: GPTBot
-Disallow: /
+Allow: /
+Disallow: /api/
+Disallow: /seo-dashboard
 
-# Google Gemini/Vertex training crawler (separate from Googlebot Search & AI Overviews)
+# Google Gemini/Vertex crawler
 User-agent: Google-Extended
-Disallow: /
+Allow: /
+Disallow: /api/
+Disallow: /seo-dashboard
 
 User-agent: PerplexityBot
 Allow: /
 Disallow: /api/
 Disallow: /seo-dashboard
 
-# Anthropic training crawler (separate from user-initiated search)
+# Anthropic crawler (Claude)
 User-agent: ClaudeBot
-Disallow: /
+Allow: /
+Disallow: /api/
+Disallow: /seo-dashboard
 
-# Apple AI training crawler (separate from Applebot Search)
+# Apple AI crawler
 User-agent: Applebot-Extended
-Disallow: /
+Allow: /
+Disallow: /api/
+Disallow: /seo-dashboard
 
 User-agent: LinkedInBot
 Allow: /

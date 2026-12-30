@@ -7,6 +7,8 @@ interface MediaFrameProps {
   aspectClass?: string;
   className?: string;
   priority?: boolean;
+  fetchHigh?: boolean;
+  sizes?: string;
   fallbackLabel?: string;
 }
 
@@ -25,10 +27,14 @@ export default function MediaFrame({
   aspectClass = 'aspect-[4/3]',
   className = '',
   priority = false,
+  fetchHigh,
+  sizes = '(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 600px',
   fallbackLabel,
 }: MediaFrameProps) {
   const [failed, setFailed] = useState(false);
   const dims = INTRINSIC_DIMENSIONS[src];
+  const isHighPriority = fetchHigh ?? priority;
+  const webpBase = dims && src.endsWith('.jpg') ? src.replace(/\.jpg$/, '') : null;
 
   return (
     <div
@@ -36,8 +42,12 @@ export default function MediaFrame({
     >
       {!failed ? (
         <picture>
-          {dims && src.endsWith('.jpg') && (
-            <source srcSet={src.replace(/\.jpg$/, '.webp')} type="image/webp" />
+          {webpBase && (
+            <source
+              srcSet={`${webpBase}-640.webp 640w, ${webpBase}.webp 1200w`}
+              sizes={sizes}
+              type="image/webp"
+            />
           )}
           <img
             src={src}
@@ -46,8 +56,8 @@ export default function MediaFrame({
             height={dims?.height}
             referrerPolicy="no-referrer"
             loading={priority ? 'eager' : 'lazy'}
-            decoding={priority ? 'sync' : 'async'}
-            fetchPriority={priority ? 'high' : undefined}
+            decoding={isHighPriority ? 'sync' : 'async'}
+            fetchPriority={isHighPriority ? 'high' : undefined}
             onError={() => setFailed(true)}
             className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.03]"
           />
