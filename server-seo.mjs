@@ -891,7 +891,7 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     richBodyHtml = `<p>${safeDesc}</p><p>Supreme Metrix — Turn Clicks Into Customers. We Know Your Customer. Process-backed Meta Ads, Conversion API tracking, landing pages, and CRM sales follow-up across India (+91 9667173693).</p>`;
   }
 
-  const ssrBodyHtml = `<div id="root"><main style="max-width:960px;margin:0 auto;padding:24px;font-family:Inter,system-ui,sans-serif;color:#101D35;"><nav aria-label="Breadcrumb">${ssrBreadcrumbs}</nav><h1>${escapeHtmlAttr(ssrHeading)}</h1>${richBodyHtml}<nav aria-label="Related Pages">${ssrLinks}</nav></main></div>`;
+  const ssrBodyHtml = `<div id="root"><noscript><main style="max-width:960px;margin:0 auto;padding:24px;font-family:Inter,system-ui,sans-serif;color:#101D35;"><nav aria-label="Breadcrumb">${ssrBreadcrumbs}</nav><h1>${escapeHtmlAttr(ssrHeading)}</h1>${richBodyHtml}<nav aria-label="Related Pages">${ssrLinks}</nav></main></noscript></div>`;
 
   enriched = enriched.replace('<div id="root"></div>', ssrBodyHtml);
   enriched = enriched.replace('</head>', `    ${extraHeadTags}\n  </head>`);
