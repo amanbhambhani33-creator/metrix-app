@@ -1,4 +1,4 @@
-import { useState, useEffect, useRef } from 'react';
+import { Suspense, lazy, useState, useEffect, useRef } from 'react';
 import { Link } from 'react-router-dom';
 import { motion, AnimatePresence } from 'motion/react';
 import gsap from 'gsap';
@@ -19,6 +19,8 @@ import MediaFrame from '../components/MediaFrame';
 import RevealSection from '../components/RevealSection';
 import TypewriterText from '../components/TypewriterText';
 import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceStrip';
+
+const YouTubeVideosSection = lazy(() => import('../components/YouTubeVideosSection'));
 import {
   IMAGES,
   SELECTED_WORK,
@@ -2122,6 +2124,10 @@ export default function HomePage() {
         </div>
       </RevealSection>
 
+      <Suspense fallback={null}>
+        <YouTubeVideosSection />
+      </Suspense>
+
       <GrowthIntelligenceStrip
         eyebrow="Growth Intelligence"
         heading="Beyond Ads. Beyond Clicks. Beyond Marketing Myths."
@@ -2135,7 +2141,7 @@ export default function HomePage() {
         ctaLabel="Explore Growth Intelligence"
         ctaPath="/insights"
         secondaryLink={{ label: 'Open Growth Tools', path: '/insights/tools' }}
-        surface="tint"
+        surface="white"
       />
     </>
   );

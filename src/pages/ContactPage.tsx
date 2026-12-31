@@ -1,12 +1,15 @@
-import { MessageCircle, Check, Clock, ShieldCheck, Phone, Instagram } from 'lucide-react';
+import { MessageCircle, Check, Clock, ShieldCheck, Phone, Instagram, Mail, Youtube } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
 import ContactForm from '../components/ContactForm';
 import TypewriterText from '../components/TypewriterText';
 import {
+  CONTACT_EMAIL,
   INSTAGRAM_HANDLE,
   INSTAGRAM_URL,
   SITE_URL,
   WHATSAPP_NUMBER_DISPLAY,
+  YOUTUBE_HANDLE,
+  YOUTUBE_URL,
   buildWhatsAppUrl,
 } from '../data/siteData';
 import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
@@ -89,6 +92,13 @@ export default function ContactPage() {
                   </a>
                 </div>
                 <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  className="mt-2.5 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-xs font-bold tracking-wide text-white transition-colors hover:bg-white/20"
+                >
+                  <Mail className="h-4 w-4 shrink-0" aria-hidden="true" />
+                  <span className="truncate">{CONTACT_EMAIL}</span>
+                </a>
+                <a
                   href={INSTAGRAM_URL}
                   target="_blank"
                   rel="noopener noreferrer"
@@ -96,6 +106,15 @@ export default function ContactPage() {
                 >
                   <Instagram className="h-4 w-4" aria-hidden="true" />
                   <span>Follow on Instagram ({INSTAGRAM_HANDLE})</span>
+                </a>
+                <a
+                  href={YOUTUBE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-2.5 inline-flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full border border-white/30 bg-white/10 px-5 py-2.5 text-xs font-bold uppercase tracking-wide text-white transition-colors hover:border-[#DC2626] hover:bg-[#DC2626]"
+                >
+                  <Youtube className="h-4 w-4" aria-hidden="true" />
+                  <span>Watch on YouTube ({YOUTUBE_HANDLE})</span>
                 </a>
               </div>
 

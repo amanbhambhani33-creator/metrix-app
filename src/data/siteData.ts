@@ -4,6 +4,10 @@ export const WHATSAPP_NUMBER_RAW = '919667173693';
 export const WHATSAPP_BASE_URL = `https://wa.me/${WHATSAPP_NUMBER_RAW}`;
 export const INSTAGRAM_URL = 'https://www.instagram.com/suprememetrix/';
 export const INSTAGRAM_HANDLE = '@suprememetrix';
+export const YOUTUBE_URL = 'https://www.youtube.com/@suprememetrix';
+export const YOUTUBE_HANDLE = '@suprememetrix';
+export const YOUTUBE_CHANNEL_ID = 'UCJXsmcBnmzgo2TFO2RXetBg';
+export const CONTACT_EMAIL = 'info.suprememetrix@gmail.com';
 
 export function buildWhatsAppUrl(text?: string): string {
   if (!text) {

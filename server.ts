@@ -13,6 +13,7 @@ import {
   setSeoHtmlHeaders,
 } from './server-seo.mjs';
 import { recordEnquiry } from './server-enquiries.mjs';
+import { attachYoutubeVideosApi } from './server-youtube.mjs';
 
 dotenv.config();
 
@@ -106,6 +107,8 @@ async function startServer() {
   app.get('/api/health', (_req: Request, res: Response) => {
     res.json({ ok: true });
   });
+
+  attachYoutubeVideosApi(app, __dirname);
 
   app.post('/api/contact', (req: Request, res: Response) => {
     const body = req.body as Record<string, unknown> | null;

@@ -1,11 +1,13 @@
 import { Link } from 'react-router-dom';
-import { MessageCircle, ArrowUpRight, Phone, Instagram } from 'lucide-react';
+import { MessageCircle, ArrowUpRight, Phone, Instagram, Youtube, Mail } from 'lucide-react';
 import {
+  CONTACT_EMAIL,
   FOOTER_GROUPS,
   INDIAN_CITIES,
   INSTAGRAM_URL,
   TIER_2_CITIES,
   WHATSAPP_NUMBER_DISPLAY,
+  YOUTUBE_URL,
   buildWhatsAppUrl,
 } from '../data/siteData';
 import { trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
@@ -56,6 +58,16 @@ export default function Footer() {
             >
               <Instagram className="h-4 w-4" aria-hidden="true" />
               <span>Instagram</span>
+            </a>
+            <a
+              href={YOUTUBE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch Supreme Metrix on YouTube"
+              className="inline-flex min-h-[48px] w-full sm:w-auto items-center justify-center gap-2 rounded-full border border-white/25 bg-white/5 px-5 py-3 text-sm font-semibold text-white transition-colors hover:border-[#DC2626] hover:bg-[#DC2626] whitespace-nowrap"
+            >
+              <Youtube className="h-4 w-4" aria-hidden="true" />
+              <span>YouTube</span>
             </a>
             <Link
               to="/contact"
@@ -174,6 +186,13 @@ export default function Footer() {
             </Link>
           </div>
           <div className="flex flex-wrap items-center gap-x-5 gap-y-2">
+            <a
+              href={`mailto:${CONTACT_EMAIL}`}
+              className="inline-flex items-center gap-1.5 text-white/90 hover:text-[#A5E65A] hover:underline"
+            >
+              <Mail className="h-3.5 w-3.5 text-[#A5E65A]" aria-hidden="true" />
+              <span>{CONTACT_EMAIL}</span>
+            </a>
             <a
               href="tel:+919667173693"
               onClick={() => trackPhoneClick('footer')}

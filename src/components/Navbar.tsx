@@ -1,8 +1,14 @@
 import { useState, useEffect, useRef } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { motion, useScroll, useSpring } from 'motion/react';
-import { Menu, X, ChevronDown, ArrowRight, MessageCircle, Zap } from 'lucide-react';
-import { HEADER_NAV_LINKS, buildWhatsAppUrl, WHATSAPP_NUMBER_DISPLAY } from '../data/siteData';
+import { Menu, X, ChevronDown, ArrowRight, MessageCircle, Zap, Youtube, Mail } from 'lucide-react';
+import {
+  CONTACT_EMAIL,
+  HEADER_NAV_LINKS,
+  WHATSAPP_NUMBER_DISPLAY,
+  YOUTUBE_URL,
+  buildWhatsAppUrl,
+} from '../data/siteData';
 import { SERVICE_LIST } from '../data/servicePages';
 import BrandLogo from './BrandLogo';
 
@@ -210,7 +216,17 @@ export default function Navbar() {
           </nav>
 
           {/* Zone 3: Crisp Editorial Action Button & Mobile Hamburger Toggle */}
-          <div className="flex items-center gap-2.5 sm:gap-3 shrink-0">
+          <div className="flex items-center gap-2 sm:gap-2.5 shrink-0">
+            <a
+              href={YOUTUBE_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label="Watch Supreme Metrix on YouTube"
+              title="Watch Supreme Metrix on YouTube"
+              className="hidden sm:inline-flex h-[42px] w-[42px] items-center justify-center rounded-full border border-[#E5EAF2] bg-white text-[#DC2626] transition-colors duration-150 hover:border-[#DC2626] hover:bg-[#DC2626] hover:text-white shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#DC2626]"
+            >
+              <Youtube className="h-4.5 w-4.5" aria-hidden="true" />
+            </a>
             <Link
               to="/contact"
               className="hidden sm:inline-flex min-h-[42px] items-center justify-center gap-2 rounded-full border border-[#202431] bg-white px-5 py-2 text-[13px] font-semibold uppercase tracking-wide text-[#202431] transition-colors duration-150 hover:border-[#1838E8] hover:bg-[#1838E8] hover:text-white whitespace-nowrap shrink-0 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1838E8]"
@@ -312,6 +328,24 @@ export default function Navbar() {
                 >
                   <MessageCircle className="h-4 w-4 text-[#1838E8]" aria-hidden="true" />
                   <span>WhatsApp {WHATSAPP_NUMBER_DISPLAY}</span>
+                </a>
+                <a
+                  href={YOUTUBE_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileOpen(false)}
+                  className="flex min-h-[46px] w-full items-center justify-center gap-2 rounded-full border border-[#DC2626]/25 bg-[#DC2626]/5 px-5 py-2.5 text-sm font-bold text-[#DC2626] transition-colors hover:bg-[#DC2626] hover:text-white"
+                >
+                  <Youtube className="h-4 w-4" aria-hidden="true" />
+                  <span>Watch on YouTube</span>
+                </a>
+                <a
+                  href={`mailto:${CONTACT_EMAIL}`}
+                  onClick={() => setMobileOpen(false)}
+                  className="flex min-h-[44px] w-full items-center justify-center gap-2 rounded-full border border-[#E5EAF2] bg-white px-4 py-2 text-xs font-semibold text-[#202431] transition-colors hover:border-[#1838E8] hover:text-[#1838E8]"
+                >
+                  <Mail className="h-3.5 w-3.5 text-[#1838E8]" aria-hidden="true" />
+                  <span className="truncate">{CONTACT_EMAIL}</span>
                 </a>
               </div>
 
