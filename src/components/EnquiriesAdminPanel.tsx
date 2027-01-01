@@ -1,4 +1,4 @@
-import { useCallback, useEffect, useMemo, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
   Inbox,
   MessageCircle,
@@ -57,6 +57,11 @@ export default function EnquiriesAdminPanel({ sessionToken, onCountsChange }: En
   const [draftNotes, setDraftNotes] = useState<Record<string, string>>({});
   const [busyId, setBusyId] = useState<string | null>(null);
 
+  const onCountsChangeRef = useRef(onCountsChange);
+  useEffect(() => {
+    onCountsChangeRef.current = onCountsChange;
+  }, [onCountsChange]);
+
   const loadEnquiries = useCallback(async (silent = false) => {
     if (!silent) setLoading(true);
     setError(null);
@@ -74,7 +79,7 @@ export default function EnquiriesAdminPanel({ sessionToken, onCountsChange }: En
       setItems(list);
       if (data.counts) {
         setCounts(data.counts);
-        onCountsChange?.({ all: data.counts.all ?? list.length, new: data.counts.new ?? 0 });
+        onCountsChangeRef.current?.({ all: data.counts.all ?? list.length, new: data.counts.new ?? 0 });
       }
       setDraftNotes((prev) => {
         const notesMap: Record<string, string> = {};
@@ -88,7 +93,7 @@ export default function EnquiriesAdminPanel({ sessionToken, onCountsChange }: En
     } finally {
       if (!silent) setLoading(false);
     }
-  }, [sessionToken, onCountsChange]);
+  }, [sessionToken]);
 
   useEffect(() => {
     void loadEnquiries(false);

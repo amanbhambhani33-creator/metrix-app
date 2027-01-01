@@ -143,6 +143,12 @@ export default function SeoHealthDashboardPage() {
     loadAuthStatus();
   }, [loadAuthStatus]);
 
+  const handleEnquiryCountsChange = useCallback((next: { all: number; new: number }) => {
+    setEnquiryCounts((prev) =>
+      prev && prev.all === next.all && prev.new === next.new ? prev : next
+    );
+  }, []);
+
   useEffect(() => {
     if (!sessionToken) {
       setEnquiryCounts(null);
@@ -156,13 +162,13 @@ export default function SeoHealthDashboardPage() {
       .then((res) => (res.ok ? res.json() : null))
       .then((data) => {
         if (!active || !data?.ok || !data.counts) return;
-        setEnquiryCounts({ all: data.counts.all ?? 0, new: data.counts.new ?? 0 });
+        handleEnquiryCountsChange({ all: data.counts.all ?? 0, new: data.counts.new ?? 0 });
       })
       .catch(() => {});
     return () => {
       active = false;
     };
-  }, [sessionToken]);
+  }, [sessionToken, handleEnquiryCountsChange]);
 
   const fetchReport = useCallback(async (token: string) => {
     setReportLoading(true);
@@ -522,7 +528,7 @@ export default function SeoHealthDashboardPage() {
           <div className="mt-6">
             <EnquiriesAdminPanel
               sessionToken={sessionToken}
-              onCountsChange={(next) => setEnquiryCounts(next)}
+              onCountsChange={handleEnquiryCountsChange}
             />
           </div>
         )}
