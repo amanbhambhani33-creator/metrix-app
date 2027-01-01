@@ -30,6 +30,7 @@ interface EnquiryRecord {
 
 interface EnquiriesAdminPanelProps {
   sessionToken: string;
+  onCountsChange?: (counts: { all: number; new: number }) => void;
 }
 
 const STATUS_STYLE: Record<EnquiryStatus, string> = {
@@ -45,7 +46,7 @@ function sanitizeDigits(raw: string): string {
   return digits;
 }
 
-export default function EnquiriesAdminPanel({ sessionToken }: EnquiriesAdminPanelProps) {
+export default function EnquiriesAdminPanel({ sessionToken, onCountsChange }: EnquiriesAdminPanelProps) {
   const [items, setItems] = useState<EnquiryRecord[]>([]);
   const [counts, setCounts] = useState({ all: 0, new: 0, contacted: 0, qualified: 0, archived: 0 });
   const [filterStatus, setFilterStatus] = useState<'all' | EnquiryStatus>('all');
@@ -56,30 +57,59 @@ export default function EnquiriesAdminPanel({ sessionToken }: EnquiriesAdminPane
   const [draftNotes, setDraftNotes] = useState<Record<string, string>>({});
   const [busyId, setBusyId] = useState<string | null>(null);
 
-  const loadEnquiries = useCallback(async () => {
-    setLoading(true);
+  const loadEnquiries = useCallback(async (silent = false) => {
+    if (!silent) setLoading(true);
     setError(null);
     try {
       const res = await fetch('/api/seo-admin/enquiries', {
+        cache: 'no-store',
         headers: { Authorization: `Bearer ${sessionToken}` },
       });
-      const data = await res.json();
-      if (!data?.ok) throw new Error(data?.error || 'Could not load enquiries.');
+      if (res.status === 401) {
+        throw new Error('Your admin session expired. Please sign in again to view enquiries.');
+      }
+      const data = await res.json().catch(() => null);
+      if (!res.ok || !data?.ok) throw new Error(data?.error || 'Could not load enquiries.');
       const list: EnquiryRecord[] = Array.isArray(data.items) ? data.items : [];
       setItems(list);
-      if (data.counts) setCounts(data.counts);
-      const notesMap: Record<string, string> = {};
-      for (const it of list) notesMap[it.id] = it.note || '';
-      setDraftNotes(notesMap);
+      if (data.counts) {
+        setCounts(data.counts);
+        onCountsChange?.({ all: data.counts.all ?? list.length, new: data.counts.new ?? 0 });
+      }
+      setDraftNotes((prev) => {
+        const notesMap: Record<string, string> = {};
+        for (const it of list) {
+          notesMap[it.id] = silent && prev[it.id] !== undefined ? prev[it.id] : it.note || '';
+        }
+        return notesMap;
+      });
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Could not load enquiries.');
     } finally {
-      setLoading(false);
+      if (!silent) setLoading(false);
     }
-  }, [sessionToken]);
+  }, [sessionToken, onCountsChange]);
 
   useEffect(() => {
-    void loadEnquiries();
+    void loadEnquiries(false);
+    const intervalId = window.setInterval(() => {
+      void loadEnquiries(true);
+    }, 30_000);
+    const onFocus = () => {
+      void loadEnquiries(true);
+    };
+    const onVisibility = () => {
+      if (document.visibilityState === 'visible') {
+        void loadEnquiries(true);
+      }
+    };
+    window.addEventListener('focus', onFocus);
+    document.addEventListener('visibilitychange', onVisibility);
+    return () => {
+      window.clearInterval(intervalId);
+      window.removeEventListener('focus', onFocus);
+      document.removeEventListener('visibilitychange', onVisibility);
+    };
   }, [loadEnquiries]);
 
   const filteredItems = useMemo(() => {

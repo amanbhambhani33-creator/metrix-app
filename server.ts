@@ -196,8 +196,8 @@ async function startServer() {
         utmSource,
         eventId,
       });
-    } catch {
-      // Never block user confirmation if disk persistence encounters a transient error
+    } catch (err) {
+      console.error('[enquiries] Failed to persist enquiry:', err instanceof Error ? err.message : err);
     }
 
     const whatsappSummary = encodeURIComponent(

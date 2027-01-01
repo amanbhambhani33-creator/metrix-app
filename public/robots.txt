@@ -102,5 +102,6 @@ Disallow: /seo-dashboard
 Sitemap: https://suprememetrix.com/sitemap.xml
 # AI Knowledge Summary: https://suprememetrix.com/llms.txt
 # AI Full Knowledge Dossier: https://suprememetrix.com/llms-full.txt
+# AI Entity Catalog: https://suprememetrix.com/.well-known/ai-catalog.json
 # RSS Guide Feed: https://suprememetrix.com/feed.xml
 # MCP Server Card: https://suprememetrix.com/.well-known/mcp/server-card.json

@@ -103,6 +103,7 @@ contentMap['/'] = {
     { href: '/meta-ads-glossary-india', label: 'Meta Ads Glossary India' },
     { href: '/solutions-directory', label: 'Solutions & Search Topics Directory' },
     { href: '/new-launch-projects', label: 'New Launch Projects (India & Dubai)' },
+    { href: '/digital-marketing-agency-dubai', label: 'Digital Marketing Agency Dubai' },
     { href: '/dubai-real-estate-leads', label: 'Dubai Real Estate Leads' },
     { href: '/questions', label: 'Marketing Questions Answered' },
     { href: '/meta-ads-updates', label: 'Meta Ads Updates & Intelligence' },

@@ -1,4 +1,4 @@
-import { useMemo, useState } from 'react';
+import { lazy, Suspense, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronDown, MessageCircle, Search, X } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
@@ -6,6 +6,8 @@ import TypewriterText from '../components/TypewriterText';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
 
 import { HUB_QUESTIONS, QUESTION_CATEGORIES, type QuestionCategory } from '../data/questionsData';
+
+const YouTubeVideosSection = lazy(() => import('../components/YouTubeVideosSection'));
 
 export default function QuestionsHubPage() {
   const [selectedCategory, setSelectedCategory] = useState<QuestionCategory>('All Categories');
@@ -289,6 +291,19 @@ export default function QuestionsHubPage() {
           </div>
         </div>
       </section>
+
+      <Suspense fallback={null}>
+        <YouTubeVideosSection
+          topic={
+            selectedCategory === 'All Categories'
+              ? searchQuery || 'Meta Ads Lead Generation'
+              : `${selectedCategory} ${searchQuery}`
+          }
+          limit={3}
+          compact
+          surface="tint"
+        />
+      </Suspense>
     </>
   );
 }

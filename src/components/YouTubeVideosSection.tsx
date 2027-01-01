@@ -1,41 +1,26 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { ExternalLink, Play, Youtube } from 'lucide-react';
 import { YOUTUBE_HANDLE, YOUTUBE_URL } from '../data/siteData';
+import {
+  FALLBACK_YOUTUBE_VIDEOS,
+  fetchLatestYouTubeVideos,
+  rankVideosByTopic,
+  type YouTubeVideoItem,
+} from '../utils/youtubeTopicMatch';
 
-export interface YouTubeVideoItem {
-  id: string;
-  title: string;
-  description: string;
-  url: string;
-  thumbnailUrl: string;
-  publishedAt: string;
-  isShort: boolean;
+export type { YouTubeVideoItem };
+
+export interface YouTubeVideosSectionProps {
+  topic?: string;
+  keywords?: string[];
+  limit?: number;
+  compact?: boolean;
+  surface?: 'white' | 'tint';
+  headingOverride?: string;
+  descriptionOverride?: string;
 }
 
-const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
-
-const FALLBACK_VIDEOS: YouTubeVideoItem[] = [
-  {
-    id: 'XhmGRgf2tWo',
-    title: 'Your Competitors Are Getting Your Customers. What About You? | Meta Ads Decoded',
-    description:
-      'Why customers choose your competitors—and how strategic Meta Ads and creatives help your business get discovered and drive action.',
-    url: 'https://www.youtube.com/shorts/XhmGRgf2tWo',
-    thumbnailUrl: 'https://i1.ytimg.com/vi/XhmGRgf2tWo/hqdefault.jpg',
-    publishedAt: '2026-12-31T11:09:49+00:00',
-    isShort: true,
-  },
-  {
-    id: '-iKJVfeXeGo',
-    title: 'Running Meta Ads But Still Not Getting Results? | Meta Ads Decoded',
-    description:
-      'Getting leads is one thing—turning those leads into paying customers is what matters. Learn how audience clarity and creative strategy change results.',
-    url: 'https://www.youtube.com/shorts/-iKJVfeXeGo',
-    thumbnailUrl: 'https://i2.ytimg.com/vi/-iKJVfeXeGo/hqdefault.jpg',
-    publishedAt: '2026-12-31T11:05:46+00:00',
-    isShort: true,
-  },
-];
+const CLIENT_REFRESH_INTERVAL_MS = 10 * 60 * 1000;
 
 function formatDate(iso: string): string {
   const ts = Date.parse(iso);
@@ -47,48 +32,109 @@ function formatDate(iso: string): string {
   });
 }
 
-export default function YouTubeVideosSection() {
-  const [videos, setVideos] = useState<YouTubeVideoItem[]>(FALLBACK_VIDEOS);
+export default function YouTubeVideosSection({
+  topic,
+  keywords,
+  limit,
+  compact = false,
+  surface = 'tint',
+  headingOverride,
+  descriptionOverride,
+}: YouTubeVideosSectionProps = {}) {
+  const [videos, setVideos] = useState<YouTubeVideoItem[]>(FALLBACK_YOUTUBE_VIDEOS);
   const [activeVideoId, setActiveVideoId] = useState<string | null>(null);
 
   useEffect(() => {
     let active = true;
-    fetch('/api/youtube-videos')
-      .then((res) => (res.ok ? res.json() : null))
-      .then((data: { ok?: boolean; videos?: YouTubeVideoItem[] } | null) => {
-        if (!active || !data?.ok || !Array.isArray(data.videos)) return;
-        const safe = data.videos.filter((v) => v && VIDEO_ID_RE.test(v.id));
-        if (safe.length > 0) {
-          setVideos(safe);
+
+    const loadVideos = (force = false) => {
+      void fetchLatestYouTubeVideos(force).then((items) => {
+        if (active && items.length > 0) {
+          setVideos(items);
         }
-      })
-      .catch(() => {
-        // Keep verified fallback videos silently
       });
+    };
+
+    loadVideos(false);
+
+    const intervalId = window.setInterval(() => loadVideos(true), CLIENT_REFRESH_INTERVAL_MS);
+    const onFocus = () => {
+      loadVideos(true);
+    };
+    const onVisibilityChange = () => {
+      if (document.visibilityState === 'visible') {
+        loadVideos(true);
+      }
+    };
+    window.addEventListener('focus', onFocus);
+    document.addEventListener('visibilitychange', onVisibilityChange);
+
     return () => {
       active = false;
+      window.clearInterval(intervalId);
+      window.removeEventListener('focus', onFocus);
+      document.removeEventListener('visibilitychange', onVisibilityChange);
     };
   }, []);
 
+  const maxCards = limit ?? (compact ? 3 : 6);
+  const { videos: displayVideos, hasTopicMatch } = useMemo(() => {
+    if (!topic && (!keywords || keywords.length === 0)) {
+      return { videos: videos.slice(0, maxCards), hasTopicMatch: false };
+    }
+    return rankVideosByTopic(videos, { topic, keywords, limit: maxCards });
+  }, [videos, topic, keywords, maxCards]);
+
+  const headingText =
+    headingOverride ||
+    (compact
+      ? hasTopicMatch
+        ? 'Watch & Understand This Topic'
+        : 'Watch Our Latest Breakdowns'
+      : 'Watch Our Latest Videos');
+
+  const descriptionText =
+    descriptionOverride ||
+    (compact
+      ? hasTopicMatch
+        ? 'Short videos from our YouTube channel matched to this page—automatically updated whenever we publish new breakdowns.'
+        : 'Quick, practical breakdowns from our YouTube channel on Meta Ads, lead quality, and turning clicks into customers.'
+      : 'Short, practical breakdowns on Meta Ads, lead quality, creative strategy, and turning paid clicks into customers—auto-updated from our official YouTube channel.');
+
+  const gridCols =
+    displayVideos.length === 1
+      ? 'grid-cols-1 max-w-md'
+      : displayVideos.length === 2
+        ? 'grid-cols-1 sm:grid-cols-2 max-w-3xl'
+        : 'grid-cols-1 sm:grid-cols-2 lg:grid-cols-3';
+
   return (
     <section
-      id="videos"
-      aria-labelledby="youtube-videos-heading"
-      className="scroll-mt-20 border-t border-[#E5EAF2] bg-[#F5F8FC] py-14 sm:py-20"
+      id={compact ? undefined : 'videos'}
+      aria-labelledby={compact ? undefined : 'youtube-videos-heading'}
+      className={`${compact ? 'py-12 sm:py-16' : 'scroll-mt-20 py-14 sm:py-20'} border-t border-[#E5EAF2] ${
+        surface === 'white' ? 'bg-white' : 'bg-[#F5F8FC]'
+      }`}
     >
       <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="flex flex-col justify-between gap-5 md:flex-row md:items-end">
           <div className="max-w-2xl">
             <p className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[0.14em] text-[#DC2626] sm:text-sm">
               <Youtube className="h-4 w-4" aria-hidden="true" />
-              <span>Meta Ads Decoded · YouTube</span>
+              <span>
+                {compact && hasTopicMatch
+                  ? 'Related Video · Meta Ads Decoded'
+                  : 'Meta Ads Decoded · YouTube'}
+              </span>
             </p>
-            <h2 id="youtube-videos-heading" className="type-h2 mt-2.5 text-[#202431]">
-              Watch Our Latest Videos
+            <h2
+              id={compact ? undefined : 'youtube-videos-heading'}
+              className="type-h2 mt-2.5 text-[#202431]"
+            >
+              {headingText}
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#596579] sm:text-base">
-              Short, practical breakdowns on Meta Ads, lead quality, creative strategy, and turning
-              paid clicks into customers—auto-updated from our official YouTube channel.
+              {descriptionText}
             </p>
           </div>
 
@@ -96,15 +142,15 @@ export default function YouTubeVideosSection() {
             href={YOUTUBE_URL}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex min-h-[48px] shrink-0 items-center justify-center gap-2 rounded-full bg-[#DC2626] px-6 py-3 text-sm font-bold text-white transition-colors hover:bg-[#B91C1C] whitespace-nowrap"
+            className="inline-flex min-h-[46px] shrink-0 items-center justify-center gap-2 rounded-full bg-[#DC2626] px-6 py-2.5 text-sm font-bold text-white transition-colors hover:bg-[#B91C1C] whitespace-nowrap"
           >
             <Youtube className="h-4 w-4" aria-hidden="true" />
-            <span>Subscribe on YouTube ({YOUTUBE_HANDLE})</span>
+            <span>{compact ? `Watch on YouTube` : `Subscribe on YouTube (${YOUTUBE_HANDLE})`}</span>
           </a>
         </div>
 
-        <div className="mt-10 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          {videos.slice(0, 6).map((video) => {
+        <div className={`mt-8 grid gap-6 ${gridCols}`}>
+          {displayVideos.map((video) => {
             const isPlaying = activeVideoId === video.id;
             const dateLabel = formatDate(video.publishedAt);
             const embedUrl = `https://www.youtube-nocookie.com/embed/${video.id}?autoplay=1&rel=0&modestbranding=1`;

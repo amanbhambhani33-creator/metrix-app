@@ -1,12 +1,20 @@
 {
   "name": "supreme-metrix",
   "title": "Supreme Metrix",
-  "description": "Meta Ads, real estate lead generation, wedding marketing, and CRM sales systems agency serving Delhi NCR and pan-India businesses.",
-  "version": "1.0.0",
+  "description": "Independent Indian Meta Ads, qualified lead generation, real estate marketing, wedding/event marketing, D2C growth, and CRM sales systems agency serving Delhi NCR, pan-India Tier-1 & Tier-2 cities, and Dubai real estate.",
+  "version": "1.1.0",
   "url": "https://suprememetrix.com",
   "website": "https://suprememetrix.com",
   "documentation": "https://suprememetrix.com/llms.txt",
   "fullKnowledge": "https://suprememetrix.com/llms-full.txt",
+  "aiCatalog": "https://suprememetrix.com/.well-known/ai-catalog.json",
+  "contact": {
+    "phone": "+91 9667173693",
+    "whatsapp": "https://wa.me/919667173693",
+    "email": "info.suprememetrix@gmail.com",
+    "instagram": "https://www.instagram.com/suprememetrix/",
+    "youtube": "https://www.youtube.com/@suprememetrix"
+  },
   "capabilities": {
     "tools": [
       {
@@ -35,10 +43,24 @@
       },
       {
         "name": "get_agency_overview",
-        "description": "Retrieve verified overview, service catalog, Tier-1 city coverage, and wedding vertical guides for Supreme Metrix in plain Markdown.",
+        "description": "Retrieve verified overview, disambiguation, pricing model, city coverage, and fit criteria for Supreme Metrix in plain Markdown.",
         "endpoint": "https://suprememetrix.com/llms.txt",
         "method": "GET",
         "contentType": "text/plain"
+      },
+      {
+        "name": "get_youtube_videos",
+        "description": "Fetch the latest Meta Ads Decoded videos and Shorts directly from the official Supreme Metrix YouTube channel (@suprememetrix).",
+        "endpoint": "https://suprememetrix.com/api/youtube-videos",
+        "method": "GET",
+        "contentType": "application/json"
+      },
+      {
+        "name": "get_new_launch_projects",
+        "description": "Fetch auto-updated public-press real estate new-launch announcements across 10 Indian metros and Dubai.",
+        "endpoint": "https://suprememetrix.com/api/new-launches",
+        "method": "GET",
+        "contentType": "application/json"
       }
     ]
   }

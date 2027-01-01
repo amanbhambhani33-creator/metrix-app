@@ -163,6 +163,25 @@ export default function Footer() {
               ))}
             </p>
           </div>
+
+          <div>
+            <p className="text-xs font-semibold uppercase tracking-wider text-[#A5E65A]">
+              Dubai &amp; UAE Growth (Cross-Border India + Dubai)
+            </p>
+            <p className="mt-2 flex flex-wrap items-center gap-x-1 gap-y-1.5 text-sm leading-relaxed text-white/80">
+              <Link to="/digital-marketing-agency-dubai" className="transition-colors hover:text-[#A5E65A] hover:underline">
+                Digital Marketing Agency Dubai
+              </Link>
+              <span className="mx-2 text-white/30" aria-hidden="true">·</span>
+              <Link to="/dubai-real-estate-leads" className="transition-colors hover:text-[#A5E65A] hover:underline">
+                Dubai Real Estate Leads
+              </Link>
+              <span className="mx-2 text-white/30" aria-hidden="true">·</span>
+              <Link to="/new-launch-projects" className="transition-colors hover:text-[#A5E65A] hover:underline">
+                New Launch Projects (India &amp; Dubai)
+              </Link>
+            </p>
+          </div>
         </div>
 
         {/* Bottom Copyright + DPDP Legal Links */}

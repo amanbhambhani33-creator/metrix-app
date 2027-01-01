@@ -104,6 +104,7 @@ export default function SeoHealthDashboardPage() {
   const [pushMessage, setPushMessage] = useState<string | null>(null);
   const [pushBusy, setPushBusy] = useState(false);
   const [activeTab, setActiveTab] = useState<'seo' | 'enquiries' | 'updates' | 'launches'>('seo');
+  const [enquiryCounts, setEnquiryCounts] = useState<{ all: number; new: number } | null>(null);
 
   // Enforce strict noindex meta on client side for the private dashboard
   useEffect(() => {
@@ -141,6 +142,27 @@ export default function SeoHealthDashboardPage() {
   useEffect(() => {
     loadAuthStatus();
   }, [loadAuthStatus]);
+
+  useEffect(() => {
+    if (!sessionToken) {
+      setEnquiryCounts(null);
+      return;
+    }
+    let active = true;
+    fetch('/api/seo-admin/enquiries', {
+      cache: 'no-store',
+      headers: { Authorization: `Bearer ${sessionToken}` },
+    })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((data) => {
+        if (!active || !data?.ok || !data.counts) return;
+        setEnquiryCounts({ all: data.counts.all ?? 0, new: data.counts.new ?? 0 });
+      })
+      .catch(() => {});
+    return () => {
+      active = false;
+    };
+  }, [sessionToken]);
 
   const fetchReport = useCallback(async (token: string) => {
     setReportLoading(true);
@@ -451,13 +473,26 @@ export default function SeoHealthDashboardPage() {
           <button
             type="button"
             onClick={() => setActiveTab('enquiries')}
-            className={`min-h-[40px] rounded-full border px-5 text-xs font-bold uppercase tracking-wide transition-colors ${
+            className={`inline-flex min-h-[40px] items-center gap-2 rounded-full border px-5 text-xs font-bold uppercase tracking-wide transition-colors ${
               activeTab === 'enquiries'
                 ? 'border-[#168DDA] bg-[#168DDA] text-white'
                 : 'border-[#E5EAF2] bg-white text-[#596579] hover:border-[#168DDA]'
             }`}
           >
-            Enquiries Inbox
+            <span>Enquiries Inbox</span>
+            {enquiryCounts && enquiryCounts.all > 0 && (
+              <span
+                className={`rounded-full px-2 py-0.5 text-[10px] font-extrabold ${
+                  activeTab === 'enquiries'
+                    ? 'bg-white text-[#168DDA]'
+                    : enquiryCounts.new > 0
+                      ? 'bg-[#168DDA] text-white'
+                      : 'bg-[#E5EAF2] text-[#101D35]'
+                }`}
+              >
+                {enquiryCounts.new > 0 ? `${enquiryCounts.new} new` : enquiryCounts.all}
+              </span>
+            )}
           </button>
           <button
             type="button"
@@ -485,7 +520,10 @@ export default function SeoHealthDashboardPage() {
 
         {activeTab === 'enquiries' && sessionToken && (
           <div className="mt-6">
-            <EnquiriesAdminPanel sessionToken={sessionToken} />
+            <EnquiriesAdminPanel
+              sessionToken={sessionToken}
+              onCountsChange={(next) => setEnquiryCounts(next)}
+            />
           </div>
         )}
 

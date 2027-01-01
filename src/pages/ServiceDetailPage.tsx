@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { Link, useParams, Navigate } from 'react-router-dom';
 import { ArrowRight, Check, ChevronDown, Clock, MessageCircle, X } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
@@ -9,6 +9,8 @@ import GrowthIntelligenceStrip from '../components/insights/GrowthIntelligenceSt
 import { SERVICE_PAGES } from '../data/servicePages';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
 import { trackConsultationRequest, trackWhatsAppClick } from '../lib/analytics';
+
+const YouTubeVideosSection = lazy(() => import('../components/YouTubeVideosSection'));
 
 const CATEGORY_ACCENT: Record<string, string> = {
   'Performance Advertising': '#1838E8',
@@ -419,6 +421,15 @@ export default function ServiceDetailPage() {
         </div>
       </RevealSection>
 
+      <Suspense fallback={null}>
+        <YouTubeVideosSection
+          topic={service.title}
+          keywords={[service.category, service.slug.replace(/-/g, ' '), service.heroSummary]}
+          limit={3}
+          compact
+          surface="white"
+        />
+      </Suspense>
       <GrowthIntelligenceStrip
         eyebrow="Growth Intelligence"
         heading={

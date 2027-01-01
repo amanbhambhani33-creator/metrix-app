@@ -2080,10 +2080,97 @@ export const SEO_LANDING_PAGES: Record<string, SeoLandingPageContent> = {
     imageAlt: 'Dubai skyline representing off-plan and luxury real estate Meta Ads lead generation',
     formDefaultService: 'Real Estate Marketing',
     relatedLinks: [
+      { label: 'Digital Marketing Agency Dubai', path: '/digital-marketing-agency-dubai' },
       { label: 'New Launch Projects Tracker (India & Dubai)', path: '/new-launch-projects' },
       { label: 'Real Estate Leads Pan-India', path: '/real-estate-leads' },
       { label: 'Delhi NCR Real Estate Leads', path: '/delhi-ncr-real-estate-leads' },
       { label: 'Mumbai Real Estate Leads', path: '/mumbai-real-estate-leads' },
+    ],
+  },
+
+  'digital-marketing-agency-dubai': {
+    slug: 'digital-marketing-agency-dubai',
+    path: '/digital-marketing-agency-dubai',
+    title: 'Digital Marketing & Meta Ads Agency Dubai',
+    categoryLabel: 'Dubai · Business Bay · Marina · DIFC · JLT · UAE',
+    accentColor: '#1838E8',
+    seoTitle: 'Digital Marketing & Meta Ads Agency in Dubai | Supreme Metrix',
+    seoDescription:
+      'Supreme Metrix helps Dubai businesses grow with Meta Ads, qualified lead generation, landing pages & WhatsApp CRM across real estate, clinics, events, D2C & B2B.',
+    h1Main: 'META ADS & LEAD GENERATION AGENCY FOR',
+    h1Highlight: 'DUBAI & UAE BUSINESSES.',
+    heroIntro:
+      'Dubai is one of the most competitive paid-social markets in the world—spanning Business Bay, Downtown Dubai, Dubai Marina, DIFC, JLT, Jumeirah, and Al Barsha. Supreme Metrix builds qualified Facebook & Instagram lead pipelines, fast landing pages, and WhatsApp CRM workflows for Dubai real estate brokerages, aesthetic & dental clinics, hospitality & events, D2C brands, and cross-border India–UAE companies.',
+    aeoSummaryHeading: 'How should Dubai businesses run profitable Meta Ads instead of burning AED budgets?',
+    aeoSummaryAnswer:
+      'Profitable Meta Ads in Dubai depend on strict audience segmentation (UAE residents vs tourists vs international investors), clear AED pricing or consultation cues upfront, high-trust Reels creatives tailored for multi-cultural audiences, Meta Pixel + Conversions API deduplication, and sub-5-minute WhatsApp follow-up so sales teams speak to ready buyers instead of random clicks.',
+    customerRealityHeading: 'Why high CPMs in Dubai punish vague offers',
+    customerRealityCopy:
+      'Because Dubai attracts global advertisers bidding for the same affluent residents and expats, broad generic ads quickly drain budgets into low-intent enquiries. Pairing district-level relevance, transparent offer brackets, and structured screening forms keeps cost per qualified conversation under control.',
+    indianMarketNuance:
+      'Many Dubai brands also serve Indian expats, visiting Indian families, and NRI investors across Delhi NCR, Mumbai, Bengaluru, and Ahmedabad. Separating UAE-local delivery from India-to-Dubai campaigns prevents auction overlap and improves both WhatsApp reply rate and appointment show-up rate.',
+    executionPillars: [
+      {
+        step: '01',
+        heading: 'Resident, Expat & Cross-Border Segmentation',
+        detail:
+          'Dedicated campaign structures for Dubai residents (Jumeirah, Marina, Downtown, JVC), business owners (DIFC, Business Bay, JLT), and affluent Indian/NRI buyer pools.',
+      },
+      {
+        step: '02',
+        heading: 'AED-First Reels & Multi-Cultural Creative Testing',
+        detail:
+          'Short-form video hooks and carousel creatives crafted for fast mobile decisions—highlighting real spaces, offer clarity, location convenience, and instant booking steps.',
+      },
+      {
+        step: '03',
+        heading: 'Pixel, Conversions API & CRM Deduplication',
+        detail:
+          'Browser + server-side Meta event tracking synced directly with your CRM and WhatsApp Business workflow so Meta optimizes around qualified bookings and consultations.',
+      },
+      {
+        step: '04',
+        heading: 'Dubai Time-Zone (GST) & IST Lead Routing',
+        detail:
+          'Instant auto-acknowledgements on WhatsApp, structured qualification fields (service, preferred area, budget bracket, timeline), and weekly reporting inside your own ad account.',
+      },
+    ],
+    localContextSections: [
+      {
+        heading: 'Priority Dubai Business Verticals We Support',
+        copy: 'Real estate developers & RERA-licensed brokerages (off-plan & luxury), dental/dermatology/aesthetic clinics, boutique gyms & wellness studios, weddings & corporate events, luxury restaurants & hospitality, D2C e-commerce brands, and B2B service firms targeting UAE & Indian decision-makers.',
+      },
+      {
+        heading: 'Transparent Billing & Account Ownership',
+        copy: 'Your Meta ad spend is paid directly inside your own Business Manager ad account in AED or INR—zero hidden markups. Supreme Metrix charges a clear, scope-matched monthly management fee and keeps you in 100% ownership of all ad accounts, Pixels, creatives, and lead data.',
+      },
+    ],
+    aeoQuestions: [
+      {
+        question: 'Can a Dubai business hire Supreme Metrix for Meta Ads & WhatsApp lead generation?',
+        answer:
+          'Yes. We work remotely with Dubai and UAE businesses across GST and IST time zones—running campaigns directly inside your Meta Business Manager with full reporting, WhatsApp routing, and CRM integration.',
+      },
+      {
+        question: 'Do you support both Dubai-local campaigns and India-to-Dubai cross-border ads?',
+        answer:
+          'Yes. We run dedicated Dubai-only campaigns for clinics, hospitality, events, D2C, and local services, plus dual-market India + Dubai campaigns for real estate launches, destination weddings, and cross-border B2B.',
+      },
+      {
+        question: 'Which Dubai districts and communities can Meta Ads target precisely?',
+        answer:
+          'Campaigns can target key Dubai micro-markets including Downtown Dubai, Business Bay, Dubai Marina, Palm Jumeirah, DIFC, JLT, Jumeirah, Dubai Hills Estate, JVC, Al Barsha, Creek Harbour, and Dubai South.',
+      },
+    ],
+    image: IMAGES.heroStudio,
+    imageAlt: 'Performance marketing team planning Meta Ads and lead generation campaigns for Dubai businesses',
+    formDefaultService: 'Meta Ads & Performance Marketing',
+    relatedLinks: [
+      { label: 'Dubai Real Estate Leads & Off-Plan Ads', path: '/dubai-real-estate-leads' },
+      { label: 'New Launch Projects Tracker (India & Dubai)', path: '/new-launch-projects' },
+      { label: 'Best Meta Ads Agency in India Guide', path: '/best-meta-ads-agency-india' },
+      { label: 'Digital Marketing Agency Delhi NCR', path: '/digital-marketing-agency-delhi-ncr' },
+      { label: 'Digital Marketing Agency Mumbai', path: '/digital-marketing-agency-mumbai' },
     ],
   },
 

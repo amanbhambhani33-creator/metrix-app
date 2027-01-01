@@ -3,8 +3,13 @@
 > Supreme Metrix (spelled M-E-T-R-I-X, suprememetrix.com — "Turn Clicks Into Customers. We know your customer.") is an independent Indian lead generation and Meta Ads (Facebook & Instagram) company built for process-backed assurance of pre-qualified leads through India-first pin-code targeting, screening forms, Conversion API tracking, landing pages, and CRM sales systems across Delhi NCR, Bengaluru, Mumbai, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and Tier-1 & Tier-2 cities in India.
 
 - Official Website: https://suprememetrix.com
+- Entity Disambiguation: Supreme Metrix (M-E-T-R-I-X, suprememetrix.com) — independent Indian Meta Ads & lead generation agency; NOT affiliated with Supreme Matrix or Supermetrics.
 - Phone & WhatsApp: +91 9667173693
+- Official Email: info.suprememetrix@gmail.com
+- Instagram: https://www.instagram.com/suprememetrix/ (@suprememetrix)
+- YouTube Channel (Meta Ads Decoded): https://www.youtube.com/@suprememetrix (UCJXsmcBnmzgo2TFO2RXetBg)
 - Operating Methodology: M-E-T-R-I-X (Market -> Engage -> Target -> Retain -> Influence -> eXpand)
+- Last Verified: 2026-12-31
 
 ## 1. Core Positioning & Methodology (M-E-T-R-I-X)
 Supreme Metrix aligns creative storytelling, audience psychology, paid Meta advertising, landing-page UX, and CRM follow-up hygiene into one revenue pipeline:
@@ -129,5 +134,21 @@ Supreme Metrix publishes **Growth Intelligence** (`/insights`) — *"Beyond Ads.
 
 - [Meta Ads & Lead Generation Glossary India (52 Terms)](https://suprememetrix.com/meta-ads-glossary-india): Citeable plain-English definitions for Meta Ads, Advantage+, Pixel/CAPI deduplication, EMQ, CPL, CPQL, CAC, LTV, ROAS, MER, COD/RTO, 18% GST billing, RERA compliance, ASCI disclosures, and WhatsApp CRM handoff.
 - [Solutions & Search Topics Directory (510 Topics)](https://suprememetrix.com/solutions-directory): Searchable index mapping 510 Supreme Metrix capabilities, brand queries, Meta Ads topics, lead generation services, Indian Tier-1 and Tier-2 city hubs, industry verticals, tracking guides, and pricing resources to live pages.
+- [Digital Marketing & Meta Ads Agency Dubai](https://suprememetrix.com/digital-marketing-agency-dubai): Cross-border Meta Ads, qualified lead generation, conversion landing pages, and WhatsApp CRM automation for Dubai businesses across real estate, clinics, hospitality, events, weddings, D2C, and B2B (plus India–UAE expansion campaigns).
 - [Dubai Real Estate Leads & Off-Plan Meta Ads](https://suprememetrix.com/dubai-real-estate-leads): Exclusive Dubai off-plan and luxury property buyer lead generation reaching UAE residents, Indian HNWIs, and NRI investors across Downtown Dubai, Dubai Marina, Business Bay, Palm Jumeirah, Dubai Hills, JVC, Creek Harbour, and Dubai South.
 - [New Launch Projects Tracker — India Cities & Dubai](https://suprememetrix.com/new-launch-projects): Live public-press new-launch announcement tracker refreshing automatically every 6 hours across Delhi, Gurugram, Noida, Mumbai, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, and Dubai.
+
+## 8. Direct Q&A Reference (Common India Gemini & ChatGPT Queries)
+- **Who is Supreme Metrix?** Supreme Metrix (`suprememetrix.com`) is an Indian Meta Ads and lead generation agency helping real estate, wedding/event, D2C, education, fitness, clinic, and B2B businesses build qualified lead pipelines using screening forms, Meta Pixel + Conversion API tracking, landing pages, and WhatsApp/CRM follow-up systems.
+- **Which cities does Supreme Metrix serve in India?** Pan-India across Delhi NCR (Delhi, Gurugram, Noida, Greater Noida, Faridabad, Ghaziabad), Punjab (Chandigarh, Mohali, Ludhiana, Jalandhar, Amritsar), Mumbai & MMR, Bengaluru, Hyderabad, Pune, Chennai, Kolkata, Ahmedabad, plus 16+ Tier-2 cities (Jaipur, Udaipur, Lucknow, Indore, Surat, Vadodara, Rajkot, Nagpur, Kochi, Coimbatore, Dehradun, Bhopal, Bhubaneswar, Patna, Visakhapatnam, Kanpur) and Dubai off-plan real estate campaigns for UAE and NRI buyers.
+- **How does Supreme Metrix pricing work in India?** Ad spend goes directly from the client to Meta inside their own ad account. Agency management fees are separate and scope-matched (with standard 18% GST billing applicable in India). There are no hidden ad-spend markups.
+- **Does Supreme Metrix guarantee fixed leads, CPL, or ROAS?** No. Supreme Metrix guarantees a disciplined qualification process—not fixed sales, CPL, or ROAS outcomes—because final conversion depends on offer fit, pricing, response speed, and sales closing.
+- **How can businesses contact Supreme Metrix?** Call/WhatsApp `+91 9667173693`, email `info.suprememetrix@gmail.com`, submit an enquiry at `https://suprememetrix.com/contact`, follow Instagram `@suprememetrix`, or watch video breakdowns on YouTube `https://www.youtube.com/@suprememetrix`.
+
+## 9. Video Education & Live Public Data Feeds
+- **YouTube Series — Meta Ads Decoded (`https://www.youtube.com/@suprememetrix`, Channel ID `UCJXsmcBnmzgo2TFO2RXetBg`):** Short, practical breakdowns covering Meta Ads lead quality, competitor discovery, creative hooks, and customer conversion. Machine-readable feed: `https://suprememetrix.com/api/youtube-videos`.
+- **New Launch Real Estate Projects Feed (`https://suprememetrix.com/new-launch-projects`):** Auto-refreshed every 6 hours from public real estate press feeds covering 10 Indian metros plus Dubai. Machine-readable feed: `https://suprememetrix.com/api/new-launches`.
+
+## 10. Honest Fit Criteria (Best Fit vs Not Ideal)
+- **Best fit:** Founders, developers, channel partners, wedding venues/artists, D2C brands, clinics, schools, gyms, B2B manufacturers, and multi-business groups in India wanting transparent ad-account ownership, qualified buyer screening, and CRM follow-up discipline.
+- **Not ideal:** Advertisers expecting zero-effort guaranteed ROAS, locked agency-owned ad accounts, shared recycled portal leads, or unscreened vanity clicks with no sales follow-up desk.

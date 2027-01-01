@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { lazy, Suspense, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { ArrowRight, ChevronDown, MapPin, MessageCircle, Phone } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
@@ -11,6 +11,8 @@ import CityNewLaunchesSection from '../components/CityNewLaunchesSection';
 import type { SeoLandingPageContent } from '../data/seoLandingPages';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
 import { trackConsultationRequest, trackPhoneClick, trackWhatsAppClick } from '../lib/analytics';
+
+const YouTubeVideosSection = lazy(() => import('../components/YouTubeVideosSection'));
 
 interface SeoLandingPageProps {
   page: SeoLandingPageContent;
@@ -700,6 +702,7 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           '/kolkata-real-estate-leads': { cityId: 'kolkata', label: 'Kolkata' },
           '/ahmedabad-real-estate-leads': { cityId: 'ahmedabad', label: 'Ahmedabad' },
           '/dubai-real-estate-leads': { cityId: 'dubai', label: 'Dubai & UAE' },
+          '/digital-marketing-agency-dubai': { cityId: 'dubai', label: 'Dubai & UAE' },
         };
         const cfg = realEstateFeedMap[page.path];
         if (!cfg) return null;
@@ -715,6 +718,19 @@ export default function SeoLandingPage({ page }: SeoLandingPageProps) {
           />
         );
       })()}
+      <Suspense fallback={null}>
+        <YouTubeVideosSection
+          topic={page.title}
+          keywords={[
+            page.formDefaultService,
+            page.path.replace(/[/-]/g, ' '),
+            page.seoDescription,
+          ]}
+          limit={3}
+          compact
+          surface="tint"
+        />
+      </Suspense>
       <GrowthIntelligenceStrip
         eyebrow="Growth Intelligence & Playbooks"
         heading={

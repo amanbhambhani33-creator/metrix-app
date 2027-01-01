@@ -123,6 +123,7 @@ const CITY_GEO_SIGNALS = {
   '/digital-marketing-agency-visakhapatnam': { city: 'Visakhapatnam', state: 'Andhra Pradesh', region: 'IN-AP', lat: '17.6868', lng: '83.2185' },
   '/digital-marketing-agency-kanpur': { city: 'Kanpur', state: 'Uttar Pradesh', region: 'IN-UP', lat: '26.4499', lng: '80.3319' },
   '/dubai-real-estate-leads': { city: 'Dubai', state: 'Dubai', country: 'United Arab Emirates', region: 'AE-DU', lat: '25.2048', lng: '55.2708' },
+  '/digital-marketing-agency-dubai': { city: 'Dubai', state: 'Dubai', country: 'United Arab Emirates', region: 'AE-DU', lat: '25.2048', lng: '55.2708' },
 };
 
 const NON_SERVICE_ROUTES = new Set([
@@ -738,6 +739,11 @@ export function injectRouteSeo(html, reqPath, routeMeta, siteBase) {
     ...(gscCode
       ? [`<meta name="google-site-verification" content="${escapeHtmlAttr(gscCode)}" />`]
       : []),
+    ...(cleanPath === '/dubai-real-estate-leads' ||
+    cleanPath === '/digital-marketing-agency-dubai' ||
+    cleanPath === '/new-launch-projects'
+      ? [`<link rel="alternate" hreflang="en-AE" href="${canonicalUrl}" />`]
+      : []),
     `<link rel="alternate" type="application/rss+xml" title="Supreme Metrix Growth Playbooks" href="${escapeHtmlAttr(siteBase)}/feed.xml" />`,
     `<script id="ssr-route-schema" type="application/ld+json">${ssrJsonLd}</script>`,
   ].join('\n    ');
@@ -1128,6 +1134,7 @@ export function applyBackendSeoMiddleware(app, rootDir) {
       `Sitemap: ${siteBase}/sitemap.xml`,
       `# AI Knowledge Summary: ${siteBase}/llms.txt`,
       `# AI Full Knowledge Dossier: ${siteBase}/llms-full.txt`,
+      `# AI Entity Catalog: ${siteBase}/.well-known/ai-catalog.json`,
       `# RSS Guide Feed: ${siteBase}/feed.xml`,
       `# MCP Server Card: ${siteBase}/.well-known/mcp/server-card.json`,
     ];
@@ -1176,12 +1183,20 @@ export function applyBackendSeoMiddleware(app, rootDir) {
       name: 'supreme-metrix',
       title: 'Supreme Metrix',
       description:
-        'Meta Ads, real estate lead generation, wedding marketing, and CRM sales systems agency serving Delhi NCR and pan-India businesses.',
-      version: '1.0.0',
+        'Independent Indian Meta Ads, qualified lead generation, real estate marketing, wedding/event marketing, D2C growth, and CRM sales systems agency serving Delhi NCR, pan-India Tier-1 & Tier-2 cities, and Dubai real estate.',
+      version: '1.1.0',
       url: siteBase,
       website: siteBase,
       documentation: `${siteBase}/llms.txt`,
       fullKnowledge: `${siteBase}/llms-full.txt`,
+      aiCatalog: `${siteBase}/.well-known/ai-catalog.json`,
+      contact: {
+        phone: '+91 9667173693',
+        whatsapp: 'https://wa.me/919667173693',
+        email: 'info.suprememetrix@gmail.com',
+        instagram: 'https://www.instagram.com/suprememetrix/',
+        youtube: 'https://www.youtube.com/@suprememetrix',
+      },
       capabilities: {
         tools: [
           {
@@ -1213,10 +1228,26 @@ export function applyBackendSeoMiddleware(app, rootDir) {
           {
             name: 'get_agency_overview',
             description:
-              'Retrieve verified overview, service catalog, Tier-1 city coverage, and wedding vertical guides for Supreme Metrix in plain Markdown.',
+              'Retrieve verified overview, disambiguation, pricing model, city coverage, and fit criteria for Supreme Metrix in plain Markdown.',
             endpoint: `${siteBase}/llms.txt`,
             method: 'GET',
             contentType: 'text/plain',
+          },
+          {
+            name: 'get_youtube_videos',
+            description:
+              'Fetch the latest Meta Ads Decoded videos and Shorts directly from the official Supreme Metrix YouTube channel (@suprememetrix).',
+            endpoint: `${siteBase}/api/youtube-videos`,
+            method: 'GET',
+            contentType: 'application/json',
+          },
+          {
+            name: 'get_new_launch_projects',
+            description:
+              'Fetch auto-updated public-press real estate new-launch announcements across 10 Indian metros and Dubai.',
+            endpoint: `${siteBase}/api/new-launches`,
+            method: 'GET',
+            contentType: 'application/json',
           },
         ],
       },
@@ -1224,6 +1255,84 @@ export function applyBackendSeoMiddleware(app, rootDir) {
   };
   app.get('/.well-known/mcp/server-card.json', sendMcpCard);
   app.get('/.well-known/mcp.json', sendMcpCard);
+
+  // Dynamic AI Entity & Discovery Catalog for Gemini, ChatGPT, Claude & Perplexity indexers
+  app.get('/.well-known/ai-catalog.json', (req, res) => {
+    const siteBase = getSiteBase(req);
+    res.setHeader('Cache-Control', 'public, max-age=3600, stale-while-revalidate=86400');
+    res.json({
+      schemaVersion: '1.0',
+      updatedAt: '2026-12-31',
+      entity: {
+        name: 'Supreme Metrix',
+        spelling: 'M-E-T-R-I-X',
+        alternateNames: [
+          'SupremeMetrix',
+          'Supreme Metrix India',
+          'Supreme Metrix Agency',
+          'suprememetrix.com',
+        ],
+        disambiguation:
+          'Independent Indian Meta Ads and lead generation agency. Not affiliated with Supreme Matrix or Supermetrics.',
+        url: siteBase,
+        language: 'en-IN',
+        country: 'IN',
+        primaryServiceRegion:
+          'India (Delhi NCR, Punjab, Tier-1 & Tier-2 cities) and Dubai real estate',
+        slogan: 'Turn Clicks Into Customers. We Know Your Customer.',
+        contact: {
+          phone: '+91 9667173693',
+          whatsapp: 'https://wa.me/919667173693',
+          email: 'info.suprememetrix@gmail.com',
+        },
+        socialProfiles: [
+          'https://www.instagram.com/suprememetrix/',
+          'https://www.youtube.com/@suprememetrix',
+        ],
+        youtubeChannelId: 'UCJXsmcBnmzgo2TFO2RXetBg',
+      },
+      coreTopics: [
+        'Meta Ads Agency India',
+        'Facebook & Instagram Lead Generation India',
+        'Real Estate Meta Ads & New Project Leads (India & Dubai)',
+        'Wedding & Event Marketing India',
+        'D2C & E-commerce Meta Ads Growth',
+        'Conversion API & Meta Pixel Setup',
+        'WhatsApp Business API & CRM Lead Automation',
+        'School, Gym & Clinic Lead Generation India',
+      ],
+      discoveryEndpoints: {
+        llmsTxt: `${siteBase}/llms.txt`,
+        llmsFullTxt: `${siteBase}/llms-full.txt`,
+        sitemapXml: `${siteBase}/sitemap.xml`,
+        robotsTxt: `${siteBase}/robots.txt`,
+        rssFeed: `${siteBase}/feed.xml`,
+        mcpServerCard: `${siteBase}/.well-known/mcp/server-card.json`,
+        youtubeVideosApi: `${siteBase}/api/youtube-videos`,
+        newLaunchesApi: `${siteBase}/api/new-launches`,
+        solutionsDirectory: `${siteBase}/solutions-directory`,
+        glossary: `${siteBase}/meta-ads-glossary-india`,
+        questionsHub: `${siteBase}/questions`,
+      },
+      keyPages: [
+        `${siteBase}/`,
+        `${siteBase}/best-meta-ads-agency-india`,
+        `${siteBase}/meta-ads-agency`,
+        `${siteBase}/meta-ads-pricing`,
+        `${siteBase}/real-estate-leads`,
+        `${siteBase}/delhi-ncr-real-estate-leads`,
+        `${siteBase}/mumbai-real-estate-leads`,
+        `${siteBase}/bangalore-real-estate-leads`,
+        `${siteBase}/digital-marketing-agency-dubai`,
+        `${siteBase}/dubai-real-estate-leads`,
+        `${siteBase}/new-launch-projects`,
+        `${siteBase}/solutions-directory`,
+        `${siteBase}/clients`,
+        `${siteBase}/work`,
+        `${siteBase}/contact`,
+      ],
+    });
+  });
 
   // RSS 2.0 Feed of Supreme Metrix Core Guides & Vertical Playbooks (Google / LinkedIn / AI indexers)
   app.get('/feed.xml', (req, res) => {

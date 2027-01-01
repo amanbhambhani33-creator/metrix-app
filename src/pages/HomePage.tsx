@@ -2101,6 +2101,15 @@ export default function HomePage() {
               <Link to="/digital-marketing-agency-tier-2-india" className="text-[#A5E65A] hover:underline">
                 Tier-2 India Cities
               </Link>
+              <Link to="/digital-marketing-agency-dubai" className="text-[#A5E65A] hover:underline">
+                Dubai
+              </Link>
+              <Link to="/dubai-real-estate-leads" className="text-[#A5E65A] hover:underline">
+                Dubai Real Estate
+              </Link>
+              <Link to="/new-launch-projects" className="text-[#A5E65A] hover:underline">
+                New Launches (India &amp; Dubai)
+              </Link>
               <Link to="/about" className="hover:text-[#A5E65A] hover:underline">
                 About Supreme Metrix
               </Link>

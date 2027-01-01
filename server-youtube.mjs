@@ -7,7 +7,9 @@ export const YOUTUBE_HANDLE = '@suprememetrix';
 
 const ALLOWED_FEED_HOSTS = new Set(['www.youtube.com']);
 const RSS_FEED_URL = `https://www.youtube.com/feeds/videos.xml?channel_id=${YOUTUBE_CHANNEL_ID}`;
-const REFRESH_INTERVAL_MS = 2 * 60 * 60 * 1000; // 2 hours
+const REFRESH_INTERVAL_MS = 10 * 60 * 1000; // 10 minutes
+const MANUAL_REFRESH_COOLDOWN_MS = 60 * 1000; // 1 minute cooldown for ?refresh=1
+const AWAIT_SYNC_TIMEOUT_MS = 3500;
 const FETCH_TIMEOUT_MS = 8000;
 const MAX_FEED_BYTES = 1_000_000;
 const MAX_VIDEOS = 12;
@@ -15,6 +17,16 @@ const VIDEO_ID_RE = /^[A-Za-z0-9_-]{11}$/;
 
 // Verified live videos from UCJXsmcBnmzgo2TFO2RXetBg used strictly as initial cold-start fallback
 const INITIAL_FALLBACK_VIDEOS = [
+  {
+    id: 'U4kRRACmj9Q',
+    title: 'Sharma Ji vs Verma Ji: Same Business, Different Growth! | Meta Ads Decoded',
+    description:
+      'Two businesses. Same market. Same opportunity. But two completely different approaches to getting customers and scaling with Meta Ads.',
+    url: 'https://www.youtube.com/shorts/U4kRRACmj9Q',
+    thumbnailUrl: 'https://i2.ytimg.com/vi/U4kRRACmj9Q/hqdefault.jpg',
+    publishedAt: '2026-12-31T18:30:03+00:00',
+    isShort: true,
+  },
   {
     id: 'XhmGRgf2tWo',
     title: 'Your Competitors Are Getting Your Customers. What About You? | Meta Ads Decoded',
@@ -39,6 +51,7 @@ const INITIAL_FALLBACK_VIDEOS = [
 
 let memoryCache = null;
 let inflightSync = null;
+let lastAttemptMs = 0;
 
 function getStoreFile(rootDir) {
   const storeDir = path.resolve(rootDir, 'seo-ops');
@@ -127,9 +140,16 @@ function parseYoutubeRss(xml) {
       publishedAt,
       isShort,
     });
-    if (entries.length >= MAX_VIDEOS) break;
   }
-  return entries;
+
+  // Always return newest videos first
+  entries.sort((a, b) => {
+    const ta = Date.parse(a.publishedAt) || 0;
+    const tb = Date.parse(b.publishedAt) || 0;
+    return tb - ta;
+  });
+
+  return entries.slice(0, MAX_VIDEOS);
 }
 
 function loadStore(storeFile) {
@@ -165,21 +185,41 @@ function saveStore(storeFile, state) {
   fs.renameSync(tmpFile, storeFile);
 }
 
-async function syncYoutubeFeed(storeFile) {
-  const parsedUrl = new URL(RSS_FEED_URL);
+async function fetchAllowlistedFeed(urlStr, hops = 0) {
+  if (hops > 2) {
+    throw new Error('Too many redirects from YouTube RSS feed.');
+  }
+  const parsedUrl = new URL(urlStr);
   if (parsedUrl.protocol !== 'https:' || !ALLOWED_FEED_HOSTS.has(parsedUrl.hostname)) {
     throw new Error('Blocked non-allowlisted YouTube feed host.');
   }
 
   const res = await fetch(parsedUrl.toString(), {
-    headers: { 'User-Agent': 'SupremeMetrixSiteBot/1.0' },
+    headers: {
+      'User-Agent': 'SupremeMetrixSiteBot/1.0',
+      Accept: 'application/atom+xml, application/xml, text/xml;q=0.9, */*;q=0.8',
+    },
     redirect: 'manual',
     signal: AbortSignal.timeout(FETCH_TIMEOUT_MS),
   });
+
+  if (res.status >= 300 && res.status < 400) {
+    const location = res.headers.get('location');
+    if (!location) {
+      throw new Error(`YouTube RSS redirect (${res.status}) missing location header.`);
+    }
+    const nextUrl = new URL(location, parsedUrl).toString();
+    return fetchAllowlistedFeed(nextUrl, hops + 1);
+  }
+
   if (res.status < 200 || res.status >= 300) {
     throw new Error(`YouTube RSS returned status ${res.status}`);
   }
-  const xml = await res.text();
+  return res.text();
+}
+
+async function syncYoutubeFeed(storeFile) {
+  const xml = await fetchAllowlistedFeed(RSS_FEED_URL);
   if (xml.length > MAX_FEED_BYTES) {
     throw new Error('YouTube RSS payload exceeded size limit.');
   }
@@ -199,32 +239,64 @@ async function syncYoutubeFeed(storeFile) {
 
 /**
  * Mounts public read-only GET /api/youtube-videos endpoint backed by YouTube's
- * official channel RSS feed with automatic 2-hour background refresh.
+ * official channel RSS feed with automatic 10-minute background refresh and
+ * stale-check awaiting so newly published videos appear immediately.
  */
 export function attachYoutubeVideosApi(app, rootDir) {
   const storeFile = getStoreFile(rootDir);
   memoryCache = loadStore(storeFile);
 
-  const ensureFresh = () => {
+  const runSyncIfNeeded = (force = false) => {
+    const now = Date.now();
     const lastMs = memoryCache?.lastSyncedAt ? Date.parse(memoryCache.lastSyncedAt) : 0;
-    const isStale = !lastMs || Date.now() - lastMs > REFRESH_INTERVAL_MS;
-    if (!isStale || inflightSync) return;
+    const isStale = !lastMs || now - lastMs > REFRESH_INTERVAL_MS;
+    const cooldownOk = now - lastAttemptMs > (force ? MANUAL_REFRESH_COOLDOWN_MS : REFRESH_INTERVAL_MS);
+
+    if (inflightSync) return inflightSync;
+    if (!force && !isStale) return null;
+    if (!cooldownOk) return null;
+
+    lastAttemptMs = now;
     inflightSync = syncYoutubeFeed(storeFile)
-      .catch(() => {
-        // Keep last good cached videos silently when offline or rate-limited
+      .catch((err) => {
+        console.warn('[youtube-sync] Feed refresh failed, keeping cached videos:', err?.message || err);
+        return memoryCache;
       })
       .finally(() => {
         inflightSync = null;
       });
+    return inflightSync;
   };
 
-  // Warm cache shortly after startup without delaying server listen
-  setTimeout(ensureFresh, 1500);
+  // Warm cache shortly after startup and keep syncing automatically in the background
+  setTimeout(() => {
+    void runSyncIfNeeded(true);
+  }, 1500).unref?.();
 
-  app.get('/api/youtube-videos', (_req, res) => {
-    ensureFresh();
+  const timer = setInterval(() => {
+    void runSyncIfNeeded(false);
+  }, REFRESH_INTERVAL_MS);
+  timer.unref?.();
+
+  app.get('/api/youtube-videos', async (req, res) => {
+    const force = req.query.refresh === '1';
+    const pending = runSyncIfNeeded(force);
+    if (pending) {
+      let timerId;
+      await Promise.race([
+        pending,
+        new Promise((resolve) => {
+          timerId = setTimeout(resolve, AWAIT_SYNC_TIMEOUT_MS);
+        }),
+      ]);
+      if (timerId) clearTimeout(timerId);
+    }
+
     const state = memoryCache || loadStore(storeFile);
-    res.setHeader('Cache-Control', 'public, max-age=300, stale-while-revalidate=600');
+    res.setHeader(
+      'Cache-Control',
+      force ? 'no-store' : 'public, max-age=60, stale-while-revalidate=120'
+    );
     res.json({
       ok: true,
       channelId: YOUTUBE_CHANNEL_ID,

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": "1.0",
+  "updatedAt": "2026-12-31",
+  "entity": {
+    "name": "Supreme Metrix",
+    "spelling": "M-E-T-R-I-X",
+    "alternateNames": [
+      "SupremeMetrix",
+      "Supreme Metrix India",
+      "Supreme Metrix Agency",
+      "suprememetrix.com"
+    ],
+    "disambiguation": "Independent Indian Meta Ads and lead generation agency. Not affiliated with Supreme Matrix or Supermetrics.",
+    "url": "https://suprememetrix.com",
+    "language": "en-IN",
+    "country": "IN",
+    "primaryServiceRegion": "India (Delhi NCR, Punjab, Tier-1 & Tier-2 cities) and Dubai real estate",
+    "slogan": "Turn Clicks Into Customers. We Know Your Customer.",
+    "contact": {
+      "phone": "+91 9667173693",
+      "whatsapp": "https://wa.me/919667173693",
+      "email": "info.suprememetrix@gmail.com"
+    },
+    "socialProfiles": [
+      "https://www.instagram.com/suprememetrix/",
+      "https://www.youtube.com/@suprememetrix"
+    ],
+    "youtubeChannelId": "UCJXsmcBnmzgo2TFO2RXetBg"
+  },
+  "coreTopics": [
+    "Meta Ads Agency India",
+    "Facebook & Instagram Lead Generation India",
+    "Real Estate Meta Ads & New Project Leads (India & Dubai)",
+    "Wedding & Event Marketing India",
+    "D2C & E-commerce Meta Ads Growth",
+    "Conversion API & Meta Pixel Setup",
+    "WhatsApp Business API & CRM Lead Automation",
+    "School, Gym & Clinic Lead Generation India"
+  ],
+  "discoveryEndpoints": {
+    "llmsTxt": "https://suprememetrix.com/llms.txt",
+    "llmsFullTxt": "https://suprememetrix.com/llms-full.txt",
+    "sitemapXml": "https://suprememetrix.com/sitemap.xml",
+    "robotsTxt": "https://suprememetrix.com/robots.txt",
+    "rssFeed": "https://suprememetrix.com/feed.xml",
+    "mcpServerCard": "https://suprememetrix.com/.well-known/mcp/server-card.json",
+    "youtubeVideosApi": "https://suprememetrix.com/api/youtube-videos",
+    "newLaunchesApi": "https://suprememetrix.com/api/new-launches",
+    "solutionsDirectory": "https://suprememetrix.com/solutions-directory",
+    "glossary": "https://suprememetrix.com/meta-ads-glossary-india",
+    "questionsHub": "https://suprememetrix.com/questions"
+  },
+  "keyPages": [
+    "https://suprememetrix.com/",
+    "https://suprememetrix.com/best-meta-ads-agency-india",
+    "https://suprememetrix.com/meta-ads-agency",
+    "https://suprememetrix.com/meta-ads-pricing",
+    "https://suprememetrix.com/real-estate-leads",
+    "https://suprememetrix.com/delhi-ncr-real-estate-leads",
+    "https://suprememetrix.com/mumbai-real-estate-leads",
+    "https://suprememetrix.com/bangalore-real-estate-leads",
+    "https://suprememetrix.com/digital-marketing-agency-dubai",
+    "https://suprememetrix.com/dubai-real-estate-leads",
+    "https://suprememetrix.com/new-launch-projects",
+    "https://suprememetrix.com/solutions-directory",
+    "https://suprememetrix.com/clients",
+    "https://suprememetrix.com/work",
+    "https://suprememetrix.com/contact"
+  ]
+}

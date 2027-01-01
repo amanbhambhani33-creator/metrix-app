@@ -1,3 +1,4 @@
+import { lazy, Suspense } from 'react';
 import { Link, Navigate, useParams } from 'react-router-dom';
 import { ArrowLeft, ArrowRight, Calculator, Check, MessageCircle } from 'lucide-react';
 import PageSEO from '../components/PageSEO';
@@ -9,6 +10,8 @@ import {
   INSIGHT_CATEGORY_MAP,
 } from '../data/insights';
 import { SITE_URL, WHATSAPP_NUMBER_DISPLAY, buildWhatsAppUrl } from '../data/siteData';
+
+const YouTubeVideosSection = lazy(() => import('../components/YouTubeVideosSection'));
 
 export default function InsightsArticlePage() {
   const { category: categorySlug, slug } = useParams<{ category: string; slug: string }>();
@@ -477,6 +480,16 @@ export default function InsightsArticlePage() {
           </div>
         </section>
       )}
+
+      <Suspense fallback={null}>
+        <YouTubeVideosSection
+          topic={article.title}
+          keywords={[category.name, article.slug.replace(/-/g, ' '), article.excerpt]}
+          limit={3}
+          compact
+          surface={relatedArticles.length > 0 ? 'white' : 'tint'}
+        />
+      </Suspense>
     </>
   );
 }

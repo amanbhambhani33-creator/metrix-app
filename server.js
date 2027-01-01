@@ -2,6 +2,7 @@ import express from 'express';
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
+import zlib from 'zlib';
 import { fileURLToPath } from 'url';
 import dotenv from 'dotenv';
 import {
@@ -11,6 +12,8 @@ import {
   maybeServeMarkdown,
   setSeoHtmlHeaders,
 } from './server-seo.mjs';
+import { recordEnquiry } from './server-enquiries.mjs';
+import { attachYoutubeVideosApi } from './server-youtube.mjs';
 
 dotenv.config();
 
@@ -60,9 +63,31 @@ async function startServer() {
   app.disable('x-powered-by');
   app.use(express.json({ limit: '16kb' }));
 
+  app.use((req, res, next) => {
+    let decodedPath = req.path;
+    try {
+      decodedPath = decodeURIComponent(req.path);
+    } catch {
+      res.status(400).setHeader('Cache-Control', 'no-store').type('text/plain').send('Bad request');
+      return;
+    }
+    const normalized = path.posix.normalize(decodedPath).toLowerCase();
+    if (
+      normalized === '/seo-ops' ||
+      normalized.startsWith('/seo-ops/') ||
+      normalized.includes('/seo-ops/')
+    ) {
+      res.status(404).setHeader('Cache-Control', 'no-store').type('text/plain').send('Not found');
+      return;
+    }
+    next();
+  });
+
   app.get('/api/health', (_req, res) => {
     res.json({ ok: true });
   });
+
+  attachYoutubeVideosApi(app, __dirname);
 
   app.post('/api/contact', (req, res) => {
     const body = req.body;
@@ -121,6 +146,26 @@ async function startServer() {
     });
     if (recentEnquiries.length > 100) {
       recentEnquiries.pop();
+    }
+
+    try {
+      recordEnquiry(__dirname, {
+        id: referenceId,
+        receivedAt: new Date().toISOString(),
+        name,
+        phone,
+        businessName,
+        city,
+        service: normalizedService,
+        monthlyBudget,
+        message,
+        sourcePagePath,
+        landingPagePath,
+        utmSource,
+        eventId,
+      });
+    } catch (err) {
+      console.error('[enquiries] Failed to persist enquiry:', err instanceof Error ? err.message : err);
     }
 
     const whatsappSummary = encodeURIComponent(
@@ -184,6 +229,9 @@ async function startServer() {
     await build({ root: __dirname });
   }
 
+  // Cache index.html in memory to avoid synchronous disk reads on every page request
+  let cachedIndexHtml = fs.existsSync(indexFile) ? fs.readFileSync(indexFile, 'utf8') : '';
+
   app.use(
     '/assets',
     express.static(path.join(distPath, 'assets'), {
@@ -224,20 +272,30 @@ async function startServer() {
     if (maybeServeMarkdown(req, res, routeMeta)) {
       return;
     }
-    if (fs.existsSync(indexFile)) {
+    if (cachedIndexHtml || fs.existsSync(indexFile)) {
+      if (!cachedIndexHtml) {
+        cachedIndexHtml = fs.readFileSync(indexFile, 'utf8');
+      }
       const siteBase = getSiteBase(req);
       res.setHeader('Cache-Control', 'no-cache, no-store, must-revalidate');
       res.setHeader('Pragma', 'no-cache');
       res.setHeader('Expires', '0');
-      const rawHtml = fs.readFileSync(indexFile, 'utf8');
       const { html: seoHtml, isKnownRoute, isNoindex } = injectRouteSeo(
-        rawHtml,
+        cachedIndexHtml,
         req.path,
         routeMeta,
         siteBase
       );
       setSeoHtmlHeaders(res, isKnownRoute, siteBase, isNoindex);
-      res.status(isKnownRoute ? 200 : 404).type('html').send(seoHtml);
+      const acceptEncoding = String(req.headers['accept-encoding'] || '');
+      if (acceptEncoding.includes('gzip') && !res.getHeader('Content-Encoding')) {
+        const compressed = zlib.gzipSync(Buffer.from(seoHtml, 'utf8'));
+        res.setHeader('Content-Encoding', 'gzip');
+        res.setHeader('Vary', 'Accept-Encoding');
+        res.status(isKnownRoute ? 200 : 404).type('html').send(compressed);
+      } else {
+        res.status(isKnownRoute ? 200 : 404).type('html').send(seoHtml);
+      }
     } else {
       res.status(500).send('Application build not found.');
     }
