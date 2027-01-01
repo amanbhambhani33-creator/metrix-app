@@ -6,3 +6,7 @@ coverage/
 *.log
 .env*
 !.env.example
+seo-ops/enquiries-store.json
+seo-ops/enquiries-store.json.tmp
+seo-ops/admin-auth.json
+seo-ops/admin-auth.json.tmp

@@ -12,7 +12,8 @@ import {
   maybeServeMarkdown,
   setSeoHtmlHeaders,
 } from './server-seo.mjs';
-import { recordEnquiry } from './server-enquiries.mjs';
+import { migrateLocalEnquiriesToMysql, recordEnquiry } from './server-enquiries.mjs';
+import { initMysqlDb } from './server-db.mjs';
 import { attachYoutubeVideosApi } from './server-youtube.mjs';
 
 dotenv.config();
@@ -81,6 +82,11 @@ async function startServer() {
   const isCompiledJs = __filename.endsWith('.js');
   const isProduction = process.env.NODE_ENV === 'production' || isCompiledJs;
 
+  const mysqlConnected = await initMysqlDb();
+  if (mysqlConnected) {
+    await migrateLocalEnquiriesToMysql(__dirname);
+  }
+
   app.disable('x-powered-by');
   app.use(express.json({ limit: '16kb' }));
 
@@ -110,7 +116,7 @@ async function startServer() {
 
   attachYoutubeVideosApi(app, __dirname);
 
-  app.post('/api/contact', (req: Request, res: Response) => {
+  app.post('/api/contact', async (req: Request, res: Response) => {
     const body = req.body as Record<string, unknown> | null;
     if (!body || typeof body !== 'object') {
       res.status(400).json({ ok: false, error: 'Invalid request payload.' });
@@ -181,7 +187,7 @@ async function startServer() {
     }
 
     try {
-      recordEnquiry(__dirname, {
+      await recordEnquiry(__dirname, {
         id: referenceId,
         receivedAt: new Date().toISOString(),
         name: enquiry.name,

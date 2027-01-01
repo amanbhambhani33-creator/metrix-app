@@ -1,6 +1,8 @@
 import crypto from 'crypto';
 import fs from 'fs';
 import path from 'path';
+import { resolveDataFile, writeJsonAtomic } from './server-data-dir.mjs';
+import { dbGetKv, dbSetKv } from './server-db.mjs';
 
 const DEFAULT_CHECK_INTERVAL_HOURS = 6;
 const FEED_TIMEOUT_MS = 8000;
@@ -527,8 +529,7 @@ export function attachMetaUpdatesEngine(app, {
   setPrivateNoStoreHeaders,
   growthEngine,
 }) {
-  const storeDir = path.resolve(rootDir, 'seo-ops');
-  const storeFile = path.join(storeDir, 'meta-updates-store.json');
+  const storeFile = resolveDataFile(rootDir, 'meta-updates-store.json');
 
   const intervalHours = Math.max(
     1,
@@ -576,15 +577,21 @@ export function attachMetaUpdatesEngine(app, {
   }
 
   function saveStore(data = store) {
+    void dbSetKv('meta_updates', data);
     try {
-      if (!fs.existsSync(storeDir)) {
-        fs.mkdirSync(storeDir, { recursive: true });
-      }
-      fs.writeFileSync(storeFile, JSON.stringify(data, null, 2) + '\n', 'utf8');
+      writeJsonAtomic(storeFile, data, { mode: 0o600 });
     } catch (err) {
       console.warn('[meta-updates] Could not persist store to disk:', err?.message || 'error');
     }
   }
+
+  // Hydrate latest state from MySQL if available
+  void dbGetKv('meta_updates').then((remote) => {
+    if (remote && Array.isArray(remote.items) && remote.items.length > 0) {
+      store = remote;
+      syncPublishedToRouteMeta();
+    }
+  });
 
   function syncPublishedToRouteMeta() {
     if (!routeMeta || typeof routeMeta !== 'object') return;

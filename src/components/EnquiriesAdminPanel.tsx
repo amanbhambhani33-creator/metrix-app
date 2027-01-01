@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import {
+  Download,
   Inbox,
   MessageCircle,
   Phone,
@@ -177,6 +178,62 @@ export default function EnquiriesAdminPanel({ sessionToken, onCountsChange }: En
     }
   };
 
+  const escapeCsvCell = (raw: string) => {
+    const str = String(raw ?? '');
+    const neutralized = /^[=+\-@\t\r]/.test(str) ? `'${str}` : str;
+    return `"${neutralized.replace(/"/g, '""')}"`;
+  };
+
+  const handleExportCsv = () => {
+    if (items.length === 0) return;
+    const headers = [
+      'Ref ID',
+      'Received At',
+      'Status',
+      'Name',
+      'Phone',
+      'Business',
+      'City',
+      'Service',
+      'Monthly Budget',
+      'Message',
+      'Source Page',
+      'Landing Page',
+      'UTM Source',
+      'Internal Note',
+    ];
+    const rows = items.map((it) =>
+      [
+        it.id,
+        it.receivedAt,
+        it.status,
+        it.name,
+        it.phone,
+        it.businessName,
+        it.city,
+        it.service,
+        it.monthlyBudget,
+        it.message,
+        it.sourcePagePath,
+        it.landingPagePath,
+        it.utmSource,
+        it.note,
+      ]
+        .map(escapeCsvCell)
+        .join(',')
+    );
+    const csv = '\uFEFF' + [headers.map(escapeCsvCell).join(','), ...rows].join('\r\n');
+    const blob = new Blob([csv], { type: 'text/csv;charset=utf-8;' });
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `supreme-metrix-enquiries-${new Date().toISOString().slice(0, 10)}.csv`;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    URL.revokeObjectURL(url);
+  };
+
   return (
     <div className="space-y-6">
       <div className="flex flex-col justify-between gap-4 rounded-2xl border border-[#E5EAF2] bg-white p-6 sm:flex-row sm:items-center">
@@ -185,19 +242,30 @@ export default function EnquiriesAdminPanel({ sessionToken, onCountsChange }: En
             Website Enquiry Submissions
           </h2>
           <p className="mt-1 text-xs text-[#596579]">
-            Every form filled on the website or popup appears here automatically (stored privately
-            on the server).
+            All enquiries save to your Hostinger MySQL database (with automatic backup). Export CSV
+            anytime.
           </p>
         </div>
-        <button
-          type="button"
-          onClick={() => void loadEnquiries()}
-          disabled={loading}
-          className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-full bg-[#101D35] px-5 text-xs font-bold uppercase tracking-wide text-white hover:bg-[#1838E8] disabled:opacity-60"
-        >
-          <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
-          <span>Refresh Enquiries</span>
-        </button>
+        <div className="flex flex-wrap items-center gap-2.5">
+          <button
+            type="button"
+            onClick={handleExportCsv}
+            disabled={items.length === 0}
+            className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-full border border-[#E5EAF2] bg-[#F5F8FC] px-4 text-xs font-bold uppercase tracking-wide text-[#101D35] hover:border-[#1838E8] disabled:opacity-50"
+          >
+            <Download className="h-3.5 w-3.5" aria-hidden="true" />
+            <span>Export CSV</span>
+          </button>
+          <button
+            type="button"
+            onClick={() => void loadEnquiries()}
+            disabled={loading}
+            className="inline-flex min-h-[42px] items-center justify-center gap-2 rounded-full bg-[#101D35] px-5 text-xs font-bold uppercase tracking-wide text-white hover:bg-[#1838E8] disabled:opacity-60"
+          >
+            <RefreshCw className={`h-3.5 w-3.5 ${loading ? 'animate-spin' : ''}`} />
+            <span>Refresh Enquiries</span>
+          </button>
+        </div>
       </div>
 
       {message && (

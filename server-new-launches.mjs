@@ -1,6 +1,7 @@
 import crypto from 'crypto';
 import fs from 'fs';
-import path from 'path';
+import { resolveDataFile, writeJsonAtomic } from './server-data-dir.mjs';
+import { dbGetKv, dbSetKv } from './server-db.mjs';
 
 const REFRESH_INTERVAL_HOURS = 6;
 const FEED_TIMEOUT_MS = 8000;
@@ -329,13 +330,8 @@ function loadStore(storeFile) {
 }
 
 function saveStore(storeFile, store) {
-  const dir = path.dirname(storeFile);
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
-  const tmpFile = `${storeFile}.tmp`;
-  fs.writeFileSync(tmpFile, JSON.stringify(store, null, 2), 'utf8');
-  fs.renameSync(tmpFile, storeFile);
+  void dbSetKv('new_launches', store);
+  writeJsonAtomic(storeFile, store, { mode: 0o600 });
 }
 
 function sanitizeText(value, maxLen) {
@@ -344,13 +340,14 @@ function sanitizeText(value, maxLen) {
 }
 
 export function attachNewLaunchesEngine(app, { rootDir, requireAdminAuth, setPrivateNoStoreHeaders }) {
-  const storeDir = path.resolve(rootDir, 'seo-ops');
-  const storeFile = path.resolve(storeDir, 'new-launch-projects-store.json');
-  if (!storeFile.startsWith(storeDir + path.sep)) {
-    throw new Error('Invalid store path.');
-  }
+  const storeFile = resolveDataFile(rootDir, 'new-launch-projects-store.json');
 
   let store = loadStore(storeFile);
+  void dbGetKv('new_launches').then((remote) => {
+    if (remote && typeof remote === 'object' && remote.cities) {
+      store = remote;
+    }
+  });
   let syncing = false;
   let lastManualRefreshMs = 0;
 

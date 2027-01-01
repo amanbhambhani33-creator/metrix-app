@@ -4,6 +4,8 @@ import path from 'path';
 import { attachMetaUpdatesEngine } from './server-meta-updates.mjs';
 import { attachNewLaunchesEngine } from './server-new-launches.mjs';
 import { attachEnquiriesAdminApi } from './server-enquiries.mjs';
+import { resolveDataFile, writeJsonAtomic } from './server-data-dir.mjs';
+import { dbGetKv, dbSetKv } from './server-db.mjs';
 
 const SESSION_TTL_MS = 2 * 60 * 60 * 1000;
 const LOGIN_WINDOW_MS = 15 * 60 * 1000;
@@ -427,8 +429,47 @@ function buildLiveSeoReport({ rootDir, routeMeta, legacyRedirects, siteBase, las
  * Keeps credentials exclusively in server-side env or runtime scrypt hash (never plaintext files).
  */
 export function attachSeoDashboardApi(app, { rootDir, routeMeta, legacyRedirects, getSiteBase, getLastModDate, growthEngine }) {
+  const authStoreFile = resolveDataFile(rootDir, 'admin-auth.json');
+
+  function loadClaimedAdminHash() {
+    try {
+      if (fs.existsSync(authStoreFile)) {
+        const parsed = JSON.parse(fs.readFileSync(authStoreFile, 'utf8'));
+        if (
+          parsed &&
+          typeof parsed.salt === 'string' &&
+          parsed.salt.length >= 16 &&
+          typeof parsed.hashHex === 'string' &&
+          parsed.hashHex.length >= 64
+        ) {
+          return { salt: parsed.salt, hashHex: parsed.hashHex };
+        }
+      }
+    } catch {
+      // Treat corrupt/unreadable auth file as unclaimed so owner can re-claim
+    }
+    return null;
+  }
+
   /** @type {{ salt: string; hashHex: string } | null} */
-  let claimedAdminHash = null;
+  let claimedAdminHash = loadClaimedAdminHash();
+  let dbAuthChecked = false;
+
+  async function ensureClaimedHashLoaded() {
+    if (claimedAdminHash || dbAuthChecked) return claimedAdminHash;
+    dbAuthChecked = true;
+    const saved = await dbGetKv('admin_auth');
+    if (
+      saved &&
+      typeof saved.salt === 'string' &&
+      saved.salt.length >= 16 &&
+      typeof saved.hashHex === 'string' &&
+      saved.hashHex.length >= 64
+    ) {
+      claimedAdminHash = { salt: saved.salt, hashHex: saved.hashHex };
+    }
+    return claimedAdminHash;
+  }
   /** @type {Map<string, number>} */
   const sessions = new Map();
   /** @type {Map<string, { count: number; resetAt: number }>} */
@@ -505,8 +546,9 @@ export function attachSeoDashboardApi(app, { rootDir, routeMeta, legacyRedirects
     res.setHeader('X-Robots-Tag', 'noindex, nofollow');
   }
 
-  app.get('/api/seo-admin/auth-status', (_req, res) => {
+  app.get('/api/seo-admin/auth-status', async (_req, res) => {
     setPrivateNoStoreHeaders(res);
+    await ensureClaimedHashLoaded();
     res.json({ ok: true, mode: getAuthMode() });
   });
 
@@ -523,6 +565,7 @@ export function attachSeoDashboardApi(app, { rootDir, routeMeta, legacyRedirects
       });
       return;
     }
+    await ensureClaimedHashLoaded();
     if (claimedAdminHash) {
       res.status(409).json({
         ok: false,
@@ -540,6 +583,13 @@ export function attachSeoDashboardApi(app, { rootDir, routeMeta, legacyRedirects
     }
     try {
       claimedAdminHash = await hashPassword(password);
+      const authPayload = {
+        salt: claimedAdminHash.salt,
+        hashHex: claimedAdminHash.hashHex,
+        savedAt: new Date().toISOString(),
+      };
+      await dbSetKv('admin_auth', authPayload);
+      writeJsonAtomic(authStoreFile, authPayload, { mode: 0o600 });
       clearRateLimit(req);
       const sessionToken = createSession();
       res.status(201).json({ ok: true, sessionToken, mode: 'claimed' });
@@ -572,6 +622,7 @@ export function attachSeoDashboardApi(app, { rootDir, routeMeta, legacyRedirects
       return;
     }
 
+    await ensureClaimedHashLoaded();
     if (!claimedAdminHash) {
       res.status(409).json({
         ok: false,

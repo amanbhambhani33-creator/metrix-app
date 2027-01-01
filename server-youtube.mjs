@@ -1,5 +1,6 @@
 import fs from 'fs';
-import path from 'path';
+import { resolveDataFile, writeJsonAtomic } from './server-data-dir.mjs';
+import { dbGetKv, dbSetKv } from './server-db.mjs';
 
 export const YOUTUBE_CHANNEL_ID = 'UCJXsmcBnmzgo2TFO2RXetBg';
 export const YOUTUBE_CHANNEL_URL = 'https://www.youtube.com/@suprememetrix';
@@ -54,12 +55,7 @@ let inflightSync = null;
 let lastAttemptMs = 0;
 
 function getStoreFile(rootDir) {
-  const storeDir = path.resolve(rootDir, 'seo-ops');
-  const storeFile = path.resolve(storeDir, 'youtube-videos-store.json');
-  if (!storeFile.startsWith(storeDir + path.sep)) {
-    throw new Error('Invalid YouTube store path.');
-  }
-  return storeFile;
+  return resolveDataFile(rootDir, 'youtube-videos-store.json');
 }
 
 function decodeXmlEntities(raw) {
@@ -176,13 +172,8 @@ function loadStore(storeFile) {
 }
 
 function saveStore(storeFile, state) {
-  const dir = path.dirname(storeFile);
-  if (!fs.existsSync(dir)) {
-    fs.mkdirSync(dir, { recursive: true });
-  }
-  const tmpFile = `${storeFile}.tmp`;
-  fs.writeFileSync(tmpFile, JSON.stringify(state, null, 2), 'utf8');
-  fs.renameSync(tmpFile, storeFile);
+  void dbSetKv('youtube_videos', state);
+  writeJsonAtomic(storeFile, state, { mode: 0o600 });
 }
 
 async function fetchAllowlistedFeed(urlStr, hops = 0) {
@@ -245,6 +236,18 @@ async function syncYoutubeFeed(storeFile) {
 export function attachYoutubeVideosApi(app, rootDir) {
   const storeFile = getStoreFile(rootDir);
   memoryCache = loadStore(storeFile);
+  void dbGetKv('youtube_videos').then((remote) => {
+    if (remote && Array.isArray(remote.videos) && remote.videos.length > 0) {
+      const valid = remote.videos.filter((v) => v && VIDEO_ID_RE.test(v.id));
+      if (valid.length > 0) {
+        const localMs = memoryCache?.lastSyncedAt ? Date.parse(memoryCache.lastSyncedAt) : 0;
+        const remoteMs = typeof remote.lastSyncedAt === 'string' ? Date.parse(remote.lastSyncedAt) : 0;
+        if (remoteMs >= localMs) {
+          memoryCache = { lastSyncedAt: remote.lastSyncedAt || null, videos: valid.slice(0, MAX_VIDEOS) };
+        }
+      }
+    }
+  });
 
   const runSyncIfNeeded = (force = false) => {
     const now = Date.now();
